@@ -1,0 +1,1251 @@
+FruitFolder,FruitType,img_path,area_ratio,mean_hue,mean_sat,mean_val,edge_count,contour_w,contour_h,MaturityID,DefectsID,Grade,NewSizeLabel
+Almonds 1,Almonds,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Almonds 1\r0_0_100.jpg,0.3438,12.5,151.15,91.27,657,100,48,1,0,A,MEDIUM
+Almonds 1,Almonds,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Almonds 1\r0_100_100.jpg,0.4348,14.88,141.65,74.04,667,100,58,1,0,A,MEDIUM
+Almonds 1,Almonds,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Almonds 1\r0_101_100.jpg,0.4461,14.95,141.84,74.24,672,100,59,1,0,A,MEDIUM
+Almonds 1,Almonds,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Almonds 1\r0_102_100.jpg,0.4492,15.11,141.14,75.84,670,100,60,1,0,A,MEDIUM
+Almonds 1,Almonds,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Almonds 1\r0_104_100.jpg,0.4658,14.85,141.27,77.04,685,100,61,1,0,A,MEDIUM
+Apple 10,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 10\r0_0_100.jpg,0.6967,9.98,187.85,128.63,918,100,89,1,1,B,LARGE
+Apple 10,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 10\r0_100_100.jpg,0.7097,11.0,136.55,150.74,803,100,88,1,1,B,LARGE
+Apple 10,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 10\r0_101_100.jpg,0.6997,10.98,136.37,150.64,812,100,87,1,1,B,LARGE
+Apple 10,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 10\r0_102_100.jpg,0.708,10.95,136.08,150.83,837,100,88,1,1,B,LARGE
+Apple 10,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 10\r0_104_100.jpg,0.7081,10.84,135.88,150.83,824,100,88,1,1,B,LARGE
+Apple 11,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 11\r0_0_100.jpg,0.4837,54.22,144.59,84.32,673,93,81,1,0,A,SMALL
+Apple 11,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 11\r0_100_100.jpg,0.5944,40.92,115.86,102.39,750,100,83,1,0,A,SMALL
+Apple 11,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 11\r0_101_100.jpg,0.6017,41.79,115.89,103.78,813,100,84,1,0,A,SMALL
+Apple 11,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 11\r0_102_100.jpg,0.6599,43.1,116.82,104.28,799,100,84,1,0,A,SMALL
+Apple 11,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 11\r0_104_100.jpg,0.6604,44.25,118.0,104.76,848,100,85,1,0,A,SMALL
+Apple 12,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 12\r0_0_100.jpg,0.6785,41.49,107.17,77.53,881,96,92,1,1,B,LARGE
+Apple 12,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 12\r0_100_100.jpg,0.6971,31.44,108.34,69.46,1151,100,93,1,1,B,LARGE
+Apple 12,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 12\r0_101_100.jpg,0.6973,31.24,108.74,69.37,1187,100,93,1,1,B,LARGE
+Apple 12,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 12\r0_102_100.jpg,0.6971,30.92,108.44,69.06,1182,100,93,1,1,B,LARGE
+Apple 12,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 12\r0_104_100.jpg,0.6936,30.56,107.51,69.13,1209,100,93,1,1,B,LARGE
+Apple 13,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 13\r0_0_100.jpg,0.7681,28.15,147.05,100.35,963,100,100,1,1,B,LARGE
+Apple 13,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 13\r0_100_100.jpg,0.7649,27.54,141.13,97.37,1019,100,100,1,1,B,LARGE
+Apple 13,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 13\r0_101_100.jpg,0.7575,27.68,141.14,98.14,1045,100,100,1,1,B,LARGE
+Apple 13,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 13\r0_102_100.jpg,0.7579,27.67,140.43,98.8,1039,100,100,1,1,B,LARGE
+Apple 13,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 13\r0_104_100.jpg,0.7592,27.76,139.89,99.83,1008,100,100,1,1,B,LARGE
+Apple 14,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 14\r0_0_100.jpg,0.7446,17.22,156.89,118.69,969,100,100,1,0,A,LARGE
+Apple 14,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 14\r0_100_100.jpg,0.7081,10.98,171.53,117.5,752,95,100,1,0,A,LARGE
+Apple 14,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 14\r0_101_100.jpg,0.7077,11.0,171.64,117.19,762,93,100,1,0,A,LARGE
+Apple 14,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 14\r0_102_100.jpg,0.6977,11.16,171.11,117.3,740,91,100,1,0,A,LARGE
+Apple 14,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 14\r0_104_100.jpg,0.6975,11.08,170.01,117.35,734,91,100,1,0,A,LARGE
+Apple 17,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 17\r0_0_100.jpg,0.6785,6.43,201.76,78.45,915,100,85,1,1,B,MEDIUM
+Apple 17,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 17\r0_100_100.jpg,0.6871,5.56,192.18,83.73,859,100,88,1,1,B,MEDIUM
+Apple 17,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 17\r0_101_100.jpg,0.6869,5.32,192.47,83.55,854,100,88,1,1,B,MEDIUM
+Apple 17,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 17\r0_102_100.jpg,0.6879,5.23,191.93,83.64,832,100,88,1,1,B,MEDIUM
+Apple 17,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 17\r0_104_100.jpg,0.6932,5.26,191.48,83.46,862,100,89,1,1,B,MEDIUM
+Apple 18,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 18\r0_0_100.jpg,0.5547,14.4,172.86,64.58,789,79,92,1,1,B,SMALL
+Apple 18,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 18\r0_100_100.jpg,0.677,12.6,178.82,63.42,1203,84,100,1,1,B,SMALL
+Apple 18,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 18\r0_101_100.jpg,0.6758,12.01,179.44,63.16,1208,84,100,1,1,B,SMALL
+Apple 18,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 18\r0_102_100.jpg,0.676,12.3,178.85,63.29,1197,84,100,1,1,B,SMALL
+Apple 18,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 18\r0_104_100.jpg,0.6667,12.33,178.97,63.05,1189,84,100,1,1,B,SMALL
+Apple 19,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 19\r0_0_100.jpg,0.589,17.87,187.42,94.03,752,82,95,1,1,B,MEDIUM
+Apple 19,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 19\r0_100_100.jpg,0.6253,20.87,190.53,67.58,940,87,100,1,1,B,MEDIUM
+Apple 19,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 19\r0_101_100.jpg,0.6263,21.03,191.32,67.84,941,86,100,1,1,B,MEDIUM
+Apple 19,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 19\r0_102_100.jpg,0.6298,20.8,189.65,68.55,945,87,100,1,1,B,MEDIUM
+Apple 19,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 19\r0_104_100.jpg,0.6342,20.71,189.22,69.38,969,87,100,1,1,B,MEDIUM
+Apple 20,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 20\r0_0_100.jpg,0.5182,23.92,142.79,130.73,1135,83,98,1,1,B,SMALL
+Apple 20,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 20\r0_100_100.jpg,0.6158,18.29,152.59,134.04,2640,88,100,1,1,B,SMALL
+Apple 20,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 20\r0_101_100.jpg,0.6151,18.26,153.35,133.22,2747,88,100,1,1,B,SMALL
+Apple 20,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 20\r0_102_100.jpg,0.6011,18.17,155.03,134.59,2798,84,100,1,1,B,SMALL
+Apple 20,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 20\r0_104_100.jpg,0.5995,17.95,156.73,133.42,2808,85,100,1,1,B,SMALL
+Apple 21,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 21\r0_0_100.jpg,0.7043,52.71,172.59,102.01,862,100,91,2,1,C,LARGE
+Apple 21,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 21\r0_100_100.jpg,0.6712,100.71,164.55,82.08,996,100,89,2,1,C,LARGE
+Apple 21,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 21\r0_101_100.jpg,0.6755,95.92,164.39,81.42,1010,100,90,2,1,C,LARGE
+Apple 21,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 21\r0_102_100.jpg,0.6782,98.78,164.59,81.22,1011,100,89,2,1,C,LARGE
+Apple 21,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 21\r0_104_100.jpg,0.6808,100.85,163.3,80.93,1022,100,90,2,1,C,LARGE
+Apple 22,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 22\r0_0_100.jpg,0.5818,74.76,148.43,59.77,813,89,85,1,1,B,SMALL
+Apple 22,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 22\r0_100_100.jpg,0.5163,57.09,143.73,53.31,765,84,78,1,1,B,SMALL
+Apple 22,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 22\r0_101_100.jpg,0.5164,55.13,143.82,53.37,780,84,78,1,1,B,SMALL
+Apple 22,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 22\r0_102_100.jpg,0.5165,56.12,143.11,53.63,790,84,79,1,1,B,SMALL
+Apple 22,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 22\r0_104_100.jpg,0.5146,56.37,142.69,53.92,797,84,79,1,1,B,SMALL
+Apple 23,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 23\r0_0_100.jpg,0.2361,16.13,147.92,131.36,1201,43,76,1,1,B,SMALL
+Apple 23,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 23\r0_100_100.jpg,0.2351,16.61,142.68,136.33,940,44,79,1,1,B,SMALL
+Apple 23,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 23\r0_101_100.jpg,0.2334,16.76,143.55,135.85,935,44,79,1,1,B,SMALL
+Apple 23,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 23\r0_102_100.jpg,0.2331,16.64,142.61,136.12,915,44,79,1,1,B,SMALL
+Apple 23,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 23\r0_104_100.jpg,0.2329,16.59,143.01,135.88,940,44,79,1,1,B,SMALL
+Apple 5,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 5\r0_0_100.jpg,0.737,164.39,144.75,74.71,912,100,96,1,0,A,LARGE
+Apple 5,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 5\r0_100_100.jpg,0.72,146.65,184.06,46.61,970,100,92,1,0,A,LARGE
+Apple 5,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 5\r0_101_100.jpg,0.7281,146.49,183.91,46.85,1008,100,94,1,0,A,LARGE
+Apple 5,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 5\r0_102_100.jpg,0.7269,147.53,183.17,47.42,1053,100,94,1,0,A,LARGE
+Apple 5,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 5\r0_104_100.jpg,0.7271,149.2,181.71,47.68,1083,100,94,1,0,A,LARGE
+Apple 6,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 6\r0_0_100.jpg,0.6643,25.84,100.84,146.81,622,100,82,1,0,A,MEDIUM
+Apple 6,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 6\r0_100_100.jpg,0.677,25.77,125.94,139.44,748,100,83,1,0,A,MEDIUM
+Apple 6,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 6\r0_101_100.jpg,0.6686,25.68,126.71,138.9,761,100,82,1,0,A,MEDIUM
+Apple 6,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 6\r0_102_100.jpg,0.6751,25.49,126.95,139.16,752,100,83,1,0,A,MEDIUM
+Apple 6,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 6\r0_104_100.jpg,0.6651,25.73,127.37,138.46,737,100,82,1,0,A,MEDIUM
+Apple 7,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 7\r0_0_100.jpg,0.4178,29.4,164.37,91.27,587,74,75,1,1,B,SMALL
+Apple 7,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 7\r0_100_100.jpg,0.4117,25.49,178.06,77.78,637,80,72,1,1,B,SMALL
+Apple 7,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 7\r0_101_100.jpg,0.4127,25.7,178.59,78.04,641,80,72,1,1,B,SMALL
+Apple 7,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 7\r0_102_100.jpg,0.4098,25.49,177.32,78.05,622,80,72,1,1,B,SMALL
+Apple 7,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 7\r0_104_100.jpg,0.4088,25.44,177.54,78.35,634,80,72,1,1,B,SMALL
+Apple 8,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 8\r0_0_100.jpg,0.6409,34.11,179.54,94.16,881,100,88,1,1,B,MEDIUM
+Apple 8,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 8\r0_100_100.jpg,0.6521,18.2,190.32,120.24,821,100,83,1,1,B,MEDIUM
+Apple 8,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 8\r0_101_100.jpg,0.6529,17.1,190.23,120.58,817,100,83,1,1,B,MEDIUM
+Apple 8,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 8\r0_102_100.jpg,0.6543,18.55,189.48,121.1,816,100,83,1,1,B,MEDIUM
+Apple 8,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 8\r0_104_100.jpg,0.6548,18.1,188.65,121.88,845,100,84,1,1,B,MEDIUM
+Apple 9,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 9\r0_0_100.jpg,0.6073,12.35,166.65,82.35,923,89,98,1,1,B,MEDIUM
+Apple 9,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 9\r0_100_100.jpg,0.6404,16.72,149.76,95.59,1712,91,97,1,1,B,MEDIUM
+Apple 9,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 9\r0_101_100.jpg,0.6411,17.0,149.71,95.86,1733,92,97,1,1,B,MEDIUM
+Apple 9,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 9\r0_102_100.jpg,0.6364,17.03,149.21,96.07,1645,91,96,1,1,B,MEDIUM
+Apple 9,Apple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple 9\r0_104_100.jpg,0.6402,17.22,147.84,96.96,1691,91,100,1,1,B,MEDIUM
+Apple Braeburn 1,Apple Braeburn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Braeburn 1\0_100.jpg,0.6078,7.13,205.05,112.34,751,100,89,1,0,A,MEDIUM
+Apple Braeburn 1,Apple Braeburn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Braeburn 1\100_100.jpg,0.7341,8.43,202.98,108.52,963,100,93,1,0,A,MEDIUM
+Apple Braeburn 1,Apple Braeburn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Braeburn 1\101_100.jpg,0.733,9.95,202.48,108.45,940,100,93,1,0,A,MEDIUM
+Apple Braeburn 1,Apple Braeburn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Braeburn 1\102_100.jpg,0.7322,8.79,203.1,108.46,951,100,93,1,0,A,MEDIUM
+Apple Braeburn 1,Apple Braeburn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Braeburn 1\103_100.jpg,0.7318,8.66,203.26,108.71,967,100,93,1,0,A,MEDIUM
+Apple Crimson Snow 1,Apple Crimson Snow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Crimson Snow 1\0_100.jpg,0.7583,63.99,185.36,100.2,967,100,100,1,0,A,MEDIUM
+Apple Crimson Snow 1,Apple Crimson Snow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Crimson Snow 1\10_100.jpg,0.7553,64.33,185.67,106.67,1043,100,100,1,0,A,MEDIUM
+Apple Crimson Snow 1,Apple Crimson Snow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Crimson Snow 1\111_100.jpg,0.7267,16.57,182.75,132.46,875,100,92,1,0,A,MEDIUM
+Apple Crimson Snow 1,Apple Crimson Snow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Crimson Snow 1\11_100.jpg,0.757,61.7,185.9,106.9,1028,100,100,1,0,A,MEDIUM
+Apple Crimson Snow 1,Apple Crimson Snow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Crimson Snow 1\12_100.jpg,0.7512,60.62,185.75,108.22,1065,100,100,1,0,A,MEDIUM
+Apple Golden 1,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 1\0_100.jpg,0.3955,23.76,147.05,150.0,862,91,88,1,0,A,LARGE
+Apple Golden 1,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 1\10_100.jpg,0.4325,23.62,154.12,155.6,1014,89,87,1,0,A,LARGE
+Apple Golden 1,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 1\11_100.jpg,0.4361,23.49,153.92,156.64,1011,89,87,1,0,A,LARGE
+Apple Golden 1,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 1\12_100.jpg,0.4445,23.27,155.65,158.22,1008,90,88,1,0,A,LARGE
+Apple Golden 1,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 1\13_100.jpg,0.4499,23.52,156.0,157.97,1035,89,89,1,0,A,LARGE
+Apple Golden 2,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 2\0_100.jpg,0.3534,27.31,149.41,147.36,537,76,100,1,0,A,SMALL
+Apple Golden 2,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 2\100_100.jpg,0.3227,27.89,142.17,151.06,804,78,100,1,0,A,SMALL
+Apple Golden 2,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 2\101_100.jpg,0.3129,27.57,143.28,148.91,774,77,100,1,0,A,SMALL
+Apple Golden 2,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 2\102_100.jpg,0.3058,27.51,143.53,147.92,746,77,100,1,0,A,SMALL
+Apple Golden 2,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 2\103_100.jpg,0.2894,27.55,144.09,144.87,684,76,100,1,0,A,SMALL
+Apple Golden 3,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 3\0_100.jpg,0.3558,27.5,162.01,100.07,438,81,83,1,0,A,MEDIUM
+Apple Golden 3,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 3\100_100.jpg,0.4951,26.02,150.8,123.72,641,94,93,1,0,A,MEDIUM
+Apple Golden 3,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 3\101_100.jpg,0.502,25.91,149.41,125.01,655,94,93,1,0,A,MEDIUM
+Apple Golden 3,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 3\102_100.jpg,0.5083,26.15,149.58,125.54,659,94,93,1,0,A,MEDIUM
+Apple Golden 3,Apple Golden,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Golden 3\103_100.jpg,0.5054,25.91,148.6,126.95,646,93,92,1,0,A,MEDIUM
+Apple Granny Smith 1,Apple Granny Smith,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Granny Smith 1\0_100.jpg,0.4608,29.51,139.33,116.8,641,95,94,1,0,A,MEDIUM
+Apple Granny Smith 1,Apple Granny Smith,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Granny Smith 1\100_100.jpg,0.4465,29.36,149.86,101.9,515,88,93,1,0,A,MEDIUM
+Apple Granny Smith 1,Apple Granny Smith,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Granny Smith 1\101_100.jpg,0.4506,29.36,148.88,102.54,517,87,93,1,0,A,MEDIUM
+Apple Granny Smith 1,Apple Granny Smith,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Granny Smith 1\102_100.jpg,0.4481,29.38,149.8,102.18,533,87,93,1,0,A,MEDIUM
+Apple Granny Smith 1,Apple Granny Smith,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Granny Smith 1\103_100.jpg,0.4523,29.32,148.73,102.85,519,88,93,1,0,A,MEDIUM
+Apple Pink Lady 1,Apple Pink Lady,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Pink Lady 1\0_100.jpg,0.5512,15.88,177.99,131.15,619,87,96,1,0,A,MEDIUM
+Apple Pink Lady 1,Apple Pink Lady,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Pink Lady 1\100_100.jpg,0.6103,17.53,190.63,140.2,731,88,92,1,0,A,MEDIUM
+Apple Pink Lady 1,Apple Pink Lady,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Pink Lady 1\101_100.jpg,0.6127,17.12,189.78,139.16,686,88,91,1,0,A,MEDIUM
+Apple Pink Lady 1,Apple Pink Lady,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Pink Lady 1\102_100.jpg,0.6216,17.38,189.89,139.09,700,88,92,1,0,A,MEDIUM
+Apple Pink Lady 1,Apple Pink Lady,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Pink Lady 1\103_100.jpg,0.6269,16.03,189.36,138.74,707,88,92,1,0,A,MEDIUM
+Apple Red 1,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 1\0_100.jpg,0.7101,9.01,158.43,149.51,1116,91,100,1,0,A,SMALL
+Apple Red 1,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 1\100_100.jpg,0.6679,9.68,175.86,139.57,1005,89,97,1,0,A,SMALL
+Apple Red 1,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 1\101_100.jpg,0.671,7.6,175.73,139.48,1024,89,98,1,0,A,SMALL
+Apple Red 1,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 1\102_100.jpg,0.6728,8.45,175.25,139.49,1011,90,98,1,0,A,SMALL
+Apple Red 1,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 1\103_100.jpg,0.6741,8.93,175.05,139.25,1026,90,98,1,0,A,SMALL
+Apple Red 2,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 2\0_100.jpg,0.7189,15.01,168.0,146.42,927,100,93,1,0,A,MEDIUM
+Apple Red 2,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 2\100_100.jpg,0.4828,7.15,205.96,107.58,582,91,99,1,0,A,MEDIUM
+Apple Red 2,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 2\101_100.jpg,0.4849,6.88,207.27,107.33,578,91,99,1,0,A,MEDIUM
+Apple Red 2,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 2\102_100.jpg,0.4885,6.93,206.93,108.06,566,91,99,1,0,A,MEDIUM
+Apple Red 2,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 2\103_100.jpg,0.4966,7.27,206.67,109.03,581,92,99,1,0,A,MEDIUM
+Apple Red 3,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 3\0_100.jpg,0.7534,6.69,170.67,116.28,963,100,100,1,0,A,LARGE
+Apple Red 3,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 3\100_100.jpg,0.665,8.66,171.84,115.08,886,96,100,1,0,A,LARGE
+Apple Red 3,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 3\101_100.jpg,0.6728,9.47,169.87,116.6,935,96,100,1,0,A,LARGE
+Apple Red 3,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 3\102_100.jpg,0.7248,9.48,169.28,116.95,923,96,100,1,0,A,LARGE
+Apple Red 3,Apple Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red 3\103_100.jpg,0.7232,9.46,169.0,117.52,913,96,100,1,0,A,LARGE
+Apple Red Delicious 1,Apple Red Delicious,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Delicious 1\100_100.jpg,0.7345,118.99,67.17,89.83,1203,100,100,1,0,A,MEDIUM
+Apple Red Delicious 1,Apple Red Delicious,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Delicious 1\101_100.jpg,0.7352,116.61,66.8,89.55,1236,100,100,1,0,A,MEDIUM
+Apple Red Delicious 1,Apple Red Delicious,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Delicious 1\102_100.jpg,0.7357,121.73,66.63,89.68,1239,100,100,1,0,A,MEDIUM
+Apple Red Delicious 1,Apple Red Delicious,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Delicious 1\103_100.jpg,0.7356,113.38,66.37,89.44,1233,100,99,1,0,A,MEDIUM
+Apple Red Delicious 1,Apple Red Delicious,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Delicious 1\104_100.jpg,0.7369,117.06,65.88,89.73,1250,100,99,1,0,A,MEDIUM
+Apple Red Yellow 1,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 1\0_100.jpg,0.7809,73.61,193.85,148.81,1178,100,100,1,0,A,MEDIUM
+Apple Red Yellow 1,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 1\100_100.jpg,0.5843,18.61,162.4,191.61,1133,100,89,1,0,A,MEDIUM
+Apple Red Yellow 1,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 1\101_100.jpg,0.589,18.73,161.63,192.17,1149,100,89,1,0,A,MEDIUM
+Apple Red Yellow 1,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 1\102_100.jpg,0.5828,18.89,160.79,192.53,1156,100,88,1,0,A,MEDIUM
+Apple Red Yellow 1,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 1\103_100.jpg,0.5864,19.27,160.24,193.0,1165,100,89,1,0,A,MEDIUM
+Apple Red Yellow 2,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 2\0_100.jpg,0.6274,14.67,205.65,96.77,905,100,87,1,0,A,MEDIUM
+Apple Red Yellow 2,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 2\100_100.jpg,0.535,19.46,193.58,100.13,748,100,81,1,0,A,MEDIUM
+Apple Red Yellow 2,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 2\101_100.jpg,0.5337,19.74,194.28,99.94,734,100,81,1,0,A,MEDIUM
+Apple Red Yellow 2,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 2\102_100.jpg,0.5351,19.72,191.6,101.0,777,100,82,1,0,A,MEDIUM
+Apple Red Yellow 2,Apple Red Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apple Red Yellow 2\103_100.jpg,0.535,20.32,192.88,101.4,775,100,82,1,0,A,MEDIUM
+Apricot 1,Apricot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apricot 1\0_100.jpg,0.6845,9.91,217.56,165.51,841,86,100,1,0,A,MEDIUM
+Apricot 1,Apricot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apricot 1\100_100.jpg,0.6591,12.04,213.02,164.89,799,83,100,1,0,A,MEDIUM
+Apricot 1,Apricot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apricot 1\101_100.jpg,0.6615,12.03,212.23,164.93,801,83,100,1,0,A,MEDIUM
+Apricot 1,Apricot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apricot 1\102_100.jpg,0.6626,12.13,212.41,164.52,797,83,100,1,0,A,MEDIUM
+Apricot 1,Apricot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Apricot 1\103_100.jpg,0.6629,11.93,211.98,164.67,798,83,100,1,0,A,MEDIUM
+Avocado 1,Avocado,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado 1\0_100.jpg,0.5088,34.4,153.59,62.43,661,67,100,1,0,A,MEDIUM
+Avocado 1,Avocado,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado 1\100_100.jpg,0.5187,34.44,148.26,50.47,785,71,100,1,0,A,MEDIUM
+Avocado 1,Avocado,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado 1\101_100.jpg,0.5194,34.87,149.6,50.29,792,71,100,1,0,A,MEDIUM
+Avocado 1,Avocado,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado 1\102_100.jpg,0.5205,34.35,148.04,50.24,778,71,100,1,0,A,MEDIUM
+Avocado 1,Avocado,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado 1\103_100.jpg,0.5218,34.64,148.39,50.31,776,71,100,1,0,A,MEDIUM
+Avocado Black 1,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 1\r0_0_100.jpg,0.4482,40.73,49.04,31.11,694,62,100,1,0,A,MEDIUM
+Avocado Black 1,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 1\r0_100_100.jpg,0.4571,29.67,58.83,34.06,684,63,100,1,0,A,MEDIUM
+Avocado Black 1,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 1\r0_101_100.jpg,0.457,29.88,59.34,34.05,687,63,100,1,0,A,MEDIUM
+Avocado Black 1,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 1\r0_102_100.jpg,0.4572,28.85,58.78,34.01,679,63,100,1,0,A,MEDIUM
+Avocado Black 1,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 1\r0_104_100.jpg,0.4566,30.52,59.86,34.11,677,63,100,1,0,A,MEDIUM
+Avocado Black 2,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 2\r0_0_100.jpg,0.5974,82.03,75.56,32.91,687,79,100,1,0,A,MEDIUM
+Avocado Black 2,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 2\r0_100_100.jpg,0.5649,87.12,74.36,32.34,774,75,100,1,0,A,MEDIUM
+Avocado Black 2,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 2\r0_101_100.jpg,0.5633,85.47,76.62,31.94,758,75,99,1,0,A,MEDIUM
+Avocado Black 2,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 2\r0_102_100.jpg,0.5613,85.53,74.42,32.11,760,75,99,1,0,A,MEDIUM
+Avocado Black 2,Avocado Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Black 2\r0_104_100.jpg,0.5595,86.19,71.01,31.97,764,75,100,1,0,A,MEDIUM
+Avocado Green 1,Avocado Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Green 1\r0_0_100.jpg,0.4184,43.49,117.05,60.59,749,60,100,1,0,A,MEDIUM
+Avocado Green 1,Avocado Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Green 1\r0_100_100.jpg,0.4133,42.52,111.49,62.65,705,57,100,1,0,A,MEDIUM
+Avocado Green 1,Avocado Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Green 1\r0_101_100.jpg,0.4131,42.63,112.23,62.77,692,58,100,1,0,A,MEDIUM
+Avocado Green 1,Avocado Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Green 1\r0_102_100.jpg,0.4154,42.53,111.19,63.23,710,58,100,1,0,A,MEDIUM
+Avocado Green 1,Avocado Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Avocado Green 1\r0_104_100.jpg,0.4127,42.63,110.63,63.69,725,57,100,1,0,A,MEDIUM
+Banana 1,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 1\0_100.jpg,0.4303,28.56,163.54,149.13,992,100,97,1,0,A,LARGE
+Banana 1,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 1\104_100.jpg,0.2333,24.29,174.52,157.05,857,100,51,1,0,A,LARGE
+Banana 1,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 1\107_100.jpg,0.2427,24.5,176.33,156.23,847,100,53,1,0,A,LARGE
+Banana 1,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 1\10_100.jpg,0.3433,29.06,149.56,144.46,883,69,97,1,0,A,LARGE
+Banana 1,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 1\112_100.jpg,0.243,24.15,177.48,156.1,782,100,51,1,0,A,LARGE
+Banana 3,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 3\r0_0_100.jpg,0.2379,19.62,141.78,138.05,873,62,100,1,0,A,SMALL
+Banana 3,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 3\r0_100_100.jpg,0.2259,18.82,165.65,111.24,933,50,100,1,0,A,SMALL
+Banana 3,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 3\r0_101_100.jpg,0.2251,18.95,165.69,111.22,930,50,100,1,0,A,SMALL
+Banana 3,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 3\r0_102_100.jpg,0.2278,18.86,165.93,110.92,936,51,100,1,0,A,SMALL
+Banana 3,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 3\r0_104_100.jpg,0.2326,18.83,166.86,110.06,909,53,100,1,0,A,SMALL
+Banana 4,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 4\r1_0_100.jpg,0.2459,24.3,98.62,99.88,807,31,100,1,0,A,MEDIUM
+Banana 4,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 4\r1_100_100.jpg,0.3126,25.67,116.21,81.41,968,100,91,1,0,A,MEDIUM
+Banana 4,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 4\r1_101_100.jpg,0.316,25.53,116.61,81.2,978,100,93,1,0,A,MEDIUM
+Banana 4,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 4\r1_102_100.jpg,0.315,25.3,115.53,81.59,969,100,93,1,0,A,MEDIUM
+Banana 4,Banana,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana 4\r1_104_100.jpg,0.3146,25.05,115.27,81.38,958,100,93,1,0,A,MEDIUM
+Banana Lady Finger 1,Banana Lady Finger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Lady Finger 1\0_100.jpg,0.2812,25.25,173.31,184.93,1128,82,100,1,0,A,MEDIUM
+Banana Lady Finger 1,Banana Lady Finger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Lady Finger 1\100_100.jpg,0.2893,26.93,185.41,179.0,1067,84,100,1,0,A,MEDIUM
+Banana Lady Finger 1,Banana Lady Finger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Lady Finger 1\101_100.jpg,0.2884,27.38,184.36,178.98,1057,84,100,1,0,A,MEDIUM
+Banana Lady Finger 1,Banana Lady Finger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Lady Finger 1\102_100.jpg,0.2898,26.93,182.81,179.08,1100,82,100,1,0,A,MEDIUM
+Banana Lady Finger 1,Banana Lady Finger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Lady Finger 1\103_100.jpg,0.2879,26.98,183.17,178.93,1071,82,100,1,0,A,MEDIUM
+Banana Red 1,Banana Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Red 1\0_100.jpg,0.2828,105.0,168.56,119.73,1049,100,56,1,0,A,MEDIUM
+Banana Red 1,Banana Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Red 1\100_100.jpg,0.3844,156.11,169.95,77.23,1143,55,100,1,0,A,MEDIUM
+Banana Red 1,Banana Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Red 1\101_100.jpg,0.3908,156.5,169.94,75.61,1109,58,100,1,0,A,MEDIUM
+Banana Red 1,Banana Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Red 1\102_100.jpg,0.3952,156.58,171.35,74.7,1018,62,100,1,0,A,MEDIUM
+Banana Red 1,Banana Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Banana Red 1\103_100.jpg,0.4176,156.18,171.62,73.87,1036,64,100,1,0,A,MEDIUM
+Bean pod 1,Bean pod,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Bean pod 1\r1_0_100.jpg,0.0994,22.82,76.99,179.62,658,96,18,1,0,A,MEDIUM
+Bean pod 1,Bean pod,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Bean pod 1\r1_100_100.jpg,0.0943,21.45,104.84,148.49,892,97,21,1,0,A,MEDIUM
+Bean pod 1,Bean pod,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Bean pod 1\r1_101_100.jpg,0.0992,21.36,102.54,148.03,937,97,22,1,0,A,MEDIUM
+Bean pod 1,Bean pod,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Bean pod 1\r1_102_100.jpg,0.1064,21.45,102.57,147.55,974,98,23,1,0,A,MEDIUM
+Bean pod 1,Bean pod,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Bean pod 1\r1_104_100.jpg,0.1194,20.73,102.48,147.81,1033,100,25,1,0,A,MEDIUM
+Beetroot 1,Beetroot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Beetroot 1\0_100.jpg,0.3787,23.94,45.69,80.91,678,61,97,1,0,A,MEDIUM
+Beetroot 1,Beetroot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Beetroot 1\100_100.jpg,0.3985,23.42,49.3,82.69,768,63,97,1,0,A,MEDIUM
+Beetroot 1,Beetroot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Beetroot 1\101_100.jpg,0.3986,23.87,49.5,82.85,761,63,97,1,0,A,MEDIUM
+Beetroot 1,Beetroot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Beetroot 1\102_100.jpg,0.3983,22.96,49.54,82.52,772,63,96,1,0,A,MEDIUM
+Beetroot 1,Beetroot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Beetroot 1\103_100.jpg,0.3969,22.45,49.88,82.88,748,63,96,1,0,A,MEDIUM
+Blackberry 1,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 1\r0_0_100.jpg,0.5534,37.09,70.93,27.62,1555,76,100,1,0,A,MEDIUM
+Blackberry 1,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 1\r0_100_100.jpg,0.5428,37.84,73.52,26.67,1419,73,100,1,0,A,MEDIUM
+Blackberry 1,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 1\r0_101_100.jpg,0.5423,38.18,74.06,26.68,1440,73,100,1,0,A,MEDIUM
+Blackberry 1,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 1\r0_102_100.jpg,0.5388,39.69,74.34,26.8,1452,72,100,1,0,A,MEDIUM
+Blackberry 1,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 1\r0_104_100.jpg,0.5482,38.82,73.67,27.22,1490,73,100,1,0,A,MEDIUM
+Blackberry 2,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 2\r0_0_100.jpg,0.4773,109.61,123.11,164.97,3238,100,65,1,0,A,SMALL
+Blackberry 2,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 2\r0_100_100.jpg,0.3517,109.69,109.43,110.32,1434,81,59,1,0,A,SMALL
+Blackberry 2,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 2\r0_101_100.jpg,0.3475,109.48,110.45,110.14,1433,81,58,1,0,A,SMALL
+Blackberry 2,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 2\r0_102_100.jpg,0.3382,109.72,110.63,110.74,1414,80,57,1,0,A,SMALL
+Blackberry 2,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 2\r0_104_100.jpg,0.3272,109.79,110.67,110.92,1384,79,56,1,0,A,SMALL
+Blackberry 3,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 3\r0_0_100.jpg,0.5949,27.94,104.77,33.95,1213,100,85,0,0,B,LARGE
+Blackberry 3,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 3\r0_100_100.jpg,0.7158,32.85,77.26,27.63,1492,96,100,0,0,B,LARGE
+Blackberry 3,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 3\r0_101_100.jpg,0.7169,32.83,78.64,27.04,1468,97,100,0,0,B,LARGE
+Blackberry 3,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 3\r0_102_100.jpg,0.7235,34.32,77.66,28.29,1520,100,100,0,0,B,LARGE
+Blackberry 3,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 3\r0_104_100.jpg,0.725,34.14,78.48,28.56,1465,100,100,0,0,B,LARGE
+Blackberry 4,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 4\r0_0_100.jpg,0.5727,108.76,94.25,130.99,2965,75,100,0,0,B,LARGE
+Blackberry 4,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 4\r0_100_100.jpg,0.5308,109.25,92.53,130.26,2820,74,100,0,0,B,LARGE
+Blackberry 4,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 4\r0_101_100.jpg,0.5294,109.24,92.79,129.89,2845,75,100,0,0,B,LARGE
+Blackberry 4,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 4\r0_102_100.jpg,0.53,109.43,93.52,130.34,2830,75,100,0,0,B,LARGE
+Blackberry 4,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 4\r0_104_100.jpg,0.5317,109.4,92.99,129.89,2797,75,100,0,0,B,LARGE
+Blackberry 5,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 5\r0_0_100.jpg,0.4963,21.15,166.54,60.74,1738,71,100,0,0,B,SMALL
+Blackberry 5,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 5\r0_100_100.jpg,0.4929,6.92,193.34,90.87,1434,66,100,0,0,B,SMALL
+Blackberry 5,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 5\r0_101_100.jpg,0.4948,6.65,193.31,90.94,1447,66,100,0,0,B,SMALL
+Blackberry 5,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 5\r0_102_100.jpg,0.4971,6.59,192.71,90.92,1450,67,100,0,0,B,SMALL
+Blackberry 5,Blackberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blackberry 5\r0_104_100.jpg,0.4987,7.7,193.03,90.52,1431,67,100,0,0,B,SMALL
+Blueberry 1,Blueberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blueberry 1\0_100.jpg,0.5651,102.61,85.62,50.07,831,100,72,1,0,A,MEDIUM
+Blueberry 1,Blueberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blueberry 1\100_100.jpg,0.5685,106.5,93.54,55.85,813,100,72,1,0,A,MEDIUM
+Blueberry 1,Blueberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blueberry 1\101_100.jpg,0.5627,107.02,94.2,56.35,797,100,72,1,0,A,MEDIUM
+Blueberry 1,Blueberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blueberry 1\102_100.jpg,0.5625,106.68,94.16,56.12,798,100,72,1,0,A,MEDIUM
+Blueberry 1,Blueberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Blueberry 1\103_100.jpg,0.5688,107.08,94.22,56.34,808,100,73,1,0,A,MEDIUM
+Cabbage red 1,Cabbage red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage red 1\r1_0_100.jpg,0.6422,141.33,66.19,95.56,1887,87,100,1,0,A,MEDIUM
+Cabbage red 1,Cabbage red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage red 1\r1_100_100.jpg,0.6987,125.01,53.81,90.19,1697,93,100,1,0,A,MEDIUM
+Cabbage red 1,Cabbage red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage red 1\r1_101_100.jpg,0.7082,122.39,52.83,90.34,1726,96,100,1,0,A,MEDIUM
+Cabbage red 1,Cabbage red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage red 1\r1_102_100.jpg,0.7074,122.59,52.27,90.09,1702,96,100,1,0,A,MEDIUM
+Cabbage red 1,Cabbage red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage red 1\r1_104_100.jpg,0.7157,120.78,49.45,90.33,1777,96,100,1,0,A,MEDIUM
+Cabbage White 1,Cabbage White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage White 1\r0_0_100.jpg,0.5572,36.82,91.71,152.02,2185,100,96,1,0,A,MEDIUM
+Cabbage White 1,Cabbage White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage White 1\r0_100_100.jpg,0.5719,36.02,99.04,143.52,1733,100,88,1,0,A,MEDIUM
+Cabbage White 1,Cabbage White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage White 1\r0_101_100.jpg,0.5675,35.97,99.01,142.93,1688,100,88,1,0,A,MEDIUM
+Cabbage White 1,Cabbage White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage White 1\r0_102_100.jpg,0.5863,36.04,99.03,143.88,1755,100,87,1,0,A,MEDIUM
+Cabbage White 1,Cabbage White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cabbage White 1\r0_104_100.jpg,0.5759,35.94,99.81,142.92,1778,100,86,1,0,A,MEDIUM
+Cactus fruit 1,Cactus fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit 1\0_100.jpg,0.3428,24.32,131.0,138.61,1055,51,100,1,0,A,MEDIUM
+Cactus fruit 1,Cactus fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit 1\100_100.jpg,0.3689,22.86,137.27,154.89,1328,54,100,1,0,A,MEDIUM
+Cactus fruit 1,Cactus fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit 1\101_100.jpg,0.3699,22.54,137.51,155.35,1348,54,100,1,0,A,MEDIUM
+Cactus fruit 1,Cactus fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit 1\102_100.jpg,0.369,22.45,138.16,155.89,1318,53,100,1,0,A,MEDIUM
+Cactus fruit 1,Cactus fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit 1\103_100.jpg,0.3619,22.54,138.44,157.13,1382,52,100,1,0,A,MEDIUM
+Cactus fruit green 1,Cactus fruit green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit green 1\r0_0_100.jpg,0.3404,60.6,56.01,117.27,1029,50,98,1,0,A,MEDIUM
+Cactus fruit green 1,Cactus fruit green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit green 1\r0_100_100.jpg,0.3453,61.31,66.28,118.51,1264,49,98,1,0,A,MEDIUM
+Cactus fruit green 1,Cactus fruit green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit green 1\r0_101_100.jpg,0.3542,61.35,66.95,118.52,1272,50,100,1,0,A,MEDIUM
+Cactus fruit green 1,Cactus fruit green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit green 1\r0_102_100.jpg,0.3452,61.26,66.79,118.44,1270,49,98,1,0,A,MEDIUM
+Cactus fruit green 1,Cactus fruit green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit green 1\r0_104_100.jpg,0.3547,61.18,66.58,118.73,1282,50,100,1,0,A,MEDIUM
+Cactus fruit red 1,Cactus fruit red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit red 1\r0_0_100.jpg,0.4309,58.05,146.29,139.88,1043,61,99,1,0,A,MEDIUM
+Cactus fruit red 1,Cactus fruit red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit red 1\r0_100_100.jpg,0.4575,72.93,151.7,138.36,1056,63,100,1,0,A,MEDIUM
+Cactus fruit red 1,Cactus fruit red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit red 1\r0_101_100.jpg,0.4556,70.94,151.92,138.37,1037,63,100,1,0,A,MEDIUM
+Cactus fruit red 1,Cactus fruit red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit red 1\r0_102_100.jpg,0.4561,73.85,151.91,138.85,1023,63,100,1,0,A,MEDIUM
+Cactus fruit red 1,Cactus fruit red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cactus fruit red 1\r0_104_100.jpg,0.4563,71.57,152.69,138.97,1009,63,100,1,0,A,MEDIUM
+Caju seed 1,Caju seed,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Caju seed 1\r0_0_100.jpg,0.542,16.18,184.29,118.34,1043,78,100,1,0,A,MEDIUM
+Caju seed 1,Caju seed,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Caju seed 1\r0_100_100.jpg,0.5496,18.33,164.6,137.03,779,100,96,1,0,A,MEDIUM
+Caju seed 1,Caju seed,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Caju seed 1\r0_101_100.jpg,0.5397,17.86,165.18,136.72,779,100,96,1,0,A,MEDIUM
+Caju seed 1,Caju seed,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Caju seed 1\r0_102_100.jpg,0.5385,17.72,165.54,136.48,781,100,96,1,0,A,MEDIUM
+Caju seed 1,Caju seed,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Caju seed 1\r0_104_100.jpg,0.5467,17.61,168.87,134.92,709,100,96,1,0,A,MEDIUM
+Cantaloupe 1,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 1\0_100.jpg,0.2431,19.96,157.6,214.94,750,79,81,1,0,A,SMALL
+Cantaloupe 1,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 1\10_100.jpg,0.2612,19.53,161.18,216.76,713,81,82,1,0,A,SMALL
+Cantaloupe 1,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 1\11_100.jpg,0.2612,19.44,161.47,216.79,685,82,82,1,0,A,SMALL
+Cantaloupe 1,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 1\12_100.jpg,0.2583,19.41,161.6,216.55,684,80,81,1,0,A,SMALL
+Cantaloupe 1,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 1\13_100.jpg,0.2573,19.47,161.66,216.15,721,80,81,1,0,A,SMALL
+Cantaloupe 2,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 2\100_100.jpg,0.6714,20.21,104.52,201.05,1483,96,100,1,0,A,LARGE
+Cantaloupe 2,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 2\101_100.jpg,0.6933,20.33,103.55,202.43,1532,96,100,1,0,A,LARGE
+Cantaloupe 2,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 2\102_100.jpg,0.6753,20.18,104.4,202.12,1527,94,100,1,0,A,LARGE
+Cantaloupe 2,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 2\103_100.jpg,0.6842,20.33,104.26,202.45,1523,96,100,1,0,A,LARGE
+Cantaloupe 2,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 2\104_100.jpg,0.6886,20.29,103.06,204.03,1665,96,100,1,0,A,LARGE
+Cantaloupe 3,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 3\r0_0_100.jpg,0.4966,21.67,96.25,175.75,1308,81,100,1,0,A,MEDIUM
+Cantaloupe 3,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 3\r0_100_100.jpg,0.6882,20.11,102.95,203.79,1548,91,100,1,0,A,MEDIUM
+Cantaloupe 3,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 3\r0_101_100.jpg,0.6877,20.16,103.09,203.98,1586,91,100,1,0,A,MEDIUM
+Cantaloupe 3,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 3\r0_102_100.jpg,0.6869,20.13,103.08,204.58,1602,91,100,1,0,A,MEDIUM
+Cantaloupe 3,Cantaloupe,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cantaloupe 3\r0_104_100.jpg,0.6875,20.01,103.04,205.23,1605,91,100,1,0,A,MEDIUM
+Carrot 1,Carrot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Carrot 1\r0_0_100.jpg,0.2206,9.54,157.82,154.32,673,31,100,1,0,A,MEDIUM
+Carrot 1,Carrot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Carrot 1\r0_100_100.jpg,0.2213,9.25,161.3,150.48,592,28,100,1,0,A,MEDIUM
+Carrot 1,Carrot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Carrot 1\r0_101_100.jpg,0.2204,9.16,161.22,150.8,578,28,100,1,0,A,MEDIUM
+Carrot 1,Carrot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Carrot 1\r0_102_100.jpg,0.2195,9.18,161.1,150.56,588,28,100,1,0,A,MEDIUM
+Carrot 1,Carrot,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Carrot 1\r0_104_100.jpg,0.2214,9.08,161.26,150.84,596,28,100,1,0,A,MEDIUM
+Cauliflower 1,Cauliflower,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cauliflower 1\0_100.jpg,0.5602,22.3,87.68,119.03,3151,100,98,1,0,A,MEDIUM
+Cauliflower 1,Cauliflower,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cauliflower 1\100_100.jpg,0.4754,22.77,101.63,108.12,2277,96,88,1,0,A,MEDIUM
+Cauliflower 1,Cauliflower,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cauliflower 1\101_100.jpg,0.4736,22.7,101.37,107.64,2258,96,88,1,0,A,MEDIUM
+Cauliflower 1,Cauliflower,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cauliflower 1\102_100.jpg,0.4755,22.88,101.89,107.43,2262,96,89,1,0,A,MEDIUM
+Cauliflower 1,Cauliflower,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cauliflower 1\103_100.jpg,0.4702,22.74,101.7,106.65,2243,97,88,1,0,A,MEDIUM
+Cherimoya 1,Cherimoya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherimoya 1\r0_0_100.jpg,0.6116,28.79,72.01,88.12,1309,84,100,1,0,A,MEDIUM
+Cherimoya 1,Cherimoya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherimoya 1\r0_100_100.jpg,0.6241,24.06,81.15,89.76,1579,84,100,1,0,A,MEDIUM
+Cherimoya 1,Cherimoya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherimoya 1\r0_101_100.jpg,0.6244,24.16,81.48,89.69,1584,84,100,1,0,A,MEDIUM
+Cherimoya 1,Cherimoya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherimoya 1\r0_102_100.jpg,0.6199,23.58,81.3,89.84,1526,83,100,1,0,A,MEDIUM
+Cherimoya 1,Cherimoya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherimoya 1\r0_104_100.jpg,0.621,23.88,81.7,89.95,1515,83,100,1,0,A,MEDIUM
+Cherry 1,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 1\0_100.jpg,0.6647,42.33,165.11,39.61,1720,90,100,1,1,B,SMALL
+Cherry 1,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 1\100_100.jpg,0.7143,68.92,197.55,42.8,1319,100,96,1,1,B,SMALL
+Cherry 1,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 1\101_100.jpg,0.7153,68.41,197.74,42.33,1295,100,96,1,1,B,SMALL
+Cherry 1,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 1\102_100.jpg,0.7264,74.64,197.93,41.78,1221,100,97,1,1,B,SMALL
+Cherry 1,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 1\103_100.jpg,0.727,70.93,197.96,41.99,1226,100,97,1,1,B,SMALL
+Cherry 2,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 2\105_100.jpg,0.6877,159.88,149.72,124.82,1374,91,100,1,0,A,SMALL
+Cherry 2,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 2\106_100.jpg,0.6894,162.25,150.1,124.78,1417,92,100,1,0,A,SMALL
+Cherry 2,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 2\107_100.jpg,0.6944,159.91,149.26,124.8,1429,92,100,1,0,A,SMALL
+Cherry 2,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 2\108_100.jpg,0.6958,162.61,150.09,124.97,1465,92,100,1,0,A,SMALL
+Cherry 2,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 2\109_100.jpg,0.6974,160.86,150.74,124.72,1456,92,100,1,0,A,SMALL
+Cherry 3,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 3\r0_0_100.jpg,0.7395,170.3,109.38,134.3,1670,100,100,1,0,A,LARGE
+Cherry 3,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 3\r0_100_100.jpg,0.6758,167.86,90.2,119.86,1883,87,100,1,0,A,LARGE
+Cherry 3,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 3\r0_101_100.jpg,0.6799,167.65,90.04,120.54,1951,88,100,1,0,A,LARGE
+Cherry 3,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 3\r0_102_100.jpg,0.685,168.03,90.72,121.38,1976,88,100,1,0,A,LARGE
+Cherry 3,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 3\r0_104_100.jpg,0.692,167.7,91.99,121.73,2025,89,100,1,0,A,LARGE
+Cherry 4,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 4\r0_0_100.jpg,0.7157,170.15,162.62,153.64,1095,100,88,1,0,A,MEDIUM
+Cherry 4,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 4\r0_100_100.jpg,0.6846,163.81,151.84,125.63,1289,90,100,1,0,A,MEDIUM
+Cherry 4,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 4\r0_101_100.jpg,0.6915,165.81,152.39,125.48,1224,91,100,1,0,A,MEDIUM
+Cherry 4,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 4\r0_102_100.jpg,0.6924,164.08,152.0,124.94,1223,91,100,1,0,A,MEDIUM
+Cherry 4,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 4\r0_104_100.jpg,0.7002,164.13,152.14,124.6,1205,92,100,1,0,A,MEDIUM
+Cherry 5,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 5\r0_0_100.jpg,0.717,124.65,23.62,90.34,2252,96,100,1,0,A,LARGE
+Cherry 5,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 5\r0_100_100.jpg,0.7284,119.61,21.17,84.91,1653,100,100,1,0,A,LARGE
+Cherry 5,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 5\r0_101_100.jpg,0.7274,119.06,21.08,84.8,1660,100,100,1,0,A,LARGE
+Cherry 5,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 5\r0_102_100.jpg,0.722,119.5,21.29,85.21,1618,100,100,1,0,A,LARGE
+Cherry 5,Cherry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry 5\r0_104_100.jpg,0.7222,123.09,21.53,85.55,1612,100,100,1,0,A,LARGE
+Cherry Rainier 1,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 1\0_100.jpg,0.6913,173.31,155.58,211.12,2484,90,100,1,0,A,LARGE
+Cherry Rainier 1,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 1\10_100.jpg,0.7192,147.9,154.55,162.69,1960,91,100,1,0,A,LARGE
+Cherry Rainier 1,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 1\11_100.jpg,0.7183,145.69,154.05,162.63,2004,92,100,1,0,A,LARGE
+Cherry Rainier 1,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 1\123_100.jpg,0.7908,32.06,81.7,181.71,1567,100,100,1,0,A,LARGE
+Cherry Rainier 1,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 1\127_100.jpg,0.7801,32.44,81.88,181.18,1706,100,100,1,0,A,LARGE
+Cherry Rainier 2,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 2\r0_0_100.jpg,0.6387,17.45,112.74,175.11,1186,89,100,1,0,A,MEDIUM
+Cherry Rainier 2,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 2\r0_100_100.jpg,0.7431,24.26,84.04,185.01,861,100,96,1,0,A,MEDIUM
+Cherry Rainier 2,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 2\r0_101_100.jpg,0.745,24.2,83.44,184.91,856,100,96,1,0,A,MEDIUM
+Cherry Rainier 2,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 2\r0_102_100.jpg,0.7443,24.03,82.9,185.16,845,100,96,1,0,A,MEDIUM
+Cherry Rainier 2,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 2\r0_104_100.jpg,0.7352,24.42,82.06,185.18,834,100,95,1,0,A,MEDIUM
+Cherry Rainier 3,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 3\r0_0_100.jpg,0.512,37.57,142.36,229.37,947,100,96,1,0,A,SMALL
+Cherry Rainier 3,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 3\r0_100_100.jpg,0.6256,169.47,175.69,208.56,1390,85,100,1,0,A,SMALL
+Cherry Rainier 3,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 3\r0_101_100.jpg,0.6226,171.32,175.91,207.81,1380,84,100,1,0,A,SMALL
+Cherry Rainier 3,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 3\r0_102_100.jpg,0.6212,171.64,175.66,207.58,1364,84,100,1,0,A,SMALL
+Cherry Rainier 3,Cherry Rainier,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Rainier 3\r0_104_100.jpg,0.6208,173.64,175.23,206.48,1439,84,100,1,0,A,SMALL
+Cherry Sour 1,Cherry Sour,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Sour 1\r0_0_100.jpg,0.6377,163.65,155.91,163.55,1528,100,77,1,0,A,MEDIUM
+Cherry Sour 1,Cherry Sour,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Sour 1\r0_100_100.jpg,0.652,157.47,157.64,165.8,1459,100,81,1,0,A,MEDIUM
+Cherry Sour 1,Cherry Sour,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Sour 1\r0_101_100.jpg,0.6421,155.3,159.78,165.4,1445,100,81,1,0,A,MEDIUM
+Cherry Sour 1,Cherry Sour,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Sour 1\r0_102_100.jpg,0.6524,158.81,160.13,165.28,1437,100,82,1,0,A,MEDIUM
+Cherry Sour 1,Cherry Sour,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Sour 1\r0_104_100.jpg,0.6536,156.94,161.75,165.24,1413,100,82,1,0,A,MEDIUM
+Cherry Wax 1,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 1\r0_0_100.jpg,0.719,18.8,185.13,130.82,760,100,100,0,0,B,MEDIUM
+Cherry Wax 1,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 1\r0_100_100.jpg,0.7109,20.44,175.06,132.24,731,96,100,0,0,B,MEDIUM
+Cherry Wax 1,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 1\r0_101_100.jpg,0.711,20.56,175.86,131.99,729,96,100,0,0,B,MEDIUM
+Cherry Wax 1,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 1\r0_102_100.jpg,0.7102,20.46,175.56,132.22,725,96,100,0,0,B,MEDIUM
+Cherry Wax 1,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 1\r0_104_100.jpg,0.7096,20.44,176.03,131.93,709,96,100,0,0,B,MEDIUM
+Cherry Wax 2,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 2\r0_0_100.jpg,0.7308,9.87,206.24,125.23,704,100,100,0,0,B,MEDIUM
+Cherry Wax 2,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 2\r0_100_100.jpg,0.7307,15.35,192.27,135.71,704,100,100,0,0,B,MEDIUM
+Cherry Wax 2,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 2\r0_101_100.jpg,0.718,15.54,193.34,134.68,707,100,100,0,0,B,MEDIUM
+Cherry Wax 2,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 2\r0_102_100.jpg,0.7226,15.53,192.54,135.36,708,100,100,0,0,B,MEDIUM
+Cherry Wax 2,Cherry Wax,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax 2\r0_104_100.jpg,0.7147,15.8,193.69,133.83,671,100,100,0,0,B,MEDIUM
+Cherry Wax Black 1,Cherry Wax Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Black 1\0_100.jpg,0.7447,158.52,126.06,36.82,1159,100,95,1,0,A,MEDIUM
+Cherry Wax Black 1,Cherry Wax Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Black 1\100_100.jpg,0.7492,156.13,114.93,35.0,1281,100,100,1,0,A,MEDIUM
+Cherry Wax Black 1,Cherry Wax Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Black 1\101_100.jpg,0.7481,156.19,114.49,35.02,1294,100,100,1,0,A,MEDIUM
+Cherry Wax Black 1,Cherry Wax Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Black 1\102_100.jpg,0.7463,153.77,111.06,34.95,1321,100,100,1,0,A,MEDIUM
+Cherry Wax Black 1,Cherry Wax Black,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Black 1\103_100.jpg,0.7449,156.99,111.19,34.66,1316,100,100,1,0,A,MEDIUM
+Cherry Wax Red 1,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 1\0_100.jpg,0.7678,111.73,210.85,84.22,1340,100,100,1,0,A,MEDIUM
+Cherry Wax Red 1,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 1\100_100.jpg,0.7772,115.75,213.23,85.51,1218,100,100,1,0,A,MEDIUM
+Cherry Wax Red 1,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 1\101_100.jpg,0.7768,113.88,212.95,85.65,1220,100,100,1,0,A,MEDIUM
+Cherry Wax Red 1,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 1\102_100.jpg,0.7756,113.52,212.79,85.72,1216,100,100,1,0,A,MEDIUM
+Cherry Wax Red 1,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 1\103_100.jpg,0.7629,115.31,210.94,86.99,1155,100,100,1,0,A,MEDIUM
+Cherry Wax Red 2,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 2\r0_0_100.jpg,0.7836,166.81,137.75,137.51,1278,100,100,1,0,A,LARGE
+Cherry Wax Red 2,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 2\r0_100_100.jpg,0.7682,170.41,117.61,128.58,1619,100,100,1,0,A,LARGE
+Cherry Wax Red 2,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 2\r0_101_100.jpg,0.7675,170.33,117.4,128.22,1629,100,100,1,0,A,LARGE
+Cherry Wax Red 2,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 2\r0_102_100.jpg,0.7673,171.22,118.02,128.39,1608,100,100,1,0,A,LARGE
+Cherry Wax Red 2,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 2\r0_104_100.jpg,0.7633,170.6,118.72,128.61,1596,100,100,1,0,A,LARGE
+Cherry Wax Red 3,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 3\r0_0_100.jpg,0.7632,39.56,167.41,84.79,997,100,100,1,0,A,SMALL
+Cherry Wax Red 3,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 3\r0_100_100.jpg,0.7241,45.03,170.06,84.73,1028,94,100,1,0,A,SMALL
+Cherry Wax Red 3,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 3\r0_101_100.jpg,0.7239,42.14,171.32,84.21,1016,94,100,1,0,A,SMALL
+Cherry Wax Red 3,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 3\r0_102_100.jpg,0.7229,45.11,171.01,84.2,994,92,100,1,0,A,SMALL
+Cherry Wax Red 3,Cherry Wax Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Red 3\r0_104_100.jpg,0.7367,44.09,170.06,85.17,971,96,100,1,0,A,SMALL
+Cherry Wax Yellow 1,Cherry Wax Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Yellow 1\0_100.jpg,0.5122,13.43,202.65,182.94,376,90,90,1,0,A,MEDIUM
+Cherry Wax Yellow 1,Cherry Wax Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Yellow 1\100_100.jpg,0.5461,13.93,205.78,188.36,349,90,92,1,0,A,MEDIUM
+Cherry Wax Yellow 1,Cherry Wax Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Yellow 1\108_100.jpg,0.5371,14.08,204.42,188.17,374,93,92,1,0,A,MEDIUM
+Cherry Wax Yellow 1,Cherry Wax Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Yellow 1\109_100.jpg,0.5393,14.13,204.6,187.95,377,93,92,1,0,A,MEDIUM
+Cherry Wax Yellow 1,Cherry Wax Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cherry Wax Yellow 1\10_100.jpg,0.5109,13.36,203.93,182.15,353,90,89,1,0,A,MEDIUM
+Chestnut 1,Chestnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Chestnut 1\0_100.jpg,0.4869,92.63,90.0,79.08,921,100,61,1,0,A,MEDIUM
+Chestnut 1,Chestnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Chestnut 1\100_100.jpg,0.4474,54.48,106.59,78.21,819,100,58,1,0,A,MEDIUM
+Chestnut 1,Chestnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Chestnut 1\10_100.jpg,0.4805,66.73,88.46,77.2,865,100,61,1,0,A,MEDIUM
+Chestnut 1,Chestnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Chestnut 1\110_100.jpg,0.4622,55.93,106.98,80.34,870,100,59,1,0,A,MEDIUM
+Chestnut 1,Chestnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Chestnut 1\111_100.jpg,0.4633,55.92,107.04,80.95,877,100,60,1,0,A,MEDIUM
+Clementine 1,Clementine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Clementine 1\10_100.jpg,0.7335,10.36,201.62,228.32,941,100,96,1,0,A,MEDIUM
+Clementine 1,Clementine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Clementine 1\118_100.jpg,0.6996,9.88,202.78,226.87,914,100,88,1,0,A,MEDIUM
+Clementine 1,Clementine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Clementine 1\119_100.jpg,0.6994,9.99,202.78,227.12,923,100,88,1,0,A,MEDIUM
+Clementine 1,Clementine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Clementine 1\11_100.jpg,0.7044,10.18,201.0,227.84,961,100,91,1,0,A,MEDIUM
+Clementine 1,Clementine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Clementine 1\120_100.jpg,0.6999,9.47,202.52,227.12,945,100,88,1,0,A,MEDIUM
+Cocos 1,Cocos,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cocos 1\100_100.jpg,0.6048,15.33,84.55,111.98,1052,80,100,1,0,A,MEDIUM
+Cocos 1,Cocos,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cocos 1\101_100.jpg,0.6072,15.7,84.62,112.15,1154,80,100,1,0,A,MEDIUM
+Cocos 1,Cocos,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cocos 1\102_100.jpg,0.6063,15.52,84.71,112.0,1111,80,100,1,0,A,MEDIUM
+Cocos 1,Cocos,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cocos 1\103_100.jpg,0.6099,16.19,84.46,112.76,1191,80,100,1,0,A,MEDIUM
+Cocos 1,Cocos,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cocos 1\104_100.jpg,0.6085,15.77,85.54,112.74,1133,79,100,1,0,A,MEDIUM
+Corn 1,Corn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn 1\0_100.jpg,0.3042,22.69,187.57,166.74,985,37,100,1,0,A,MEDIUM
+Corn 1,Corn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn 1\101_100.jpg,0.3028,21.85,187.25,160.82,1232,38,100,1,0,A,MEDIUM
+Corn 1,Corn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn 1\102_100.jpg,0.3021,21.89,187.72,160.56,1220,38,100,1,0,A,MEDIUM
+Corn 1,Corn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn 1\103_100.jpg,0.3009,21.8,188.67,160.19,1112,38,100,1,0,A,MEDIUM
+Corn 1,Corn,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn 1\106_100.jpg,0.3002,21.83,188.94,159.81,1112,37,100,1,0,A,MEDIUM
+Corn Husk 1,Corn Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn Husk 1\102_100.jpg,0.2157,47.9,47.97,129.94,742,30,100,1,0,A,MEDIUM
+Corn Husk 1,Corn Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn Husk 1\103_100.jpg,0.2147,48.04,47.19,130.17,730,30,100,1,0,A,MEDIUM
+Corn Husk 1,Corn Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn Husk 1\104_100.jpg,0.2139,47.69,47.49,130.7,725,30,100,1,0,A,MEDIUM
+Corn Husk 1,Corn Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn Husk 1\105_100.jpg,0.215,48.57,47.33,130.62,733,30,100,1,0,A,MEDIUM
+Corn Husk 1,Corn Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Corn Husk 1\106_100.jpg,0.2135,48.39,47.74,130.74,725,29,100,1,0,A,MEDIUM
+Cucumber 1,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 1\r0_0_100.jpg,0.3227,51.95,77.68,65.98,636,41,100,1,0,A,MEDIUM
+Cucumber 1,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 1\r0_100_100.jpg,0.3368,53.26,74.5,67.88,648,46,100,1,0,A,MEDIUM
+Cucumber 1,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 1\r0_101_100.jpg,0.3361,53.19,74.39,67.89,646,46,100,1,0,A,MEDIUM
+Cucumber 1,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 1\r0_102_100.jpg,0.3351,53.23,74.46,67.56,641,46,100,1,0,A,MEDIUM
+Cucumber 1,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 1\r0_104_100.jpg,0.3346,53.02,74.68,67.26,643,46,100,1,0,A,MEDIUM
+Cucumber 10,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 10\r0_0_100.jpg,0.4247,33.68,129.54,40.9,672,65,99,1,0,A,LARGE
+Cucumber 10,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 10\r0_100_100.jpg,0.3787,31.14,135.41,43.64,788,58,99,1,0,A,LARGE
+Cucumber 10,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 10\r0_101_100.jpg,0.3762,31.38,135.6,43.77,791,58,99,1,0,A,LARGE
+Cucumber 10,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 10\r0_102_100.jpg,0.376,31.18,134.05,43.89,789,58,99,1,0,A,LARGE
+Cucumber 10,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 10\r0_104_100.jpg,0.3785,31.15,133.66,43.78,792,59,99,1,0,A,LARGE
+Cucumber 11,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 11\r0_0_100.jpg,0.3374,27.82,147.85,107.83,1388,46,100,1,0,A,LARGE
+Cucumber 11,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 11\r0_100_100.jpg,0.3105,28.84,153.36,88.79,1444,42,100,1,0,A,LARGE
+Cucumber 11,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 11\r0_101_100.jpg,0.3104,29.0,153.7,88.65,1468,42,100,1,0,A,LARGE
+Cucumber 11,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 11\r0_102_100.jpg,0.3115,28.85,151.88,89.2,1476,42,100,1,0,A,LARGE
+Cucumber 11,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 11\r0_104_100.jpg,0.3152,28.86,150.96,89.56,1502,43,100,1,0,A,LARGE
+Cucumber 12,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 12\0_100.jpg,0.3311,23.32,168.84,82.49,737,55,100,2,0,C,MEDIUM
+Cucumber 12,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 12\100_100.jpg,0.3834,26.27,171.31,93.7,735,55,100,2,0,C,MEDIUM
+Cucumber 12,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 12\101_100.jpg,0.3817,24.72,171.6,94.21,726,53,100,2,0,C,MEDIUM
+Cucumber 12,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 12\102_100.jpg,0.3846,24.53,172.31,94.04,739,53,100,2,0,C,MEDIUM
+Cucumber 12,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 12\103_100.jpg,0.381,24.81,173.04,94.37,759,52,100,2,0,C,MEDIUM
+Cucumber 13,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 13\0_100.jpg,0.4615,15.84,214.95,130.27,631,59,100,2,0,C,LARGE
+Cucumber 13,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 13\100_100.jpg,0.4657,16.7,214.98,132.4,798,61,100,2,0,C,LARGE
+Cucumber 13,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 13\101_100.jpg,0.4615,16.7,214.96,132.0,793,61,100,2,0,C,LARGE
+Cucumber 13,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 13\102_100.jpg,0.4636,16.95,214.06,132.3,843,61,100,2,0,C,LARGE
+Cucumber 13,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 13\103_100.jpg,0.4634,16.86,214.66,131.95,830,61,100,2,0,C,LARGE
+Cucumber 3,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 3\r0_0_100.jpg,0.403,84.26,162.21,64.37,803,100,60,1,0,A,LARGE
+Cucumber 3,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 3\r0_100_100.jpg,0.6723,95.92,190.82,48.02,1304,100,96,1,0,A,LARGE
+Cucumber 3,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 3\r0_101_100.jpg,0.6833,95.18,189.21,49.0,1333,100,100,1,0,A,LARGE
+Cucumber 3,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 3\r0_102_100.jpg,0.6905,96.11,190.48,49.61,1407,100,100,1,0,A,LARGE
+Cucumber 3,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 3\r0_104_100.jpg,0.6989,96.46,189.9,50.31,1338,100,100,1,0,A,LARGE
+Cucumber 4,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 4\r0_0_100.jpg,0.1528,31.5,107.46,80.38,717,24,90,1,0,A,SMALL
+Cucumber 4,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 4\r0_100_100.jpg,0.1583,32.12,104.23,86.89,744,22,91,1,0,A,SMALL
+Cucumber 4,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 4\r0_101_100.jpg,0.1578,32.7,103.99,86.75,748,22,91,1,0,A,SMALL
+Cucumber 4,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 4\r0_102_100.jpg,0.157,32.44,103.94,86.44,758,22,91,1,0,A,SMALL
+Cucumber 4,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 4\r0_104_100.jpg,0.1557,31.91,106.3,87.15,805,22,91,1,0,A,SMALL
+Cucumber 5,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 5\r0_0_100.jpg,0.2245,30.88,125.16,70.4,586,31,100,1,0,A,SMALL
+Cucumber 5,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 5\r0_100_100.jpg,0.2052,27.57,139.29,73.76,633,28,100,1,0,A,SMALL
+Cucumber 5,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 5\r0_101_100.jpg,0.2047,28.06,140.21,73.47,631,28,100,1,0,A,SMALL
+Cucumber 5,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 5\r0_102_100.jpg,0.2044,27.89,139.93,72.99,620,28,100,1,0,A,SMALL
+Cucumber 5,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 5\r0_104_100.jpg,0.2026,27.95,140.94,72.43,618,28,100,1,0,A,SMALL
+Cucumber 6,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 6\r0_0_100.jpg,0.1799,53.21,113.15,67.27,546,26,100,1,0,A,SMALL
+Cucumber 6,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 6\r0_100_100.jpg,0.1754,53.9,123.46,48.17,611,29,99,1,0,A,SMALL
+Cucumber 6,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 6\r0_101_100.jpg,0.1745,53.89,123.0,48.64,628,29,99,1,0,A,SMALL
+Cucumber 6,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 6\r0_102_100.jpg,0.1731,54.02,121.63,48.98,621,29,99,1,0,A,SMALL
+Cucumber 6,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 6\r0_104_100.jpg,0.1777,53.46,121.52,49.75,632,30,100,1,0,A,SMALL
+Cucumber 7,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 7\r0_0_100.jpg,0.2246,43.06,105.54,62.28,618,31,100,1,0,A,SMALL
+Cucumber 7,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 7\r0_100_100.jpg,0.2145,40.69,117.9,54.57,772,43,100,1,0,A,SMALL
+Cucumber 7,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 7\r0_101_100.jpg,0.2158,40.89,120.15,54.75,774,43,100,1,0,A,SMALL
+Cucumber 7,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 7\r0_102_100.jpg,0.2172,40.49,118.68,54.66,769,43,100,1,0,A,SMALL
+Cucumber 7,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 7\r0_104_100.jpg,0.2147,40.57,119.28,54.17,774,42,100,1,0,A,SMALL
+Cucumber 8,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 8\r0_0_100.jpg,0.2963,70.55,125.95,31.16,640,45,100,1,0,A,MEDIUM
+Cucumber 8,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 8\r0_100_100.jpg,0.3103,72.69,117.84,35.37,665,48,100,1,0,A,MEDIUM
+Cucumber 8,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 8\r0_101_100.jpg,0.3165,72.42,119.89,35.38,671,49,100,1,0,A,MEDIUM
+Cucumber 8,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 8\r0_102_100.jpg,0.3159,73.81,117.27,35.76,660,49,100,1,0,A,MEDIUM
+Cucumber 8,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 8\r0_104_100.jpg,0.3184,73.44,116.95,36.62,664,49,100,1,0,A,MEDIUM
+Cucumber 9,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 9\r0_0_100.jpg,0.2859,38.45,79.16,57.57,668,44,100,1,0,A,MEDIUM
+Cucumber 9,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 9\r0_100_100.jpg,0.3091,34.9,80.37,55.96,805,60,100,1,0,A,MEDIUM
+Cucumber 9,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 9\r0_101_100.jpg,0.3077,35.08,81.48,56.23,813,60,100,1,0,A,MEDIUM
+Cucumber 9,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 9\r0_102_100.jpg,0.3078,34.66,80.45,56.71,827,60,100,1,0,A,MEDIUM
+Cucumber 9,Cucumber,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Cucumber 9\r0_104_100.jpg,0.3115,34.83,81.12,57.33,827,61,100,1,0,A,MEDIUM
+Dates 1,Dates,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Dates 1\0_100.jpg,0.3667,139.11,83.88,88.18,1591,100,48,1,0,A,MEDIUM
+Dates 1,Dates,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Dates 1\13_100.jpg,0.3928,139.22,89.62,85.85,1659,100,51,1,0,A,MEDIUM
+Dates 1,Dates,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Dates 1\140_100.jpg,0.3666,123.14,94.8,80.91,1663,100,50,1,0,A,MEDIUM
+Dates 1,Dates,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Dates 1\141_100.jpg,0.3636,123.58,94.92,80.93,1638,100,50,1,0,A,MEDIUM
+Dates 1,Dates,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Dates 1\142_100.jpg,0.3617,123.34,94.34,81.44,1635,100,50,1,0,A,MEDIUM
+Eggplant 1,Eggplant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant 1\0_100.jpg,0.316,55.13,74.62,43.15,830,44,98,1,0,A,MEDIUM
+Eggplant 1,Eggplant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant 1\103_100.jpg,0.3386,57.13,70.94,46.14,985,53,100,1,0,A,MEDIUM
+Eggplant 1,Eggplant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant 1\10_100.jpg,0.3198,45.85,74.33,41.24,810,43,98,1,0,A,MEDIUM
+Eggplant 1,Eggplant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant 1\11_100.jpg,0.3202,46.91,74.04,41.11,807,44,98,1,0,A,MEDIUM
+Eggplant 1,Eggplant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant 1\12_100.jpg,0.3208,46.41,74.54,40.89,800,43,97,1,0,A,MEDIUM
+Eggplant long 1,Eggplant long,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant long 1\r0_0_100.jpg,0.0937,119.91,103.86,54.45,509,22,95,1,0,A,MEDIUM
+Eggplant long 1,Eggplant long,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant long 1\r0_100_100.jpg,0.0949,76.26,90.66,78.82,497,29,94,1,0,A,MEDIUM
+Eggplant long 1,Eggplant long,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant long 1\r0_101_100.jpg,0.0942,72.35,89.84,78.63,500,29,94,1,0,A,MEDIUM
+Eggplant long 1,Eggplant long,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant long 1\r0_102_100.jpg,0.0944,71.14,90.97,78.97,498,29,94,1,0,A,MEDIUM
+Eggplant long 1,Eggplant long,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Eggplant long 1\r0_104_100.jpg,0.094,79.41,90.2,79.43,507,29,94,1,0,A,MEDIUM
+Fig 1,Fig,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Fig 1\0_100.jpg,0.44,128.67,146.52,72.56,852,76,98,1,0,A,MEDIUM
+Fig 1,Fig,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Fig 1\100_100.jpg,0.4474,131.19,124.9,84.81,795,76,98,1,0,A,MEDIUM
+Fig 1,Fig,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Fig 1\101_100.jpg,0.4466,131.14,124.84,84.99,794,75,98,1,0,A,MEDIUM
+Fig 1,Fig,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Fig 1\102_100.jpg,0.4452,131.3,124.5,84.54,788,75,98,1,0,A,MEDIUM
+Fig 1,Fig,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Fig 1\103_100.jpg,0.4445,131.23,124.17,84.57,788,75,98,1,0,A,MEDIUM
+Ginger 2,Ginger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger 2\r0_0_100.jpg,0.234,19.09,103.61,125.61,1005,32,100,1,0,A,MEDIUM
+Ginger 2,Ginger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger 2\r0_100_100.jpg,0.2834,21.22,87.45,149.58,911,44,100,1,0,A,MEDIUM
+Ginger 2,Ginger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger 2\r0_101_100.jpg,0.293,21.43,86.53,149.28,931,46,100,1,0,A,MEDIUM
+Ginger 2,Ginger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger 2\r0_102_100.jpg,0.2957,21.39,86.68,149.47,970,47,100,1,0,A,MEDIUM
+Ginger 2,Ginger,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger 2\r0_104_100.jpg,0.3012,21.11,87.01,149.04,912,50,100,1,0,A,MEDIUM
+Ginger Root 1,Ginger Root,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger Root 1\100_100.jpg,0.4938,20.63,96.45,146.86,1450,100,79,1,0,A,MEDIUM
+Ginger Root 1,Ginger Root,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger Root 1\101_100.jpg,0.49,20.81,97.23,146.35,1434,100,79,1,0,A,MEDIUM
+Ginger Root 1,Ginger Root,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger Root 1\102_100.jpg,0.4868,20.5,97.41,146.44,1434,100,79,1,0,A,MEDIUM
+Ginger Root 1,Ginger Root,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger Root 1\103_100.jpg,0.4849,20.67,97.9,146.09,1427,100,79,1,0,A,MEDIUM
+Ginger Root 1,Ginger Root,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Ginger Root 1\104_100.jpg,0.4844,20.45,98.31,146.29,1445,100,78,1,0,A,MEDIUM
+Gooseberry 1,Gooseberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Gooseberry 1\r0_0_100.jpg,0.6385,44.59,126.85,40.23,816,88,100,1,0,A,MEDIUM
+Gooseberry 1,Gooseberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Gooseberry 1\r0_100_100.jpg,0.6357,39.47,125.74,38.05,791,87,100,1,0,A,MEDIUM
+Gooseberry 1,Gooseberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Gooseberry 1\r0_101_100.jpg,0.635,35.49,126.45,37.97,786,86,100,1,0,A,MEDIUM
+Gooseberry 1,Gooseberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Gooseberry 1\r0_102_100.jpg,0.6351,36.47,125.54,37.91,795,86,100,1,0,A,MEDIUM
+Gooseberry 1,Gooseberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Gooseberry 1\r0_104_100.jpg,0.6366,39.81,125.85,38.07,791,86,100,1,0,A,MEDIUM
+Granadilla 1,Granadilla,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Granadilla 1\0_100.jpg,0.428,17.11,152.93,162.31,683,72,90,1,0,A,MEDIUM
+Granadilla 1,Granadilla,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Granadilla 1\10_100.jpg,0.4505,17.39,152.44,164.63,789,70,93,1,0,A,MEDIUM
+Granadilla 1,Granadilla,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Granadilla 1\116_100.jpg,0.3958,17.77,150.36,166.96,682,65,84,1,0,A,MEDIUM
+Granadilla 1,Granadilla,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Granadilla 1\118_100.jpg,0.4009,18.78,149.32,166.66,718,66,86,1,0,A,MEDIUM
+Granadilla 1,Granadilla,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Granadilla 1\11_100.jpg,0.4481,17.54,152.55,164.45,793,70,92,1,0,A,MEDIUM
+Grape 1,Grape,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape 1\r0_0_100.jpg,0.6986,33.03,150.81,85.97,804,88,100,0,0,B,MEDIUM
+Grape 1,Grape,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape 1\r0_100_100.jpg,0.7163,33.65,161.03,82.32,862,91,100,0,0,B,MEDIUM
+Grape 1,Grape,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape 1\r0_101_100.jpg,0.7169,33.73,161.72,82.29,869,91,100,0,0,B,MEDIUM
+Grape 1,Grape,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape 1\r0_102_100.jpg,0.7164,33.72,161.02,82.31,849,91,100,0,0,B,MEDIUM
+Grape 1,Grape,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape 1\r0_104_100.jpg,0.7143,33.47,160.48,82.18,795,91,100,0,0,B,MEDIUM
+Grape Blue 1,Grape Blue,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Blue 1\0_100.jpg,0.7984,91.31,41.04,44.04,931,100,100,1,0,A,MEDIUM
+Grape Blue 1,Grape Blue,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Blue 1\100_100.jpg,0.7992,93.81,44.34,45.72,930,100,100,1,0,A,MEDIUM
+Grape Blue 1,Grape Blue,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Blue 1\101_100.jpg,0.8116,94.21,46.22,44.22,796,100,100,1,0,A,MEDIUM
+Grape Blue 1,Grape Blue,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Blue 1\102_100.jpg,0.8116,91.5,43.91,44.3,799,100,100,1,0,A,MEDIUM
+Grape Blue 1,Grape Blue,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Blue 1\103_100.jpg,0.8105,91.96,44.51,43.54,744,100,100,1,0,A,MEDIUM
+Grape Pink 1,Grape Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Pink 1\0_100.jpg,0.6481,29.35,187.66,100.78,773,82,100,1,0,A,MEDIUM
+Grape Pink 1,Grape Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Pink 1\100_100.jpg,0.662,9.01,170.08,113.38,902,82,100,1,0,A,MEDIUM
+Grape Pink 1,Grape Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Pink 1\101_100.jpg,0.6621,8.31,170.24,113.09,906,82,100,1,0,A,MEDIUM
+Grape Pink 1,Grape Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Pink 1\102_100.jpg,0.6603,9.38,169.92,113.69,901,82,100,1,0,A,MEDIUM
+Grape Pink 1,Grape Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape Pink 1\103_100.jpg,0.66,7.27,169.85,113.72,878,82,100,1,0,A,MEDIUM
+Grape White 1,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 1\0_100.jpg,0.6496,33.78,82.02,159.9,928,84,100,1,0,A,SMALL
+Grape White 1,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 1\100_100.jpg,0.6579,35.83,74.03,163.76,794,84,100,1,0,A,SMALL
+Grape White 1,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 1\103_100.jpg,0.6584,35.98,74.15,163.63,781,84,100,1,0,A,SMALL
+Grape White 1,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 1\104_100.jpg,0.6589,35.96,74.05,163.76,773,84,100,1,0,A,SMALL
+Grape White 1,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 1\105_100.jpg,0.6585,36.11,74.34,163.66,782,84,100,1,0,A,SMALL
+Grape White 2,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 2\100_100.jpg,0.7938,26.47,110.04,180.72,884,100,100,1,0,A,LARGE
+Grape White 2,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 2\101_100.jpg,0.7829,26.94,109.28,180.74,940,100,100,1,0,A,LARGE
+Grape White 2,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 2\102_100.jpg,0.7826,26.86,109.69,180.93,939,100,100,1,0,A,LARGE
+Grape White 2,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 2\103_100.jpg,0.7824,26.86,110.14,180.55,950,100,100,1,0,A,LARGE
+Grape White 2,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 2\104_100.jpg,0.7828,26.88,109.65,180.6,971,100,100,1,0,A,LARGE
+Grape White 3,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 3\0_100.jpg,0.691,23.45,168.65,132.44,1035,100,87,1,0,A,SMALL
+Grape White 3,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 3\100_100.jpg,0.774,23.44,173.37,135.94,1191,100,98,1,0,A,SMALL
+Grape White 3,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 3\101_100.jpg,0.7647,23.65,172.13,136.09,1241,100,96,1,0,A,SMALL
+Grape White 3,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 3\102_100.jpg,0.7633,23.75,172.83,135.6,1237,100,96,1,0,A,SMALL
+Grape White 3,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 3\103_100.jpg,0.7595,23.58,173.48,134.78,1186,100,97,1,0,A,SMALL
+Grape White 4,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 4\0_100.jpg,0.782,34.55,123.27,91.35,775,100,100,1,0,A,MEDIUM
+Grape White 4,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 4\100_100.jpg,0.7732,34.11,130.69,91.32,788,100,100,1,0,A,MEDIUM
+Grape White 4,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 4\101_100.jpg,0.77,34.24,128.78,92.09,844,100,100,1,0,A,MEDIUM
+Grape White 4,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 4\102_100.jpg,0.7781,34.36,129.29,91.65,805,100,100,1,0,A,MEDIUM
+Grape White 4,Grape White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grape White 4\108_100.jpg,0.766,33.9,127.98,91.45,826,100,100,1,0,A,MEDIUM
+Grapefruit Pink 1,Grapefruit Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit Pink 1\0_100.jpg,0.6794,11.08,184.64,209.65,766,100,90,1,0,A,MEDIUM
+Grapefruit Pink 1,Grapefruit Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit Pink 1\101_100.jpg,0.673,10.27,183.49,209.36,814,100,86,1,0,A,MEDIUM
+Grapefruit Pink 1,Grapefruit Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit Pink 1\109_100.jpg,0.6653,10.45,184.85,209.07,756,100,85,1,0,A,MEDIUM
+Grapefruit Pink 1,Grapefruit Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit Pink 1\10_100.jpg,0.678,12.93,183.99,212.7,863,100,88,1,0,A,MEDIUM
+Grapefruit Pink 1,Grapefruit Pink,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit Pink 1\111_100.jpg,0.6683,10.43,184.99,209.15,751,100,85,1,0,A,MEDIUM
+Grapefruit White 1,Grapefruit White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit White 1\0_100.jpg,0.2941,19.56,201.45,149.39,495,80,91,1,0,A,MEDIUM
+Grapefruit White 1,Grapefruit White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit White 1\100_100.jpg,0.3594,19.85,208.1,153.61,462,76,96,1,0,A,MEDIUM
+Grapefruit White 1,Grapefruit White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit White 1\101_100.jpg,0.3618,19.75,208.14,155.42,462,77,96,1,0,A,MEDIUM
+Grapefruit White 1,Grapefruit White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit White 1\102_100.jpg,0.3679,19.94,207.55,156.34,510,77,100,1,0,A,MEDIUM
+Grapefruit White 1,Grapefruit White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Grapefruit White 1\103_100.jpg,0.3686,19.74,207.28,156.75,510,77,100,1,0,A,MEDIUM
+Guava 1,Guava,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Guava 1\0_100.jpg,0.6817,23.75,172.11,133.54,1320,90,100,1,0,A,MEDIUM
+Guava 1,Guava,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Guava 1\10_100.jpg,0.6835,24.06,172.08,135.94,1331,89,100,1,0,A,MEDIUM
+Guava 1,Guava,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Guava 1\113_100.jpg,0.6491,25.1,175.57,132.99,1180,86,100,1,0,A,MEDIUM
+Guava 1,Guava,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Guava 1\114_100.jpg,0.6501,25.14,175.67,133.04,1164,86,100,1,0,A,MEDIUM
+Guava 1,Guava,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Guava 1\115_100.jpg,0.6524,25.02,176.0,132.55,1164,87,100,1,0,A,MEDIUM
+Hazelnut 1,Hazelnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Hazelnut 1\0_100.jpg,0.4683,17.3,72.32,115.89,533,61,100,1,0,A,MEDIUM
+Hazelnut 1,Hazelnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Hazelnut 1\100_100.jpg,0.4274,9.67,86.9,138.4,454,54,99,1,0,A,MEDIUM
+Hazelnut 1,Hazelnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Hazelnut 1\101_100.jpg,0.441,12.07,86.12,138.55,492,55,100,1,0,A,MEDIUM
+Hazelnut 1,Hazelnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Hazelnut 1\102_100.jpg,0.4407,11.28,87.02,138.38,469,56,100,1,0,A,MEDIUM
+Hazelnut 1,Hazelnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Hazelnut 1\103_100.jpg,0.4439,12.45,87.19,138.16,459,56,100,1,0,A,MEDIUM
+Huckleberry 1,Huckleberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Huckleberry 1\104_100.jpg,0.622,110.0,184.33,125.97,1074,100,81,1,0,A,MEDIUM
+Huckleberry 1,Huckleberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Huckleberry 1\105_100.jpg,0.6211,109.92,184.57,125.42,1077,100,81,1,0,A,MEDIUM
+Huckleberry 1,Huckleberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Huckleberry 1\106_100.jpg,0.6218,110.09,184.25,125.74,1067,100,81,1,0,A,MEDIUM
+Huckleberry 1,Huckleberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Huckleberry 1\107_100.jpg,0.6226,110.08,184.55,125.67,1092,100,81,1,0,A,MEDIUM
+Huckleberry 1,Huckleberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Huckleberry 1\108_100.jpg,0.6234,110.24,183.4,125.84,1117,100,81,1,0,A,MEDIUM
+Kaki 1,Kaki,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kaki 1\100_100.jpg,0.5857,16.83,170.31,207.07,1366,75,100,1,0,A,MEDIUM
+Kaki 1,Kaki,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kaki 1\101_100.jpg,0.5856,16.98,170.27,207.1,1411,75,100,1,0,A,MEDIUM
+Kaki 1,Kaki,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kaki 1\102_100.jpg,0.5854,17.59,170.16,207.34,1411,75,100,1,0,A,MEDIUM
+Kaki 1,Kaki,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kaki 1\103_100.jpg,0.5849,17.57,170.41,207.25,1414,75,100,1,0,A,MEDIUM
+Kaki 1,Kaki,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kaki 1\104_100.jpg,0.5826,17.86,170.77,207.56,1412,75,100,1,0,A,MEDIUM
+Kiwi 1,Kiwi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kiwi 1\0_100.jpg,0.5941,15.88,128.46,131.21,897,76,100,1,0,A,MEDIUM
+Kiwi 1,Kiwi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kiwi 1\100_100.jpg,0.589,15.64,137.97,128.54,767,76,100,1,0,A,MEDIUM
+Kiwi 1,Kiwi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kiwi 1\101_100.jpg,0.5894,15.94,138.32,128.41,747,76,100,1,0,A,MEDIUM
+Kiwi 1,Kiwi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kiwi 1\102_100.jpg,0.589,15.85,138.23,128.58,747,76,100,1,0,A,MEDIUM
+Kiwi 1,Kiwi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kiwi 1\103_100.jpg,0.5885,15.95,138.89,128.21,743,76,100,1,0,A,MEDIUM
+Kohlrabi 1,Kohlrabi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kohlrabi 1\0_100.jpg,0.5756,37.38,85.19,110.2,1286,100,91,1,0,A,MEDIUM
+Kohlrabi 1,Kohlrabi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kohlrabi 1\100_100.jpg,0.5742,36.14,80.4,117.05,1212,100,87,1,0,A,MEDIUM
+Kohlrabi 1,Kohlrabi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kohlrabi 1\101_100.jpg,0.5738,36.26,80.85,117.14,1205,100,87,1,0,A,MEDIUM
+Kohlrabi 1,Kohlrabi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kohlrabi 1\102_100.jpg,0.5744,36.29,80.23,117.09,1194,100,87,1,0,A,MEDIUM
+Kohlrabi 1,Kohlrabi,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kohlrabi 1\103_100.jpg,0.5704,36.2,80.26,117.53,1230,100,87,1,0,A,MEDIUM
+Kumquats 1,Kumquats,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kumquats 1\100_100.jpg,0.5805,19.12,167.96,215.62,713,69,100,1,0,A,MEDIUM
+Kumquats 1,Kumquats,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kumquats 1\101_100.jpg,0.5797,19.23,167.99,215.33,727,69,100,1,0,A,MEDIUM
+Kumquats 1,Kumquats,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kumquats 1\102_100.jpg,0.5794,19.73,167.7,215.64,732,69,100,1,0,A,MEDIUM
+Kumquats 1,Kumquats,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kumquats 1\103_100.jpg,0.5793,18.67,168.03,215.6,733,69,100,1,0,A,MEDIUM
+Kumquats 1,Kumquats,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Kumquats 1\104_100.jpg,0.5796,18.77,167.69,215.69,749,69,100,1,0,A,MEDIUM
+Lemon 1,Lemon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon 1\0_100.jpg,0.4409,20.47,202.09,178.8,635,79,100,1,0,A,MEDIUM
+Lemon 1,Lemon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon 1\100_100.jpg,0.3704,21.05,202.91,167.95,484,69,100,1,0,A,MEDIUM
+Lemon 1,Lemon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon 1\101_100.jpg,0.3696,20.89,203.26,168.18,488,69,100,1,0,A,MEDIUM
+Lemon 1,Lemon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon 1\102_100.jpg,0.3709,20.87,203.15,168.38,509,68,100,1,0,A,MEDIUM
+Lemon 1,Lemon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon 1\103_100.jpg,0.3689,20.81,202.97,168.23,503,68,100,1,0,A,MEDIUM
+Lemon Meyer 1,Lemon Meyer,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon Meyer 1\0_100.jpg,0.6755,17.16,228.55,224.82,953,85,100,1,0,A,MEDIUM
+Lemon Meyer 1,Lemon Meyer,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon Meyer 1\100_100.jpg,0.6277,16.53,231.7,223.32,730,82,100,1,0,A,MEDIUM
+Lemon Meyer 1,Lemon Meyer,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon Meyer 1\101_100.jpg,0.6272,16.44,231.99,223.09,721,82,100,1,0,A,MEDIUM
+Lemon Meyer 1,Lemon Meyer,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon Meyer 1\102_100.jpg,0.628,16.35,231.6,223.14,731,82,100,1,0,A,MEDIUM
+Lemon Meyer 1,Lemon Meyer,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lemon Meyer 1\103_100.jpg,0.628,16.4,231.83,223.0,715,82,100,1,0,A,MEDIUM
+Limes 1,Limes,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Limes 1\0_100.jpg,0.4006,40.65,104.33,109.62,1023,96,100,1,0,A,MEDIUM
+Limes 1,Limes,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Limes 1\100_100.jpg,0.7628,37.85,115.42,140.0,1031,100,100,1,0,A,MEDIUM
+Limes 1,Limes,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Limes 1\101_100.jpg,0.7477,37.71,115.86,141.62,1004,100,100,1,0,A,MEDIUM
+Limes 1,Limes,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Limes 1\102_100.jpg,0.7499,37.5,114.94,142.62,1002,100,100,1,0,A,MEDIUM
+Limes 1,Limes,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Limes 1\103_100.jpg,0.7507,37.38,115.15,143.78,994,100,100,1,0,A,MEDIUM
+Lychee 1,Lychee,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lychee 1\0_100.jpg,0.6369,123.11,120.5,178.52,1596,83,100,1,0,A,MEDIUM
+Lychee 1,Lychee,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lychee 1\100_100.jpg,0.6523,61.62,114.21,183.17,2131,84,100,1,0,A,MEDIUM
+Lychee 1,Lychee,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lychee 1\101_100.jpg,0.6535,55.44,113.94,183.14,2207,84,100,1,0,A,MEDIUM
+Lychee 1,Lychee,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lychee 1\102_100.jpg,0.6535,58.35,113.58,183.53,2126,84,100,1,0,A,MEDIUM
+Lychee 1,Lychee,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Lychee 1\103_100.jpg,0.6544,55.53,112.97,183.52,2169,84,100,1,0,A,MEDIUM
+Mandarine 1,Mandarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mandarine 1\0_100.jpg,0.6335,22.55,180.03,175.4,840,100,85,1,0,A,MEDIUM
+Mandarine 1,Mandarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mandarine 1\100_100.jpg,0.6466,22.51,180.54,171.29,800,100,88,1,0,A,MEDIUM
+Mandarine 1,Mandarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mandarine 1\101_100.jpg,0.6472,22.13,180.64,171.12,792,100,88,1,0,A,MEDIUM
+Mandarine 1,Mandarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mandarine 1\102_100.jpg,0.6485,22.05,180.58,171.25,796,100,88,1,0,A,MEDIUM
+Mandarine 1,Mandarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mandarine 1\103_100.jpg,0.6482,21.64,180.86,171.14,794,100,88,1,0,A,MEDIUM
+Mango 1,Mango,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango 1\100_100.jpg,0.6089,51.79,82.26,99.99,867,83,100,1,0,A,MEDIUM
+Mango 1,Mango,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango 1\101_100.jpg,0.6097,51.93,83.12,100.22,861,83,100,1,0,A,MEDIUM
+Mango 1,Mango,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango 1\102_100.jpg,0.6086,52.28,82.79,100.33,840,82,100,1,0,A,MEDIUM
+Mango 1,Mango,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango 1\103_100.jpg,0.6074,52.22,83.08,100.51,848,82,100,1,0,A,MEDIUM
+Mango 1,Mango,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango 1\104_100.jpg,0.6067,52.17,83.83,100.79,838,82,100,1,0,A,MEDIUM
+Mango Red 1,Mango Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango Red 1\100_100.jpg,0.6328,48.67,188.23,59.76,802,87,100,1,0,A,MEDIUM
+Mango Red 1,Mango Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango Red 1\101_100.jpg,0.6401,46.66,188.1,59.78,819,88,100,1,0,A,MEDIUM
+Mango Red 1,Mango Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango Red 1\102_100.jpg,0.6415,51.06,187.4,59.89,816,88,100,1,0,A,MEDIUM
+Mango Red 1,Mango Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango Red 1\103_100.jpg,0.6364,51.02,188.17,59.07,798,88,100,1,0,A,MEDIUM
+Mango Red 1,Mango Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mango Red 1\104_100.jpg,0.6403,56.99,186.0,66.97,822,88,100,1,0,A,MEDIUM
+Mangostan 1,Mangostan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mangostan 1\0_100.jpg,0.5629,90.08,114.42,71.12,1221,81,100,1,0,A,MEDIUM
+Mangostan 1,Mangostan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mangostan 1\100_100.jpg,0.676,90.57,109.1,70.67,1263,90,100,1,0,A,MEDIUM
+Mangostan 1,Mangostan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mangostan 1\101_100.jpg,0.6841,88.56,109.11,71.07,1290,90,100,1,0,A,MEDIUM
+Mangostan 1,Mangostan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mangostan 1\102_100.jpg,0.6823,84.88,109.53,71.01,1235,90,100,1,0,A,MEDIUM
+Mangostan 1,Mangostan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mangostan 1\103_100.jpg,0.6808,83.01,109.63,70.47,1204,90,100,1,0,A,MEDIUM
+Maracuja 1,Maracuja,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Maracuja 1\100_100.jpg,0.4407,29.25,189.03,180.7,721,77,100,1,0,A,MEDIUM
+Maracuja 1,Maracuja,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Maracuja 1\101_100.jpg,0.4534,29.05,187.92,181.74,688,76,100,1,0,A,MEDIUM
+Maracuja 1,Maracuja,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Maracuja 1\136_100.jpg,0.4056,27.57,199.52,172.81,526,77,100,1,0,A,MEDIUM
+Maracuja 1,Maracuja,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Maracuja 1\148_100.jpg,0.4445,28.08,198.95,179.42,638,80,100,1,0,A,MEDIUM
+Maracuja 1,Maracuja,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Maracuja 1\151_100.jpg,0.4535,28.24,196.48,181.64,654,80,100,1,0,A,MEDIUM
+Melon Piel de Sapo 1,Melon Piel de Sapo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Melon Piel de Sapo 1\100_100.jpg,0.5381,27.36,114.09,146.15,2343,70,100,1,0,A,MEDIUM
+Melon Piel de Sapo 1,Melon Piel de Sapo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Melon Piel de Sapo 1\101_100.jpg,0.5385,27.31,114.69,147.09,2239,70,100,1,0,A,MEDIUM
+Melon Piel de Sapo 1,Melon Piel de Sapo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Melon Piel de Sapo 1\102_100.jpg,0.5387,27.28,114.74,147.54,2272,70,100,1,0,A,MEDIUM
+Melon Piel de Sapo 1,Melon Piel de Sapo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Melon Piel de Sapo 1\103_100.jpg,0.539,27.39,114.77,148.23,2279,70,100,1,0,A,MEDIUM
+Melon Piel de Sapo 1,Melon Piel de Sapo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Melon Piel de Sapo 1\104_100.jpg,0.5389,27.36,113.64,146.29,2312,70,100,1,0,A,MEDIUM
+Mulberry 1,Mulberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mulberry 1\0_100.jpg,0.5542,114.34,26.6,80.05,1950,73,100,1,0,A,MEDIUM
+Mulberry 1,Mulberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mulberry 1\100_100.jpg,0.5393,115.14,26.3,79.21,1758,79,100,1,0,A,MEDIUM
+Mulberry 1,Mulberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mulberry 1\101_100.jpg,0.5405,113.83,26.47,79.08,1785,79,100,1,0,A,MEDIUM
+Mulberry 1,Mulberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mulberry 1\102_100.jpg,0.5395,115.45,26.43,79.04,1757,79,100,1,0,A,MEDIUM
+Mulberry 1,Mulberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Mulberry 1\103_100.jpg,0.5396,113.89,26.58,78.79,1761,79,100,1,0,A,MEDIUM
+Nectarine 1,Nectarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine 1\0_100.jpg,0.73,56.21,214.37,96.67,957,100,97,1,0,A,MEDIUM
+Nectarine 1,Nectarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine 1\100_100.jpg,0.5403,10.14,192.03,150.77,841,100,89,1,0,A,MEDIUM
+Nectarine 1,Nectarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine 1\101_100.jpg,0.5401,10.2,191.81,150.88,851,100,89,1,0,A,MEDIUM
+Nectarine 1,Nectarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine 1\102_100.jpg,0.5383,11.18,192.07,151.0,846,100,89,1,0,A,MEDIUM
+Nectarine 1,Nectarine,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine 1\103_100.jpg,0.5354,10.13,192.02,151.01,814,100,89,1,0,A,MEDIUM
+Nectarine Flat 1,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 1\0_100.jpg,0.5273,5.28,192.7,106.86,824,100,67,1,0,A,MEDIUM
+Nectarine Flat 1,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 1\100_100.jpg,0.5622,5.53,195.81,102.42,821,100,71,1,0,A,MEDIUM
+Nectarine Flat 1,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 1\103_100.jpg,0.5715,6.21,193.82,100.8,801,100,72,1,0,A,MEDIUM
+Nectarine Flat 1,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 1\104_100.jpg,0.5705,5.61,193.08,100.19,826,100,72,1,0,A,MEDIUM
+Nectarine Flat 1,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 1\105_100.jpg,0.5776,4.99,192.17,99.82,811,100,72,1,0,A,MEDIUM
+Nectarine Flat 2,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 2\r0_0_100.jpg,0.4752,112.99,119.92,76.25,806,100,63,1,0,A,MEDIUM
+Nectarine Flat 2,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 2\r0_100_100.jpg,0.499,107.1,127.1,82.31,799,100,66,1,0,A,MEDIUM
+Nectarine Flat 2,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 2\r0_101_100.jpg,0.498,106.81,127.13,82.33,787,100,65,1,0,A,MEDIUM
+Nectarine Flat 2,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 2\r0_102_100.jpg,0.4979,102.88,127.11,82.74,795,100,66,1,0,A,MEDIUM
+Nectarine Flat 2,Nectarine Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nectarine Flat 2\r0_104_100.jpg,0.4964,111.15,125.93,82.78,800,100,65,1,0,A,MEDIUM
+Nut 1,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 1\r0_0_100.jpg,0.5554,26.68,157.68,50.36,622,72,100,1,0,A,SMALL
+Nut 1,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 1\r0_100_100.jpg,0.5407,26.49,148.49,51.82,709,70,100,1,0,A,SMALL
+Nut 1,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 1\r0_101_100.jpg,0.5394,26.73,148.9,51.95,718,70,100,1,0,A,SMALL
+Nut 1,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 1\r0_102_100.jpg,0.5401,26.44,148.15,52.0,741,70,100,1,0,A,SMALL
+Nut 1,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 1\r0_104_100.jpg,0.5397,26.48,147.92,52.19,760,70,100,1,0,A,SMALL
+Nut 2,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 2\r0_0_100.jpg,0.6918,13.34,157.89,51.25,1233,90,100,1,0,A,LARGE
+Nut 2,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 2\r0_100_100.jpg,0.7209,14.09,141.66,45.78,862,100,100,1,0,A,LARGE
+Nut 2,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 2\r0_101_100.jpg,0.7214,14.44,142.42,45.3,850,100,100,1,0,A,LARGE
+Nut 2,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 2\r0_102_100.jpg,0.7222,14.34,140.98,45.77,855,100,100,1,0,A,LARGE
+Nut 2,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 2\r0_104_100.jpg,0.7222,14.41,139.67,45.5,844,100,100,1,0,A,LARGE
+Nut 3,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 3\r0_0_100.jpg,0.622,13.54,154.35,52.17,944,79,100,1,0,A,MEDIUM
+Nut 3,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 3\r0_100_100.jpg,0.6432,10.85,145.19,71.94,1410,83,100,1,0,A,MEDIUM
+Nut 3,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 3\r0_101_100.jpg,0.6373,10.92,145.82,71.78,1371,82,100,1,0,A,MEDIUM
+Nut 3,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 3\r0_102_100.jpg,0.6393,10.77,144.33,72.22,1362,82,100,1,0,A,MEDIUM
+Nut 3,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 3\r0_104_100.jpg,0.6321,10.8,144.08,72.42,1298,81,100,1,0,A,MEDIUM
+Nut 4,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 4\r0_0_100.jpg,0.6704,22.3,165.37,37.67,1282,86,100,1,0,A,LARGE
+Nut 4,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 4\r0_100_100.jpg,0.6758,18.42,155.94,46.74,1351,86,100,1,0,A,LARGE
+Nut 4,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 4\r0_101_100.jpg,0.6772,18.62,157.61,46.62,1361,86,100,1,0,A,LARGE
+Nut 4,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 4\r0_102_100.jpg,0.6682,18.36,155.99,46.92,1396,85,100,1,0,A,LARGE
+Nut 4,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 4\r0_104_100.jpg,0.6664,18.18,155.64,46.88,1372,85,100,1,0,A,LARGE
+Nut 5,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 5\r0_0_100.jpg,0.5766,12.57,144.77,65.82,1787,77,100,1,0,A,SMALL
+Nut 5,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 5\r0_100_100.jpg,0.5378,17.91,160.06,53.77,1564,73,100,1,0,A,SMALL
+Nut 5,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 5\r0_101_100.jpg,0.5384,18.29,161.54,53.53,1551,73,100,1,0,A,SMALL
+Nut 5,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 5\r0_102_100.jpg,0.5355,18.03,160.21,53.54,1505,73,100,1,0,A,SMALL
+Nut 5,Nut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut 5\r0_104_100.jpg,0.5432,18.33,160.54,53.51,1487,74,100,1,0,A,SMALL
+Nut Forest 1,Nut Forest,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Forest 1\0_100.jpg,0.6901,11.92,183.26,85.8,837,100,83,1,0,A,MEDIUM
+Nut Forest 1,Nut Forest,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Forest 1\100_100.jpg,0.6955,12.0,182.56,86.75,725,100,85,1,0,A,MEDIUM
+Nut Forest 1,Nut Forest,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Forest 1\102_100.jpg,0.6996,12.02,181.86,87.01,720,100,85,1,0,A,MEDIUM
+Nut Forest 1,Nut Forest,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Forest 1\103_100.jpg,0.7006,12.1,183.06,87.16,720,100,85,1,0,A,MEDIUM
+Nut Forest 1,Nut Forest,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Forest 1\104_100.jpg,0.7009,12.2,182.31,87.42,706,100,85,1,0,A,MEDIUM
+Nut Pecan 1,Nut Pecan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Pecan 1\0_100.jpg,0.3775,13.67,119.84,60.11,669,50,99,1,0,A,MEDIUM
+Nut Pecan 1,Nut Pecan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Pecan 1\100_100.jpg,0.3811,13.18,124.3,61.8,703,53,98,1,0,A,MEDIUM
+Nut Pecan 1,Nut Pecan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Pecan 1\101_100.jpg,0.3896,13.36,122.9,62.09,725,54,99,1,0,A,MEDIUM
+Nut Pecan 1,Nut Pecan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Pecan 1\102_100.jpg,0.3855,14.07,124.51,61.53,693,53,98,1,0,A,MEDIUM
+Nut Pecan 1,Nut Pecan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Nut Pecan 1\103_100.jpg,0.3866,13.21,123.76,61.87,692,53,98,1,0,A,MEDIUM
+Onion 2,Onion,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion 2\r0_0_100.jpg,0.4425,40.37,80.55,149.51,1730,73,100,1,0,A,MEDIUM
+Onion 2,Onion,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion 2\r0_100_100.jpg,0.3448,36.89,72.95,128.63,1353,55,100,1,0,A,MEDIUM
+Onion 2,Onion,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion 2\r0_101_100.jpg,0.3478,36.74,74.48,128.77,1327,55,100,1,0,A,MEDIUM
+Onion 2,Onion,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion 2\r0_102_100.jpg,0.347,35.38,72.88,128.55,1390,55,100,1,0,A,MEDIUM
+Onion 2,Onion,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion 2\r0_104_100.jpg,0.3474,31.64,74.11,128.8,1328,55,100,1,0,A,MEDIUM
+Onion Red 1,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 1\100_100.jpg,0.5983,74.34,108.62,120.15,1512,93,100,1,0,A,MEDIUM
+Onion Red 1,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 1\101_100.jpg,0.6018,71.39,108.3,120.42,1555,96,100,1,0,A,MEDIUM
+Onion Red 1,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 1\102_100.jpg,0.6059,72.28,108.35,120.56,1521,97,100,1,0,A,MEDIUM
+Onion Red 1,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 1\103_100.jpg,0.6067,73.27,108.33,120.45,1492,98,100,1,0,A,MEDIUM
+Onion Red 1,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 1\104_100.jpg,0.6099,76.32,108.42,120.96,1480,100,100,1,0,A,MEDIUM
+Onion Red 2,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 2\r0_0_100.jpg,0.372,56.93,148.58,44.1,683,62,100,1,0,A,SMALL
+Onion Red 2,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 2\r0_100_100.jpg,0.433,14.27,153.87,49.57,860,68,100,1,0,A,SMALL
+Onion Red 2,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 2\r0_101_100.jpg,0.4346,14.98,155.09,49.54,873,68,100,1,0,A,SMALL
+Onion Red 2,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 2\r0_102_100.jpg,0.435,15.27,154.62,49.9,845,68,100,1,0,A,SMALL
+Onion Red 2,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 2\r0_104_100.jpg,0.4358,15.66,147.68,49.95,847,68,100,1,0,A,SMALL
+Onion Red 3,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 3\100_100.jpg,0.6331,150.43,88.77,118.63,1069,100,99,1,0,A,LARGE
+Onion Red 3,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 3\101_100.jpg,0.6286,150.72,88.06,118.89,1081,100,99,1,0,A,LARGE
+Onion Red 3,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 3\102_100.jpg,0.6332,151.07,87.48,119.05,1123,100,99,1,0,A,LARGE
+Onion Red 3,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 3\103_100.jpg,0.6342,150.4,87.27,119.18,1107,100,100,1,0,A,LARGE
+Onion Red 3,Onion Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion Red 3\104_100.jpg,0.6367,150.39,87.63,119.07,1067,100,100,1,0,A,LARGE
+Onion White 1,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 1\0_100.jpg,0.502,15.35,140.21,147.39,1001,95,87,1,0,A,MEDIUM
+Onion White 1,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 1\10_100.jpg,0.4798,16.19,135.41,147.81,1055,96,90,1,0,A,MEDIUM
+Onion White 1,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 1\11_100.jpg,0.4743,16.32,136.08,147.67,1043,95,90,1,0,A,MEDIUM
+Onion White 1,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 1\123_100.jpg,0.669,17.12,139.46,156.62,1209,100,91,1,0,A,MEDIUM
+Onion White 1,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 1\124_100.jpg,0.6674,16.91,139.49,156.74,1170,100,91,1,0,A,MEDIUM
+Onion White 2,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 2\r0_0_100.jpg,0.369,33.05,54.11,152.51,409,94,71,1,0,A,MEDIUM
+Onion White 2,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 2\r0_100_100.jpg,0.4385,35.61,45.68,165.54,454,100,81,1,0,A,MEDIUM
+Onion White 2,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 2\r0_101_100.jpg,0.4382,35.48,45.81,165.73,484,100,81,1,0,A,MEDIUM
+Onion White 2,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 2\r0_102_100.jpg,0.4431,35.52,45.74,166.44,457,100,83,1,0,A,MEDIUM
+Onion White 2,Onion White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Onion White 2\r0_104_100.jpg,0.4497,35.32,44.61,167.31,467,100,82,1,0,A,MEDIUM
+Orange 1,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 1\0_100.jpg,0.7602,13.06,226.4,158.56,860,100,100,1,0,A,LARGE
+Orange 1,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 1\100_100.jpg,0.787,13.89,224.02,161.91,803,100,100,1,0,A,LARGE
+Orange 1,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 1\101_100.jpg,0.7874,13.9,223.65,161.99,805,100,100,1,0,A,LARGE
+Orange 1,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 1\102_100.jpg,0.788,13.89,223.77,161.62,787,100,100,1,0,A,LARGE
+Orange 1,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 1\103_100.jpg,0.7865,13.83,223.83,161.67,783,100,100,1,0,A,LARGE
+Orange 2,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 2\r0_0_100.jpg,0.7091,12.07,207.93,114.12,792,89,100,2,1,C,MEDIUM
+Orange 2,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 2\r0_100_100.jpg,0.7046,13.64,205.58,139.43,727,89,100,2,1,C,MEDIUM
+Orange 2,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 2\r0_101_100.jpg,0.709,13.65,205.67,139.33,702,90,100,2,1,C,MEDIUM
+Orange 2,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 2\r0_102_100.jpg,0.6966,13.63,205.63,139.47,701,89,100,2,1,C,MEDIUM
+Orange 2,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 2\r0_104_100.jpg,0.7027,13.86,205.11,139.35,718,90,100,2,1,C,MEDIUM
+Orange 3,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 3\r0_0_100.jpg,0.6752,16.67,148.55,109.2,886,100,87,2,1,C,SMALL
+Orange 3,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 3\r0_100_100.jpg,0.7247,16.44,166.51,127.1,693,100,92,2,1,C,SMALL
+Orange 3,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 3\r0_101_100.jpg,0.7229,15.36,166.67,126.66,702,100,92,2,1,C,SMALL
+Orange 3,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 3\r0_102_100.jpg,0.7259,15.12,166.61,126.21,683,100,92,2,1,C,SMALL
+Orange 3,Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Orange 3\r0_104_100.jpg,0.724,12.97,166.88,125.77,692,100,92,2,1,C,SMALL
+Papaya 1,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 1\0_100.jpg,0.5452,17.2,186.72,103.91,777,73,100,1,0,A,MEDIUM
+Papaya 1,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 1\100_100.jpg,0.593,19.64,173.96,98.67,740,79,100,1,0,A,MEDIUM
+Papaya 1,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 1\101_100.jpg,0.5967,19.6,174.02,98.86,777,79,100,1,0,A,MEDIUM
+Papaya 1,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 1\102_100.jpg,0.5978,19.42,173.89,98.28,751,80,100,1,0,A,MEDIUM
+Papaya 1,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 1\103_100.jpg,0.5987,19.52,174.28,97.71,774,80,100,1,0,A,MEDIUM
+Papaya 2,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 2\r0_0_100.jpg,0.5015,22.82,189.73,118.4,620,67,100,1,0,A,MEDIUM
+Papaya 2,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 2\r0_100_100.jpg,0.5223,26.17,193.58,112.59,662,67,100,1,0,A,MEDIUM
+Papaya 2,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 2\r0_101_100.jpg,0.5214,26.29,193.55,111.89,653,67,100,1,0,A,MEDIUM
+Papaya 2,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 2\r0_102_100.jpg,0.521,26.35,192.69,111.72,669,67,100,1,0,A,MEDIUM
+Papaya 2,Papaya,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Papaya 2\r0_104_100.jpg,0.5196,26.47,191.62,111.01,665,67,100,1,0,A,MEDIUM
+Passion Fruit 1,Passion Fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Passion Fruit 1\0_100.jpg,0.6607,85.8,33.43,108.77,1746,88,100,1,0,A,MEDIUM
+Passion Fruit 1,Passion Fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Passion Fruit 1\100_100.jpg,0.6805,134.74,29.72,97.31,1320,87,100,1,0,A,MEDIUM
+Passion Fruit 1,Passion Fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Passion Fruit 1\101_100.jpg,0.6823,131.89,29.29,97.0,1296,87,100,1,0,A,MEDIUM
+Passion Fruit 1,Passion Fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Passion Fruit 1\102_100.jpg,0.6836,135.55,29.55,96.95,1276,88,100,1,0,A,MEDIUM
+Passion Fruit 1,Passion Fruit,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Passion Fruit 1\103_100.jpg,0.6848,130.49,28.99,96.24,1231,88,100,1,0,A,MEDIUM
+Peach 1,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 1\0_100.jpg,0.7476,7.18,191.42,126.44,863,100,92,1,0,A,LARGE
+Peach 1,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 1\100_100.jpg,0.7863,12.97,186.38,159.02,874,100,100,1,0,A,LARGE
+Peach 1,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 1\101_100.jpg,0.7999,12.62,187.55,158.58,818,100,99,1,0,A,LARGE
+Peach 1,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 1\102_100.jpg,0.7883,12.91,186.01,158.21,858,100,100,1,0,A,LARGE
+Peach 1,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 1\103_100.jpg,0.7848,12.63,186.12,157.57,836,100,99,1,0,A,LARGE
+Peach 2,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 2\0_100.jpg,0.6483,21.13,167.41,170.37,767,85,100,1,0,A,SMALL
+Peach 2,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 2\102_100.jpg,0.6662,20.3,171.39,169.3,713,85,100,1,0,A,SMALL
+Peach 2,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 2\10_100.jpg,0.6554,21.12,168.95,171.24,817,87,100,1,0,A,SMALL
+Peach 2,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 2\114_100.jpg,0.6619,20.43,170.7,168.28,703,87,100,1,0,A,SMALL
+Peach 2,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 2\11_100.jpg,0.6535,21.23,169.62,171.09,823,86,100,1,0,A,SMALL
+Peach 3,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 3\r0_0_100.jpg,0.7444,21.34,99.97,68.94,1514,100,100,0,1,C,MEDIUM
+Peach 3,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 3\r0_100_100.jpg,0.7718,22.18,84.83,86.3,2353,100,100,0,1,C,MEDIUM
+Peach 3,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 3\r0_101_100.jpg,0.7702,22.45,85.28,85.99,2340,100,100,0,1,C,MEDIUM
+Peach 3,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 3\r0_102_100.jpg,0.7693,22.51,84.6,86.16,2429,100,100,0,1,C,MEDIUM
+Peach 3,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 3\r0_104_100.jpg,0.7738,22.41,84.29,85.65,2366,100,100,0,1,C,MEDIUM
+Peach 4,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 4\r0_0_100.jpg,0.665,14.11,161.72,95.72,767,100,88,2,1,C,SMALL
+Peach 4,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 4\r0_100_100.jpg,0.743,12.96,165.51,76.91,1507,100,100,2,1,C,SMALL
+Peach 4,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 4\r0_101_100.jpg,0.7429,13.11,165.92,76.93,1507,100,100,2,1,C,SMALL
+Peach 4,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 4\r0_102_100.jpg,0.748,13.03,165.91,77.2,1494,100,100,2,1,C,SMALL
+Peach 4,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 4\r0_104_100.jpg,0.737,13.02,165.45,77.51,1478,100,100,2,1,C,SMALL
+Peach 5,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 5\r0_0_100.jpg,0.6706,9.82,170.04,67.58,1117,100,85,2,1,C,MEDIUM
+Peach 5,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 5\r0_100_100.jpg,0.632,11.25,152.93,65.02,1113,100,81,2,1,C,MEDIUM
+Peach 5,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 5\r0_101_100.jpg,0.6312,11.49,153.96,65.13,1133,100,81,2,1,C,MEDIUM
+Peach 5,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 5\r0_102_100.jpg,0.6308,11.35,152.13,65.23,1127,100,81,2,1,C,MEDIUM
+Peach 5,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 5\r0_104_100.jpg,0.6301,11.24,151.84,65.4,1138,100,81,2,1,C,MEDIUM
+Peach 6,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 6\r0_0_100.jpg,0.7946,14.4,159.76,89.06,933,100,100,2,1,C,LARGE
+Peach 6,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 6\r0_100_100.jpg,0.7487,11.16,157.25,81.43,1570,100,100,2,1,C,LARGE
+Peach 6,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 6\r0_101_100.jpg,0.7502,11.24,156.91,81.66,1559,100,100,2,1,C,LARGE
+Peach 6,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 6\r0_102_100.jpg,0.7501,11.36,156.27,82.31,1551,100,100,2,1,C,LARGE
+Peach 6,Peach,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach 6\r0_104_100.jpg,0.7487,11.22,155.63,82.98,1549,100,100,2,1,C,LARGE
+Peach Flat 1,Peach Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach Flat 1\0_100.jpg,0.4501,14.3,133.07,136.76,701,100,58,1,0,A,MEDIUM
+Peach Flat 1,Peach Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach Flat 1\100_100.jpg,0.4868,22.22,106.45,153.7,881,100,65,1,0,A,MEDIUM
+Peach Flat 1,Peach Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach Flat 1\101_100.jpg,0.4872,22.3,106.34,153.55,863,100,65,1,0,A,MEDIUM
+Peach Flat 1,Peach Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach Flat 1\102_100.jpg,0.4871,22.42,107.12,152.67,846,100,66,1,0,A,MEDIUM
+Peach Flat 1,Peach Flat,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peach Flat 1\103_100.jpg,0.4875,22.4,107.04,152.23,879,100,65,1,0,A,MEDIUM
+Peanut shell 1x 1,Peanut shell 1x,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peanut shell 1x 1\r0_0_100.jpg,0.32,27.47,119.36,110.69,1180,51,94,1,0,A,MEDIUM
+Peanut shell 1x 1,Peanut shell 1x,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peanut shell 1x 1\r0_100_100.jpg,0.3106,28.19,129.55,92.91,1112,64,93,1,0,A,MEDIUM
+Peanut shell 1x 1,Peanut shell 1x,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peanut shell 1x 1\r0_101_100.jpg,0.3143,28.01,128.01,93.83,1143,65,94,1,0,A,MEDIUM
+Peanut shell 1x 1,Peanut shell 1x,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peanut shell 1x 1\r0_102_100.jpg,0.3088,28.09,128.02,94.09,1149,65,93,1,0,A,MEDIUM
+Peanut shell 1x 1,Peanut shell 1x,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Peanut shell 1x 1\r0_104_100.jpg,0.3107,28.21,128.74,94.55,1142,67,94,1,0,A,MEDIUM
+Pear 1,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 1\0_100.jpg,0.5832,24.15,150.12,144.29,694,79,99,1,1,B,MEDIUM
+Pear 1,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 1\100_100.jpg,0.5499,26.66,136.81,145.15,738,79,96,1,1,B,MEDIUM
+Pear 1,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 1\101_100.jpg,0.5494,26.57,136.51,145.28,732,79,96,1,1,B,MEDIUM
+Pear 1,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 1\102_100.jpg,0.5491,26.77,136.42,145.07,732,79,95,1,1,B,MEDIUM
+Pear 1,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 1\103_100.jpg,0.5483,26.67,136.01,145.31,736,79,95,1,1,B,MEDIUM
+Pear 10,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 10\r0_0_100.jpg,0.5677,28.4,103.6,84.11,1223,86,93,1,1,B,MEDIUM
+Pear 10,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 10\r0_100_100.jpg,0.6423,30.73,97.61,105.41,789,89,97,1,1,B,MEDIUM
+Pear 10,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 10\r0_101_100.jpg,0.6452,30.84,97.68,105.02,784,89,98,1,1,B,MEDIUM
+Pear 10,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 10\r0_102_100.jpg,0.6524,30.57,97.08,104.77,854,89,98,1,1,B,MEDIUM
+Pear 10,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 10\r0_104_100.jpg,0.6528,30.77,97.65,104.39,848,90,98,1,1,B,MEDIUM
+Pear 11,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 11\r0_0_100.jpg,0.3308,33.12,119.41,87.87,619,55,94,1,1,B,SMALL
+Pear 11,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 11\r0_100_100.jpg,0.308,30.34,113.42,84.7,765,56,91,1,1,B,SMALL
+Pear 11,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 11\r0_101_100.jpg,0.3088,29.99,115.2,84.8,765,56,91,1,1,B,SMALL
+Pear 11,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 11\r0_102_100.jpg,0.311,29.78,113.38,85.23,752,56,91,1,1,B,SMALL
+Pear 11,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 11\r0_104_100.jpg,0.3108,30.3,114.15,85.09,756,56,91,1,1,B,SMALL
+Pear 12,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 12\r0_0_100.jpg,0.4295,16.19,138.03,98.94,1138,69,100,1,1,B,SMALL
+Pear 12,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 12\r0_100_100.jpg,0.3758,16.16,140.47,99.48,1012,64,100,1,1,B,SMALL
+Pear 12,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 12\r0_101_100.jpg,0.3764,16.35,141.13,99.23,1030,64,100,1,1,B,SMALL
+Pear 12,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 12\r0_102_100.jpg,0.373,16.09,141.07,99.1,1017,64,97,1,1,B,SMALL
+Pear 12,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 12\r0_104_100.jpg,0.3836,16.2,140.55,100.03,1075,65,100,1,1,B,SMALL
+Pear 13,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 13\r0_0_100.jpg,0.6628,14.96,150.23,38.67,769,100,89,1,0,A,LARGE
+Pear 13,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 13\r0_100_100.jpg,0.7207,14.39,161.44,57.51,808,100,91,1,0,A,LARGE
+Pear 13,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 13\r0_101_100.jpg,0.7143,14.67,162.3,57.05,773,100,91,1,0,A,LARGE
+Pear 13,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 13\r0_102_100.jpg,0.7233,14.16,161.7,56.89,761,100,93,1,0,A,LARGE
+Pear 13,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 13\r0_104_100.jpg,0.7218,14.5,161.63,56.69,783,100,93,1,0,A,LARGE
+Pear 14,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 14\r0_0_100.jpg,0.7312,18.54,162.54,96.67,921,100,96,1,0,A,LARGE
+Pear 14,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 14\r0_100_100.jpg,0.7299,20.8,159.72,93.34,787,100,94,1,0,A,LARGE
+Pear 14,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 14\r0_101_100.jpg,0.7296,21.03,160.48,93.24,792,100,94,1,0,A,LARGE
+Pear 14,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 14\r0_102_100.jpg,0.7308,20.84,160.04,93.4,792,100,94,1,0,A,LARGE
+Pear 14,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 14\r0_104_100.jpg,0.73,20.97,159.81,93.23,772,100,94,1,0,A,LARGE
+Pear 2,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 2\100_100.jpg,0.3005,109.03,195.5,128.88,732,54,82,1,0,A,SMALL
+Pear 2,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 2\101_100.jpg,0.3011,108.04,194.49,129.57,737,54,83,1,0,A,SMALL
+Pear 2,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 2\102_100.jpg,0.2978,108.59,194.64,128.99,711,54,82,1,0,A,SMALL
+Pear 2,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 2\103_100.jpg,0.2967,105.38,193.98,129.4,722,54,82,1,0,A,SMALL
+Pear 2,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 2\104_100.jpg,0.2968,105.27,192.57,129.69,728,54,83,1,0,A,SMALL
+Pear 3,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 3\r0_0_100.jpg,0.5457,15.35,139.08,63.84,947,80,92,1,1,B,MEDIUM
+Pear 3,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 3\r0_100_100.jpg,0.5948,15.58,177.9,100.07,743,80,100,1,1,B,MEDIUM
+Pear 3,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 3\r0_101_100.jpg,0.5975,15.67,178.24,100.23,757,80,100,1,1,B,MEDIUM
+Pear 3,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 3\r0_102_100.jpg,0.5964,15.68,178.56,100.63,746,79,100,1,1,B,MEDIUM
+Pear 3,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 3\r0_104_100.jpg,0.5871,15.85,177.87,101.41,752,79,100,1,1,B,MEDIUM
+Pear 5,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 5\r0_0_100.jpg,0.5849,22.32,147.03,116.45,762,81,100,1,0,A,LARGE
+Pear 5,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 5\r0_100_100.jpg,0.5257,20.22,159.34,104.97,824,75,99,1,0,A,LARGE
+Pear 5,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 5\r0_101_100.jpg,0.5261,19.94,159.67,104.88,826,75,100,1,0,A,LARGE
+Pear 5,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 5\r0_102_100.jpg,0.5244,19.86,159.45,104.86,797,75,100,1,0,A,LARGE
+Pear 5,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 5\r0_104_100.jpg,0.5172,19.84,158.96,104.83,786,74,99,1,0,A,LARGE
+Pear 6,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 6\r0_0_100.jpg,0.5373,24.19,109.05,64.76,958,89,89,1,1,B,MEDIUM
+Pear 6,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 6\r0_100_100.jpg,0.4783,32.34,102.66,71.91,1137,82,87,1,1,B,MEDIUM
+Pear 6,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 6\r0_101_100.jpg,0.4757,33.02,102.32,73.18,1131,81,87,1,1,B,MEDIUM
+Pear 6,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 6\r0_102_100.jpg,0.4745,30.97,101.54,73.98,1136,81,87,1,1,B,MEDIUM
+Pear 6,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 6\r0_104_100.jpg,0.4776,33.78,99.12,77.2,1161,80,87,1,1,B,MEDIUM
+Pear 7,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 7\r0_0_100.jpg,0.4351,24.2,116.24,65.63,977,72,83,1,1,B,SMALL
+Pear 7,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 7\r0_100_100.jpg,0.5388,26.03,126.55,81.15,969,81,90,1,1,B,SMALL
+Pear 7,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 7\r0_101_100.jpg,0.5369,25.6,127.07,80.57,955,81,90,1,1,B,SMALL
+Pear 7,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 7\r0_102_100.jpg,0.5382,25.64,126.16,80.87,952,81,90,1,1,B,SMALL
+Pear 7,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 7\r0_104_100.jpg,0.5475,25.27,130.95,76.53,941,82,90,1,1,B,SMALL
+Pear 8,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 8\r0_0_100.jpg,0.3939,21.99,121.28,82.14,807,66,82,1,1,B,SMALL
+Pear 8,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 8\r0_100_100.jpg,0.369,19.15,129.32,95.36,727,67,76,1,1,B,SMALL
+Pear 8,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 8\r0_101_100.jpg,0.3699,18.66,130.0,94.98,733,67,76,1,1,B,SMALL
+Pear 8,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 8\r0_102_100.jpg,0.3685,17.9,130.59,94.48,727,67,76,1,1,B,SMALL
+Pear 8,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 8\r0_104_100.jpg,0.3676,18.5,131.12,93.66,738,66,77,1,1,B,SMALL
+Pear 9,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 9\r0_0_100.jpg,0.7725,28.11,149.48,59.68,976,100,100,1,1,B,LARGE
+Pear 9,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 9\r0_100_100.jpg,0.7622,25.84,135.57,69.59,790,100,100,1,1,B,LARGE
+Pear 9,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 9\r0_101_100.jpg,0.7603,25.96,135.98,69.64,790,100,100,1,1,B,LARGE
+Pear 9,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 9\r0_102_100.jpg,0.7615,25.79,135.07,70.19,795,100,100,1,1,B,LARGE
+Pear 9,Pear,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear 9\r0_104_100.jpg,0.761,25.58,133.59,70.52,813,100,100,1,1,B,LARGE
+Pear Abate 1,Pear Abate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Abate 1\100_100.jpg,0.3948,23.02,128.68,157.05,1580,58,100,1,0,A,MEDIUM
+Pear Abate 1,Pear Abate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Abate 1\101_100.jpg,0.3948,22.81,127.94,157.31,1638,58,100,1,0,A,MEDIUM
+Pear Abate 1,Pear Abate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Abate 1\102_100.jpg,0.3938,23.19,127.83,157.62,1568,58,100,1,0,A,MEDIUM
+Pear Abate 1,Pear Abate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Abate 1\103_100.jpg,0.3931,23.03,126.96,157.86,1647,58,100,1,0,A,MEDIUM
+Pear Abate 1,Pear Abate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Abate 1\104_100.jpg,0.391,22.15,127.1,158.17,1583,57,100,1,0,A,MEDIUM
+Pear Forelle 1,Pear Forelle,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Forelle 1\0_100.jpg,0.5984,17.74,184.07,85.57,728,81,100,1,0,A,MEDIUM
+Pear Forelle 1,Pear Forelle,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Forelle 1\100_100.jpg,0.6091,27.65,138.21,122.34,722,82,100,1,0,A,MEDIUM
+Pear Forelle 1,Pear Forelle,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Forelle 1\101_100.jpg,0.6057,27.41,139.11,121.91,695,82,100,1,0,A,MEDIUM
+Pear Forelle 1,Pear Forelle,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Forelle 1\103_100.jpg,0.6064,27.06,139.08,122.11,682,82,100,1,0,A,MEDIUM
+Pear Forelle 1,Pear Forelle,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Forelle 1\104_100.jpg,0.6081,27.46,138.99,121.86,703,82,100,1,0,A,MEDIUM
+Pear Kaiser 1,Pear Kaiser,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Kaiser 1\100_100.jpg,0.4355,16.24,115.32,54.7,674,72,100,1,0,A,MEDIUM
+Pear Kaiser 1,Pear Kaiser,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Kaiser 1\101_100.jpg,0.4384,17.12,116.4,54.69,673,72,100,1,0,A,MEDIUM
+Pear Kaiser 1,Pear Kaiser,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Kaiser 1\102_100.jpg,0.4367,16.71,117.08,55.14,667,72,100,1,0,A,MEDIUM
+Pear Kaiser 1,Pear Kaiser,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Kaiser 1\103_100.jpg,0.4376,16.62,116.66,54.81,672,72,100,1,0,A,MEDIUM
+Pear Kaiser 1,Pear Kaiser,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Kaiser 1\104_100.jpg,0.4358,16.56,116.52,54.51,659,72,100,1,0,A,MEDIUM
+Pear Monster 1,Pear Monster,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Monster 1\0_100.jpg,0.3538,28.7,152.47,175.77,990,71,98,1,0,A,MEDIUM
+Pear Monster 1,Pear Monster,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Monster 1\10_100.jpg,0.5161,28.84,157.27,190.57,1205,72,100,1,0,A,MEDIUM
+Pear Monster 1,Pear Monster,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Monster 1\11_100.jpg,0.5154,28.87,157.42,191.12,1220,72,100,1,0,A,MEDIUM
+Pear Monster 1,Pear Monster,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Monster 1\123_100.jpg,0.2854,26.2,137.92,178.09,1048,62,92,1,0,A,MEDIUM
+Pear Monster 1,Pear Monster,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Monster 1\127_100.jpg,0.2889,26.7,137.29,177.8,1052,64,92,1,0,A,MEDIUM
+Pear Red 1,Pear Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Red 1\0_100.jpg,0.4508,7.75,196.31,181.15,755,73,92,1,0,A,MEDIUM
+Pear Red 1,Pear Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Red 1\100_100.jpg,0.4771,8.14,184.81,193.05,829,77,98,1,0,A,MEDIUM
+Pear Red 1,Pear Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Red 1\101_100.jpg,0.4775,7.82,184.64,193.09,819,77,99,1,0,A,MEDIUM
+Pear Red 1,Pear Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Red 1\102_100.jpg,0.4787,7.75,183.92,193.13,843,77,99,1,0,A,MEDIUM
+Pear Red 1,Pear Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Red 1\103_100.jpg,0.4829,7.69,182.82,193.29,871,78,100,1,0,A,MEDIUM
+Pear Stone 1,Pear Stone,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Stone 1\100_100.jpg,0.5008,44.88,67.24,116.49,1272,70,100,1,0,A,MEDIUM
+Pear Stone 1,Pear Stone,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Stone 1\101_100.jpg,0.5032,44.64,66.76,116.66,1354,70,100,1,0,A,MEDIUM
+Pear Stone 1,Pear Stone,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Stone 1\102_100.jpg,0.5022,44.64,67.49,116.32,1274,70,100,1,0,A,MEDIUM
+Pear Stone 1,Pear Stone,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Stone 1\103_100.jpg,0.5054,44.26,67.38,116.01,1260,70,100,1,0,A,MEDIUM
+Pear Stone 1,Pear Stone,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Stone 1\104_100.jpg,0.5029,44.34,68.05,115.9,1243,70,100,1,0,A,MEDIUM
+Pear Williams 1,Pear Williams,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Williams 1\100_100.jpg,0.451,28.4,119.29,166.81,820,70,96,1,0,A,MEDIUM
+Pear Williams 1,Pear Williams,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Williams 1\101_100.jpg,0.4511,27.91,119.8,166.5,797,70,96,1,0,A,MEDIUM
+Pear Williams 1,Pear Williams,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Williams 1\102_100.jpg,0.4502,27.9,120.47,166.46,788,69,96,1,0,A,MEDIUM
+Pear Williams 1,Pear Williams,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Williams 1\103_100.jpg,0.4505,27.21,120.73,166.68,814,70,96,1,0,A,MEDIUM
+Pear Williams 1,Pear Williams,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pear Williams 1\104_100.jpg,0.4503,26.82,120.77,167.1,799,70,96,1,0,A,MEDIUM
+Pepino 1,Pepino,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepino 1\0_100.jpg,0.5119,19.23,101.21,191.67,1415,67,100,1,0,A,MEDIUM
+Pepino 1,Pepino,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepino 1\105_100.jpg,0.5335,19.56,97.24,191.51,1162,68,100,1,0,A,MEDIUM
+Pepino 1,Pepino,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepino 1\106_100.jpg,0.5335,19.53,97.33,191.09,1230,68,100,1,0,A,MEDIUM
+Pepino 1,Pepino,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepino 1\108_100.jpg,0.5324,19.03,96.36,191.92,1264,68,100,1,0,A,MEDIUM
+Pepino 1,Pepino,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepino 1\109_100.jpg,0.5325,19.21,96.14,191.9,1273,68,100,1,0,A,MEDIUM
+Pepper 1,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 1\r0_0_100.jpg,0.6696,5.18,215.27,125.03,1837,92,100,2,1,C,MEDIUM
+Pepper 1,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 1\r0_100_100.jpg,0.6306,7.0,221.35,123.75,1533,100,96,2,1,C,MEDIUM
+Pepper 1,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 1\r0_101_100.jpg,0.6322,6.71,221.95,123.53,1576,100,96,2,1,C,MEDIUM
+Pepper 1,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 1\r0_102_100.jpg,0.6348,7.04,222.33,123.53,1569,100,96,2,1,C,MEDIUM
+Pepper 1,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 1\r0_104_100.jpg,0.6397,6.29,221.42,124.38,1618,100,97,2,1,C,MEDIUM
+Pepper 2,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 2\r0_0_100.jpg,0.1724,10.32,219.65,115.27,675,28,98,1,0,A,MEDIUM
+Pepper 2,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 2\r0_100_100.jpg,0.1551,10.81,217.15,107.01,654,23,100,1,0,A,MEDIUM
+Pepper 2,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 2\r0_101_100.jpg,0.1552,10.47,217.46,106.89,651,23,100,1,0,A,MEDIUM
+Pepper 2,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 2\r0_102_100.jpg,0.1542,10.68,217.35,107.09,657,23,100,1,0,A,MEDIUM
+Pepper 2,Pepper,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper 2\r0_104_100.jpg,0.1536,10.28,218.22,106.94,650,23,100,1,0,A,MEDIUM
+Pepper Green 1,Pepper Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Green 1\0_100.jpg,0.6746,59.1,120.33,59.15,2100,86,100,1,0,A,MEDIUM
+Pepper Green 1,Pepper Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Green 1\10_100.jpg,0.6816,57.65,122.14,58.08,1970,84,100,1,0,A,MEDIUM
+Pepper Green 1,Pepper Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Green 1\111_100.jpg,0.6227,51.24,157.29,57.05,1095,78,100,1,0,A,MEDIUM
+Pepper Green 1,Pepper Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Green 1\112_100.jpg,0.624,51.19,156.27,57.29,1125,79,100,1,0,A,MEDIUM
+Pepper Green 1,Pepper Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Green 1\115_100.jpg,0.6232,51.43,154.83,58.9,1203,78,100,1,0,A,MEDIUM
+Pepper Orange 1,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 1\0_100.jpg,0.6975,8.7,207.84,162.73,998,88,100,1,0,A,MEDIUM
+Pepper Orange 1,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 1\10_100.jpg,0.6786,8.95,203.52,163.69,1125,87,100,1,0,A,MEDIUM
+Pepper Orange 1,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 1\11_100.jpg,0.6816,8.9,203.13,164.44,1145,86,100,1,0,A,MEDIUM
+Pepper Orange 1,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 1\12_100.jpg,0.6825,8.99,204.14,163.99,1118,87,100,1,0,A,MEDIUM
+Pepper Orange 1,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 1\13_100.jpg,0.6854,9.01,203.99,163.95,1161,88,100,1,0,A,MEDIUM
+Pepper Orange 2,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 2\r0_0_100.jpg,0.7816,13.79,225.7,169.5,1098,100,100,1,0,A,MEDIUM
+Pepper Orange 2,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 2\r0_100_100.jpg,0.7503,13.18,230.74,180.2,1072,100,100,1,0,A,MEDIUM
+Pepper Orange 2,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 2\r0_101_100.jpg,0.75,13.16,230.23,180.52,1131,100,100,1,0,A,MEDIUM
+Pepper Orange 2,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 2\r0_102_100.jpg,0.7527,13.18,228.83,181.65,1176,100,100,1,0,A,MEDIUM
+Pepper Orange 2,Pepper Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Orange 2\r0_104_100.jpg,0.7406,13.09,228.23,182.83,1187,100,100,1,0,A,MEDIUM
+Pepper Red 1,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 1\100_100.jpg,0.6581,86.86,218.81,124.27,1554,100,88,1,0,A,LARGE
+Pepper Red 1,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 1\101_100.jpg,0.6633,85.08,219.17,124.16,1572,100,89,1,0,A,LARGE
+Pepper Red 1,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 1\102_100.jpg,0.667,86.47,219.25,124.14,1558,100,89,1,0,A,LARGE
+Pepper Red 1,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 1\103_100.jpg,0.6676,83.92,219.36,124.39,1554,100,89,1,0,A,LARGE
+Pepper Red 1,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 1\104_100.jpg,0.6743,85.03,219.57,124.69,1590,100,90,1,0,A,LARGE
+Pepper Red 2,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 2\r0_0_100.jpg,0.2572,91.16,218.78,57.06,696,47,100,1,0,A,SMALL
+Pepper Red 2,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 2\r0_100_100.jpg,0.2917,111.88,207.77,68.9,860,43,100,1,0,A,SMALL
+Pepper Red 2,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 2\r0_101_100.jpg,0.2916,104.63,208.16,68.71,853,43,100,1,0,A,SMALL
+Pepper Red 2,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 2\r0_102_100.jpg,0.2895,101.08,208.54,68.34,843,43,100,1,0,A,SMALL
+Pepper Red 2,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 2\r0_104_100.jpg,0.2878,106.24,209.24,68.02,819,43,100,1,0,A,SMALL
+Pepper Red 3,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 3\r1_0_100.jpg,0.6465,49.61,233.71,148.67,1466,100,84,1,0,A,MEDIUM
+Pepper Red 3,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 3\r1_100_100.jpg,0.4815,98.39,233.59,158.38,822,95,73,1,0,A,MEDIUM
+Pepper Red 3,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 3\r1_101_100.jpg,0.4793,95.95,233.16,158.01,826,95,73,1,0,A,MEDIUM
+Pepper Red 3,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 3\r1_102_100.jpg,0.4709,100.23,232.89,158.46,827,94,73,1,0,A,MEDIUM
+Pepper Red 3,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 3\r1_104_100.jpg,0.4679,96.06,232.47,158.26,838,95,73,1,0,A,MEDIUM
+Pepper Red 4,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 4\r1_0_100.jpg,0.7418,88.61,221.76,79.11,1535,100,100,1,0,A,LARGE
+Pepper Red 4,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 4\r1_100_100.jpg,0.5583,95.01,146.47,55.96,1104,76,100,1,0,A,LARGE
+Pepper Red 4,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 4\r1_101_100.jpg,0.5609,90.48,148.56,55.11,1123,76,100,1,0,A,LARGE
+Pepper Red 4,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 4\r1_102_100.jpg,0.5624,91.25,147.43,54.7,1115,77,100,1,0,A,LARGE
+Pepper Red 4,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 4\r1_104_100.jpg,0.5751,88.64,147.34,53.9,1107,79,100,1,0,A,LARGE
+Pepper Red 5,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 5\r0_0_100.jpg,0.5752,124.31,198.66,111.23,1696,100,85,1,0,A,SMALL
+Pepper Red 5,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 5\r0_100_100.jpg,0.5491,119.47,215.16,107.63,1396,100,84,1,0,A,SMALL
+Pepper Red 5,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 5\r0_101_100.jpg,0.5496,117.99,214.3,107.31,1430,100,84,1,0,A,SMALL
+Pepper Red 5,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 5\r0_102_100.jpg,0.5577,117.82,213.95,107.3,1449,100,85,1,0,A,SMALL
+Pepper Red 5,Pepper Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Red 5\r0_104_100.jpg,0.5599,119.35,213.23,107.53,1439,100,85,1,0,A,SMALL
+Pepper Yellow 1,Pepper Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Yellow 1\0_100.jpg,0.7778,14.4,229.93,178.22,951,100,100,1,0,A,MEDIUM
+Pepper Yellow 1,Pepper Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Yellow 1\100_100.jpg,0.7305,12.88,231.38,181.9,932,100,100,1,0,A,MEDIUM
+Pepper Yellow 1,Pepper Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Yellow 1\101_100.jpg,0.728,13.28,230.95,182.14,1002,100,100,1,0,A,MEDIUM
+Pepper Yellow 1,Pepper Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Yellow 1\102_100.jpg,0.7146,12.84,232.08,182.6,869,96,100,1,0,A,MEDIUM
+Pepper Yellow 1,Pepper Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pepper Yellow 1\103_100.jpg,0.7153,12.91,231.04,183.17,870,96,100,1,0,A,MEDIUM
+Physalis 1,Physalis,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis 1\0_100.jpg,0.6968,12.23,192.46,169.67,1208,100,100,1,0,A,MEDIUM
+Physalis 1,Physalis,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis 1\101_100.jpg,0.7039,15.01,203.05,220.57,1062,92,100,1,0,A,MEDIUM
+Physalis 1,Physalis,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis 1\102_100.jpg,0.7026,15.09,203.38,220.43,1093,92,100,1,0,A,MEDIUM
+Physalis 1,Physalis,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis 1\103_100.jpg,0.7033,15.07,202.96,220.77,1099,92,100,1,0,A,MEDIUM
+Physalis 1,Physalis,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis 1\104_100.jpg,0.7008,15.02,203.63,220.57,1076,92,100,1,0,A,MEDIUM
+Physalis with Husk 1,Physalis with Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis with Husk 1\0_100.jpg,0.4269,21.57,165.73,187.5,1707,75,95,1,0,A,MEDIUM
+Physalis with Husk 1,Physalis with Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis with Husk 1\100_100.jpg,0.4929,22.08,153.47,187.23,2405,75,92,1,0,A,MEDIUM
+Physalis with Husk 1,Physalis with Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis with Husk 1\101_100.jpg,0.4948,22.57,153.61,186.71,2490,75,92,1,0,A,MEDIUM
+Physalis with Husk 1,Physalis with Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis with Husk 1\102_100.jpg,0.4953,22.29,154.05,186.97,2509,74,92,1,0,A,MEDIUM
+Physalis with Husk 1,Physalis with Husk,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Physalis with Husk 1\103_100.jpg,0.4969,22.18,154.32,186.85,2433,75,92,1,0,A,MEDIUM
+Pineapple 1,Pineapple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple 1\0_100.jpg,0.721,14.78,92.62,89.16,3968,84,100,1,0,A,MEDIUM
+Pineapple 1,Pineapple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple 1\100_100.jpg,0.7113,15.03,83.11,90.35,3950,85,100,1,0,A,MEDIUM
+Pineapple 1,Pineapple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple 1\101_100.jpg,0.709,15.38,83.61,89.93,3942,85,100,1,0,A,MEDIUM
+Pineapple 1,Pineapple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple 1\102_100.jpg,0.7139,14.72,82.11,90.23,4056,85,100,1,0,A,MEDIUM
+Pineapple 1,Pineapple,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple 1\103_100.jpg,0.7112,15.13,82.68,89.81,3981,84,100,1,0,A,MEDIUM
+Pineapple Mini 1,Pineapple Mini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple Mini 1\100_100.jpg,0.6363,13.94,129.88,141.92,4018,89,97,1,0,A,MEDIUM
+Pineapple Mini 1,Pineapple Mini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple Mini 1\101_100.jpg,0.6385,14.31,129.66,142.13,4023,91,98,1,0,A,MEDIUM
+Pineapple Mini 1,Pineapple Mini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple Mini 1\102_100.jpg,0.6382,14.07,129.67,142.63,4056,90,98,1,0,A,MEDIUM
+Pineapple Mini 1,Pineapple Mini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple Mini 1\103_100.jpg,0.6382,14.11,129.62,142.37,4151,90,98,1,0,A,MEDIUM
+Pineapple Mini 1,Pineapple Mini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pineapple Mini 1\104_100.jpg,0.6411,14.09,129.35,142.82,4201,91,98,1,0,A,MEDIUM
+Pistachio 1,Pistachio,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pistachio 1\r0_0_100.jpg,0.5231,21.75,89.37,98.33,1073,70,100,1,0,A,MEDIUM
+Pistachio 1,Pistachio,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pistachio 1\r0_100_100.jpg,0.5431,18.96,97.99,100.18,1471,73,100,1,0,A,MEDIUM
+Pistachio 1,Pistachio,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pistachio 1\r0_101_100.jpg,0.5438,19.21,98.29,100.2,1502,74,100,1,0,A,MEDIUM
+Pistachio 1,Pistachio,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pistachio 1\r0_102_100.jpg,0.5435,19.06,97.35,100.81,1502,74,100,1,0,A,MEDIUM
+Pistachio 1,Pistachio,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pistachio 1\r0_104_100.jpg,0.5429,18.99,96.85,101.27,1541,73,100,1,0,A,MEDIUM
+Pitahaya Red 1,Pitahaya Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pitahaya Red 1\100_100.jpg,0.4758,136.82,163.78,126.34,1768,68,100,1,0,A,MEDIUM
+Pitahaya Red 1,Pitahaya Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pitahaya Red 1\101_100.jpg,0.4773,136.16,163.09,126.05,1785,70,100,1,0,A,MEDIUM
+Pitahaya Red 1,Pitahaya Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pitahaya Red 1\102_100.jpg,0.478,136.93,162.51,126.22,1779,70,100,1,0,A,MEDIUM
+Pitahaya Red 1,Pitahaya Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pitahaya Red 1\103_100.jpg,0.477,135.78,162.82,125.73,1788,70,100,1,0,A,MEDIUM
+Pitahaya Red 1,Pitahaya Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pitahaya Red 1\104_100.jpg,0.4788,136.46,162.15,125.96,1778,71,100,1,0,A,MEDIUM
+Plum 1,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 1\0_100.jpg,0.7172,135.43,92.6,56.93,1300,92,100,1,0,A,LARGE
+Plum 1,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 1\100_100.jpg,0.6924,136.04,107.37,58.25,1270,92,100,1,0,A,LARGE
+Plum 1,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 1\101_100.jpg,0.693,137.99,108.35,58.3,1306,92,100,1,0,A,LARGE
+Plum 1,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 1\102_100.jpg,0.6931,135.27,108.17,57.98,1264,92,100,1,0,A,LARGE
+Plum 1,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 1\103_100.jpg,0.697,137.16,108.82,58.96,1323,95,100,1,0,A,LARGE
+Plum 2,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 2\0_100.jpg,0.7069,147.38,185.86,64.6,1572,100,90,1,0,A,LARGE
+Plum 2,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 2\107_100.jpg,0.6837,151.38,188.53,67.8,1385,100,85,1,0,A,LARGE
+Plum 2,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 2\108_100.jpg,0.6865,151.7,189.85,67.81,1365,100,86,1,0,A,LARGE
+Plum 2,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 2\10_100.jpg,0.6987,149.12,192.1,63.32,1596,100,89,1,0,A,LARGE
+Plum 2,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 2\110_100.jpg,0.6878,151.81,190.59,68.31,1393,100,86,1,0,A,LARGE
+Plum 3,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 3\0_100.jpg,0.5938,61.99,44.4,55.91,748,78,100,1,0,A,SMALL
+Plum 3,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 3\100_100.jpg,0.6135,58.76,55.94,50.96,765,81,100,1,0,A,SMALL
+Plum 3,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 3\101_100.jpg,0.608,58.57,55.76,50.62,777,80,100,1,0,A,SMALL
+Plum 3,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 3\102_100.jpg,0.6029,56.54,55.22,50.46,787,80,100,1,0,A,SMALL
+Plum 3,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 3\103_100.jpg,0.6072,54.64,54.96,50.02,770,80,100,1,0,A,SMALL
+Plum 4,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 4\r0_0_100.jpg,0.5929,48.77,40.8,45.01,887,100,79,1,1,B,SMALL
+Plum 4,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 4\r0_100_100.jpg,0.7633,72.01,39.45,59.58,1047,100,100,1,1,B,SMALL
+Plum 4,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 4\r0_101_100.jpg,0.7641,69.23,38.81,59.03,1060,100,100,1,1,B,SMALL
+Plum 4,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 4\r0_102_100.jpg,0.7647,71.59,38.93,58.84,1059,100,100,1,1,B,SMALL
+Plum 4,Plum,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Plum 4\r0_104_100.jpg,0.7628,72.11,38.01,57.77,1104,100,100,1,1,B,SMALL
+Pomegranate 1,Pomegranate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomegranate 1\0_100.jpg,0.752,36.93,186.92,118.36,1137,100,100,1,0,A,MEDIUM
+Pomegranate 1,Pomegranate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomegranate 1\100_100.jpg,0.6847,46.32,194.14,111.82,1169,100,92,1,0,A,MEDIUM
+Pomegranate 1,Pomegranate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomegranate 1\101_100.jpg,0.7016,44.77,194.05,111.73,1121,100,96,1,0,A,MEDIUM
+Pomegranate 1,Pomegranate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomegranate 1\102_100.jpg,0.7019,48.28,193.77,111.31,1130,100,96,1,0,A,MEDIUM
+Pomegranate 1,Pomegranate,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomegranate 1\103_100.jpg,0.7018,46.5,193.67,111.33,1112,100,96,1,0,A,MEDIUM
+Pomelo Sweetie 1,Pomelo Sweetie,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomelo Sweetie 1\0_100.jpg,0.486,31.68,158.69,118.34,606,89,78,1,0,A,MEDIUM
+Pomelo Sweetie 1,Pomelo Sweetie,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomelo Sweetie 1\100_100.jpg,0.5101,26.64,167.05,130.89,706,90,82,1,0,A,MEDIUM
+Pomelo Sweetie 1,Pomelo Sweetie,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomelo Sweetie 1\101_100.jpg,0.5079,26.76,166.42,132.39,725,90,82,1,0,A,MEDIUM
+Pomelo Sweetie 1,Pomelo Sweetie,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomelo Sweetie 1\102_100.jpg,0.5007,26.72,165.96,132.22,718,90,82,1,0,A,MEDIUM
+Pomelo Sweetie 1,Pomelo Sweetie,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Pomelo Sweetie 1\103_100.jpg,0.4945,26.61,165.13,132.68,728,89,82,1,0,A,MEDIUM
+Potato Red 1,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 1\0_100.jpg,0.4484,14.08,95.16,112.83,705,60,100,1,0,A,MEDIUM
+Potato Red 1,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 1\100_100.jpg,0.3709,13.65,92.56,111.35,665,53,95,1,0,A,MEDIUM
+Potato Red 1,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 1\101_100.jpg,0.3725,13.38,92.64,111.55,648,53,95,1,0,A,MEDIUM
+Potato Red 1,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 1\102_100.jpg,0.3751,13.62,93.25,111.65,661,53,95,1,0,A,MEDIUM
+Potato Red 1,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 1\103_100.jpg,0.3761,13.0,93.37,111.82,640,53,94,1,0,A,MEDIUM
+Potato Red 2,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 2\0_100.jpg,0.4426,35.75,130.71,130.96,1183,59,100,1,0,A,MEDIUM
+Potato Red 2,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 2\100_100.jpg,0.4253,38.67,130.22,126.24,894,58,100,1,0,A,MEDIUM
+Potato Red 2,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 2\101_100.jpg,0.424,37.57,129.92,126.04,907,58,100,1,0,A,MEDIUM
+Potato Red 2,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 2\102_100.jpg,0.423,41.33,128.54,126.16,910,58,100,1,0,A,MEDIUM
+Potato Red 2,Potato Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Red 2\103_100.jpg,0.4214,44.24,127.94,126.21,939,58,100,1,0,A,MEDIUM
+Potato Sweet 1,Potato Sweet,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Sweet 1\0_100.jpg,0.3684,14.17,113.22,100.68,714,51,100,1,0,A,MEDIUM
+Potato Sweet 1,Potato Sweet,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Sweet 1\102_100.jpg,0.4176,15.35,107.5,108.73,640,58,100,1,0,A,MEDIUM
+Potato Sweet 1,Potato Sweet,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Sweet 1\104_100.jpg,0.4136,15.38,107.42,108.3,634,58,100,1,0,A,MEDIUM
+Potato Sweet 1,Potato Sweet,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Sweet 1\107_100.jpg,0.4098,15.14,106.89,108.09,652,57,100,1,0,A,MEDIUM
+Potato Sweet 1,Potato Sweet,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato Sweet 1\108_100.jpg,0.4099,15.42,107.1,107.84,658,57,100,1,0,A,MEDIUM
+Potato White 1,Potato White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato White 1\113_100.jpg,0.5568,20.18,128.68,136.27,1044,75,100,1,0,A,MEDIUM
+Potato White 1,Potato White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato White 1\115_100.jpg,0.5585,20.23,128.63,135.7,1012,75,100,1,0,A,MEDIUM
+Potato White 1,Potato White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato White 1\116_100.jpg,0.5594,20.04,128.11,135.6,1009,76,100,1,0,A,MEDIUM
+Potato White 1,Potato White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato White 1\117_100.jpg,0.5554,20.12,128.73,134.66,947,74,100,1,0,A,MEDIUM
+Potato White 1,Potato White,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Potato White 1\118_100.jpg,0.5554,19.9,128.53,134.44,945,74,100,1,0,A,MEDIUM
+Quince 1,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 1\0_100.jpg,0.2332,21.2,196.04,184.71,1007,72,93,1,0,A,SMALL
+Quince 1,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 1\100_100.jpg,0.1173,22.49,194.96,175.32,894,51,73,1,0,A,SMALL
+Quince 1,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 1\101_100.jpg,0.1206,23.2,193.99,176.55,896,52,73,1,0,A,SMALL
+Quince 1,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 1\102_100.jpg,0.1245,22.57,194.19,178.19,910,52,76,1,0,A,SMALL
+Quince 1,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 1\103_100.jpg,0.1236,22.57,195.61,177.56,911,52,76,1,0,A,SMALL
+Quince 2,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 2\r0_0_100.jpg,0.4881,12.3,145.77,77.79,1383,71,100,1,1,B,MEDIUM
+Quince 2,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 2\r0_100_100.jpg,0.5249,17.55,159.15,117.52,853,75,100,1,1,B,MEDIUM
+Quince 2,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 2\r0_101_100.jpg,0.5244,17.66,159.49,117.35,840,75,100,1,1,B,MEDIUM
+Quince 2,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 2\r0_102_100.jpg,0.5253,17.58,159.35,117.57,842,75,100,1,1,B,MEDIUM
+Quince 2,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 2\r0_104_100.jpg,0.5301,17.64,160.03,117.42,834,76,100,1,1,B,MEDIUM
+Quince 3,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 3\r0_0_100.jpg,0.4017,15.86,175.8,109.09,954,100,58,1,1,B,MEDIUM
+Quince 3,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 3\r0_100_100.jpg,0.6954,15.71,163.18,113.68,1092,100,90,1,1,B,MEDIUM
+Quince 3,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 3\r0_101_100.jpg,0.6877,15.82,163.24,113.1,1096,100,89,1,1,B,MEDIUM
+Quince 3,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 3\r0_102_100.jpg,0.6863,15.63,162.79,112.94,1077,100,89,1,1,B,MEDIUM
+Quince 3,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 3\r0_104_100.jpg,0.6844,15.42,162.68,112.33,1080,100,89,1,1,B,MEDIUM
+Quince 4,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 4\r0_0_100.jpg,0.5617,26.17,115.13,104.24,959,81,100,1,1,B,LARGE
+Quince 4,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 4\r0_100_100.jpg,0.5491,19.03,126.2,110.31,893,83,100,1,1,B,LARGE
+Quince 4,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 4\r0_101_100.jpg,0.5544,18.75,126.63,110.3,901,84,100,1,1,B,LARGE
+Quince 4,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 4\r0_102_100.jpg,0.5548,19.17,126.1,110.95,904,84,100,1,1,B,LARGE
+Quince 4,Quince,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Quince 4\r0_104_100.jpg,0.556,19.6,126.07,111.38,905,84,100,1,1,B,LARGE
+Rambutan 1,Rambutan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Rambutan 1\0_100.jpg,0.639,47.58,26.53,70.96,1863,87,100,1,0,A,MEDIUM
+Rambutan 1,Rambutan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Rambutan 1\100_100.jpg,0.6067,39.37,35.64,76.53,2071,86,100,1,0,A,MEDIUM
+Rambutan 1,Rambutan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Rambutan 1\101_100.jpg,0.6066,42.8,34.84,76.69,1954,86,100,1,0,A,MEDIUM
+Rambutan 1,Rambutan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Rambutan 1\102_100.jpg,0.6007,42.14,35.1,75.71,1961,87,100,1,0,A,MEDIUM
+Rambutan 1,Rambutan,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Rambutan 1\103_100.jpg,0.6099,42.12,35.54,77.09,2062,85,100,1,0,A,MEDIUM
+Raspberry 1,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 1\0_100.jpg,0.7065,134.42,142.01,149.17,3556,94,100,1,0,A,LARGE
+Raspberry 1,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 1\10_100.jpg,0.7533,134.6,143.16,149.61,3817,100,100,1,0,A,LARGE
+Raspberry 1,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 1\113_100.jpg,0.6905,136.63,144.88,149.74,3999,88,100,1,0,A,LARGE
+Raspberry 1,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 1\114_100.jpg,0.6803,136.65,144.8,150.01,3936,87,100,1,0,A,LARGE
+Raspberry 1,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 1\115_100.jpg,0.7,136.75,144.85,149.78,4079,89,100,1,0,A,LARGE
+Raspberry 2,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 2\r0_0_100.jpg,0.5699,170.89,119.21,223.8,3341,93,84,1,0,A,MEDIUM
+Raspberry 2,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 2\r0_100_100.jpg,0.646,173.36,136.67,156.77,1821,100,86,1,0,A,MEDIUM
+Raspberry 2,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 2\r0_101_100.jpg,0.6481,173.57,136.24,156.62,1835,100,86,1,0,A,MEDIUM
+Raspberry 2,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 2\r0_102_100.jpg,0.6529,173.65,136.95,156.96,1874,100,87,1,0,A,MEDIUM
+Raspberry 2,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 2\r0_104_100.jpg,0.6627,173.58,136.32,157.17,1997,100,87,1,0,A,MEDIUM
+Raspberry 3,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 3\r0_0_100.jpg,0.5115,171.25,113.14,248.5,2547,93,83,1,0,A,SMALL
+Raspberry 3,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 3\r0_100_100.jpg,0.6285,174.51,134.81,163.42,1701,100,79,1,0,A,SMALL
+Raspberry 3,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 3\r0_101_100.jpg,0.629,174.6,135.18,163.23,1680,100,79,1,0,A,SMALL
+Raspberry 3,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 3\r0_102_100.jpg,0.6216,174.71,134.6,163.2,1697,100,78,1,0,A,SMALL
+Raspberry 3,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 3\r0_104_100.jpg,0.6258,174.66,135.48,163.49,1675,100,78,1,0,A,SMALL
+Raspberry 4,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 4\r0_0_100.jpg,0.5613,168.18,111.31,244.93,4516,93,100,1,0,A,MEDIUM
+Raspberry 4,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 4\r0_100_100.jpg,0.7109,172.74,122.44,143.11,1687,100,96,1,0,A,MEDIUM
+Raspberry 4,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 4\r0_101_100.jpg,0.7099,172.75,122.91,143.38,1657,100,96,1,0,A,MEDIUM
+Raspberry 4,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 4\r0_102_100.jpg,0.7094,172.66,122.31,142.99,1657,100,96,1,0,A,MEDIUM
+Raspberry 4,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 4\r0_104_100.jpg,0.7192,172.73,122.58,142.83,1722,100,98,1,0,A,MEDIUM
+Raspberry 5,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 5\r0_0_100.jpg,0.5625,161.96,102.42,218.18,2412,100,83,1,0,A,SMALL
+Raspberry 5,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 5\r0_100_100.jpg,0.7255,166.92,153.26,136.59,1219,100,100,1,0,A,SMALL
+Raspberry 5,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 5\r0_101_100.jpg,0.7127,166.88,153.44,136.78,1237,100,96,1,0,A,SMALL
+Raspberry 5,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 5\r0_102_100.jpg,0.7142,167.01,154.07,136.78,1211,100,96,1,0,A,SMALL
+Raspberry 5,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 5\r0_104_100.jpg,0.6621,167.19,157.71,133.59,1060,100,90,1,0,A,SMALL
+Raspberry 6,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 6\r0_0_100.jpg,0.6633,15.95,206.81,117.15,1197,100,90,1,0,A,LARGE
+Raspberry 6,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 6\r0_100_100.jpg,0.7262,13.9,204.79,111.42,1052,100,92,1,0,A,LARGE
+Raspberry 6,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 6\r0_101_100.jpg,0.7147,11.21,204.87,111.33,1094,100,91,1,0,A,LARGE
+Raspberry 6,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 6\r0_102_100.jpg,0.7157,11.63,204.7,111.28,1060,100,91,1,0,A,LARGE
+Raspberry 6,Raspberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Raspberry 6\r0_104_100.jpg,0.7165,10.32,204.61,111.41,1049,100,91,1,0,A,LARGE
+Redcurrant 1,Redcurrant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Redcurrant 1\0_100.jpg,0.734,169.37,150.6,177.41,1506,100,99,1,0,A,MEDIUM
+Redcurrant 1,Redcurrant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Redcurrant 1\100_100.jpg,0.7349,172.76,149.69,178.2,1493,100,100,1,0,A,MEDIUM
+Redcurrant 1,Redcurrant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Redcurrant 1\101_100.jpg,0.737,173.22,149.86,178.39,1586,100,100,1,0,A,MEDIUM
+Redcurrant 1,Redcurrant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Redcurrant 1\102_100.jpg,0.7365,172.47,149.94,178.2,1612,100,100,1,0,A,MEDIUM
+Redcurrant 1,Redcurrant,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Redcurrant 1\103_100.jpg,0.7371,172.68,150.0,178.39,1616,100,100,1,0,A,MEDIUM
+Salak 1,Salak,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Salak 1\0_100.jpg,0.3492,158.5,122.48,100.51,679,98,56,1,0,A,MEDIUM
+Salak 1,Salak,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Salak 1\100_100.jpg,0.5778,140.74,133.73,91.65,1001,100,77,1,0,A,MEDIUM
+Salak 1,Salak,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Salak 1\101_100.jpg,0.5818,138.36,134.59,91.38,983,100,77,1,0,A,MEDIUM
+Salak 1,Salak,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Salak 1\102_100.jpg,0.5652,139.18,135.22,91.93,879,100,76,1,0,A,MEDIUM
+Salak 1,Salak,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Salak 1\103_100.jpg,0.5376,136.2,135.96,92.67,930,100,74,1,0,A,MEDIUM
+Strawberry 1,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 1\0_100.jpg,0.5501,51.23,191.43,110.02,1495,74,100,1,0,A,SMALL
+Strawberry 1,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 1\100_100.jpg,0.4945,14.5,210.62,110.22,1088,76,100,1,0,A,SMALL
+Strawberry 1,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 1\101_100.jpg,0.4965,14.74,206.76,108.67,1090,76,100,1,0,A,SMALL
+Strawberry 1,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 1\102_100.jpg,0.4995,11.84,208.08,106.02,996,76,100,1,0,A,SMALL
+Strawberry 1,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 1\103_100.jpg,0.5008,15.03,205.93,107.72,1010,75,100,1,0,A,SMALL
+Strawberry 2,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 2\r0_0_100.jpg,0.7503,118.77,137.58,173.85,2822,100,100,1,0,A,LARGE
+Strawberry 2,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 2\r0_100_100.jpg,0.7562,98.12,139.93,182.39,2968,100,100,1,0,A,LARGE
+Strawberry 2,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 2\r0_101_100.jpg,0.7585,101.54,139.72,182.37,2960,100,100,1,0,A,LARGE
+Strawberry 2,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 2\r0_102_100.jpg,0.7649,94.25,139.61,182.12,2972,100,100,1,0,A,LARGE
+Strawberry 2,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 2\r0_104_100.jpg,0.7625,96.33,139.6,181.78,2968,100,100,1,0,A,LARGE
+Strawberry 3,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 3\r0_0_100.jpg,0.6304,132.84,126.36,147.23,2096,100,88,1,0,A,MEDIUM
+Strawberry 3,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 3\r0_100_100.jpg,0.6992,154.77,119.25,139.58,2319,91,100,1,0,A,MEDIUM
+Strawberry 3,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 3\r0_101_100.jpg,0.7002,154.42,118.8,139.27,2315,91,100,1,0,A,MEDIUM
+Strawberry 3,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 3\r0_102_100.jpg,0.7012,154.44,118.9,139.09,2297,91,100,1,0,A,MEDIUM
+Strawberry 3,Strawberry,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry 3\r0_104_100.jpg,0.6893,154.57,119.03,138.32,2266,90,100,1,0,A,MEDIUM
+Strawberry Wedge 1,Strawberry Wedge,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry Wedge 1\10_100.jpg,0.6679,83.4,116.62,115.72,1579,100,91,1,0,A,MEDIUM
+Strawberry Wedge 1,Strawberry Wedge,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry Wedge 1\11_100.jpg,0.6544,79.96,116.84,115.74,1488,100,89,1,0,A,MEDIUM
+Strawberry Wedge 1,Strawberry Wedge,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry Wedge 1\12_100.jpg,0.6445,82.76,116.24,116.04,1503,100,88,1,0,A,MEDIUM
+Strawberry Wedge 1,Strawberry Wedge,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry Wedge 1\13_100.jpg,0.6498,80.29,116.3,116.22,1591,100,88,1,0,A,MEDIUM
+Strawberry Wedge 1,Strawberry Wedge,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Strawberry Wedge 1\14_100.jpg,0.6388,78.81,115.91,115.97,1534,100,87,1,0,A,MEDIUM
+Tamarillo 1,Tamarillo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tamarillo 1\0_100.jpg,0.4874,139.98,221.57,91.91,1201,71,94,1,0,A,MEDIUM
+Tamarillo 1,Tamarillo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tamarillo 1\100_100.jpg,0.5016,142.84,220.99,101.92,1149,73,94,1,0,A,MEDIUM
+Tamarillo 1,Tamarillo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tamarillo 1\101_100.jpg,0.5027,140.76,220.96,101.07,1169,73,94,1,0,A,MEDIUM
+Tamarillo 1,Tamarillo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tamarillo 1\102_100.jpg,0.5048,140.42,221.01,100.32,1219,73,95,1,0,A,MEDIUM
+Tamarillo 1,Tamarillo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tamarillo 1\103_100.jpg,0.5054,140.58,221.02,99.63,1219,73,95,1,0,A,MEDIUM
+Tangelo 1,Tangelo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tangelo 1\0_100.jpg,0.6343,17.2,188.67,186.79,922,84,100,1,0,A,MEDIUM
+Tangelo 1,Tangelo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tangelo 1\10_100.jpg,0.6439,18.07,188.84,187.26,1000,86,100,1,0,A,MEDIUM
+Tangelo 1,Tangelo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tangelo 1\117_100.jpg,0.629,18.33,190.97,188.35,984,84,100,1,0,A,MEDIUM
+Tangelo 1,Tangelo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tangelo 1\118_100.jpg,0.6302,18.3,190.99,188.54,998,84,100,1,0,A,MEDIUM
+Tangelo 1,Tangelo,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tangelo 1\119_100.jpg,0.633,18.84,190.45,188.49,1041,84,100,1,0,A,MEDIUM
+Tomato 1,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 1\0_100.jpg,0.7314,3.7,223.87,116.95,1352,100,100,1,0,A,LARGE
+Tomato 1,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 1\100_100.jpg,0.7568,4.14,225.99,131.72,1511,100,100,1,0,A,LARGE
+Tomato 1,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 1\101_100.jpg,0.7583,4.18,226.27,131.75,1538,100,100,1,0,A,LARGE
+Tomato 1,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 1\102_100.jpg,0.7585,4.27,225.97,131.97,1540,100,100,1,0,A,LARGE
+Tomato 1,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 1\103_100.jpg,0.7565,4.19,226.18,131.92,1533,100,100,1,0,A,LARGE
+Tomato 10,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 10\r0_0_100.jpg,0.6382,10.04,186.16,116.91,606,100,95,1,0,A,MEDIUM
+Tomato 10,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 10\r0_100_100.jpg,0.6209,8.51,196.92,117.15,650,100,96,1,0,A,MEDIUM
+Tomato 10,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 10\r0_101_100.jpg,0.6191,8.59,197.43,116.7,657,100,96,1,0,A,MEDIUM
+Tomato 10,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 10\r0_102_100.jpg,0.6189,8.54,196.88,117.11,662,100,96,1,0,A,MEDIUM
+Tomato 10,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 10\r0_104_100.jpg,0.6213,8.48,197.04,116.84,659,100,99,1,0,A,MEDIUM
+Tomato 11,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 11\100_100.jpg,0.6237,59.95,89.55,93.49,1281,100,90,0,0,B,MEDIUM
+Tomato 11,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 11\101_100.jpg,0.6317,60.7,88.08,94.22,1332,100,91,0,0,B,MEDIUM
+Tomato 11,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 11\102_100.jpg,0.5989,59.86,89.61,92.77,1219,100,88,0,0,B,MEDIUM
+Tomato 11,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 11\103_100.jpg,0.6214,59.76,88.91,93.15,1237,100,89,0,0,B,MEDIUM
+Tomato 11,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 11\104_100.jpg,0.6162,59.69,89.76,92.72,1230,100,88,0,0,B,MEDIUM
+Tomato 2,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 2\0_100.jpg,0.4777,43.11,205.29,160.2,1319,63,100,1,0,A,SMALL
+Tomato 2,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 2\10_100.jpg,0.4891,40.8,204.45,162.88,1425,62,100,1,0,A,SMALL
+Tomato 2,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 2\113_100.jpg,0.432,35.38,203.78,160.05,1205,57,100,1,0,A,SMALL
+Tomato 2,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 2\114_100.jpg,0.4329,39.07,204.18,159.89,1185,57,100,1,0,A,SMALL
+Tomato 2,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 2\115_100.jpg,0.4365,37.05,203.97,159.75,1171,57,100,1,0,A,SMALL
+Tomato 3,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 3\100_100.jpg,0.5399,28.27,195.67,130.58,1219,100,71,1,0,A,SMALL
+Tomato 3,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 3\101_100.jpg,0.5417,27.63,196.15,129.94,1192,100,71,1,0,A,SMALL
+Tomato 3,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 3\102_100.jpg,0.5422,28.28,195.87,129.31,1202,100,71,1,0,A,SMALL
+Tomato 3,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 3\103_100.jpg,0.54,28.84,195.78,128.97,1199,100,71,1,0,A,SMALL
+Tomato 3,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 3\104_100.jpg,0.5346,31.85,195.58,128.99,1175,100,71,1,0,A,SMALL
+Tomato 4,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 4\0_100.jpg,0.771,39.3,197.24,143.57,1697,100,100,1,0,A,LARGE
+Tomato 4,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 4\100_100.jpg,0.7614,36.31,203.48,142.66,1483,100,100,1,0,A,LARGE
+Tomato 4,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 4\101_100.jpg,0.7544,35.65,203.65,142.29,1481,100,100,1,0,A,LARGE
+Tomato 4,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 4\102_100.jpg,0.7647,35.17,202.49,142.85,1558,100,100,1,0,A,LARGE
+Tomato 4,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 4\103_100.jpg,0.7655,31.55,202.25,142.6,1548,100,100,1,0,A,LARGE
+Tomato 5,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 5\r0_0_100.jpg,0.498,5.75,225.33,116.48,1066,67,100,1,0,A,SMALL
+Tomato 5,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 5\r0_100_100.jpg,0.4979,4.93,227.03,127.53,1057,67,100,1,0,A,SMALL
+Tomato 5,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 5\r0_101_100.jpg,0.4922,4.76,227.9,127.16,1044,66,100,1,0,A,SMALL
+Tomato 5,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 5\r0_102_100.jpg,0.493,4.56,227.31,127.67,1027,66,100,1,0,A,SMALL
+Tomato 5,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 5\r0_104_100.jpg,0.4988,4.36,227.36,127.53,1005,66,100,1,0,A,SMALL
+Tomato 7,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 7\r0_0_100.jpg,0.4928,9.1,184.38,174.93,890,100,76,0,0,B,SMALL
+Tomato 7,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 7\r0_100_100.jpg,0.4968,10.48,177.43,165.96,1053,100,70,0,0,B,SMALL
+Tomato 7,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 7\r0_101_100.jpg,0.4923,10.5,177.65,165.74,1036,100,70,0,0,B,SMALL
+Tomato 7,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 7\r0_102_100.jpg,0.4853,10.35,178.78,165.02,1011,100,70,0,0,B,SMALL
+Tomato 7,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 7\r0_104_100.jpg,0.4874,10.34,178.96,165.24,955,100,70,0,0,B,SMALL
+Tomato 8,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 8\r0_0_100.jpg,0.7081,5.61,220.71,110.37,910,100,93,1,0,A,LARGE
+Tomato 8,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 8\r0_100_100.jpg,0.605,4.59,222.39,100.07,1039,100,77,1,0,A,LARGE
+Tomato 8,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 8\r0_101_100.jpg,0.5987,4.58,223.13,100.43,1032,100,76,1,0,A,LARGE
+Tomato 8,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 8\r0_102_100.jpg,0.598,4.65,222.78,101.32,1044,100,76,1,0,A,LARGE
+Tomato 8,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 8\r0_104_100.jpg,0.5974,4.57,222.62,102.77,1056,100,76,1,0,A,LARGE
+Tomato 9,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 9\r0_0_100.jpg,0.6421,6.13,222.11,100.17,1054,100,86,1,1,B,MEDIUM
+Tomato 9,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 9\r0_100_100.jpg,0.6223,5.64,215.97,90.86,1118,100,84,1,1,B,MEDIUM
+Tomato 9,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 9\r0_101_100.jpg,0.6232,5.51,215.86,90.83,1129,100,84,1,1,B,MEDIUM
+Tomato 9,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 9\r0_102_100.jpg,0.6303,5.74,215.48,91.08,1133,100,84,1,1,B,MEDIUM
+Tomato 9,Tomato,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato 9\r0_104_100.jpg,0.6192,5.76,217.01,89.65,1135,100,84,1,1,B,MEDIUM
+Tomato Cherry Maroon 1,Tomato Cherry Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Maroon 1\r0_0_100.jpg,0.6459,31.02,147.13,84.56,1214,82,100,1,0,A,MEDIUM
+Tomato Cherry Maroon 1,Tomato Cherry Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Maroon 1\r0_100_100.jpg,0.6584,32.06,156.67,114.22,1514,84,100,1,0,A,MEDIUM
+Tomato Cherry Maroon 1,Tomato Cherry Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Maroon 1\r0_101_100.jpg,0.6572,31.03,157.22,114.42,1527,83,100,1,0,A,MEDIUM
+Tomato Cherry Maroon 1,Tomato Cherry Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Maroon 1\r0_102_100.jpg,0.6571,32.57,157.14,114.93,1525,83,100,1,0,A,MEDIUM
+Tomato Cherry Maroon 1,Tomato Cherry Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Maroon 1\r0_104_100.jpg,0.659,33.04,157.19,115.67,1516,83,100,1,0,A,MEDIUM
+Tomato Cherry Orange 1,Tomato Cherry Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Orange 1\r0_0_100.jpg,0.5904,11.53,228.42,186.12,979,75,100,1,0,A,MEDIUM
+Tomato Cherry Orange 1,Tomato Cherry Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Orange 1\r0_100_100.jpg,0.6117,11.72,229.08,189.57,958,77,100,1,0,A,MEDIUM
+Tomato Cherry Orange 1,Tomato Cherry Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Orange 1\r0_101_100.jpg,0.6099,11.65,229.32,189.21,965,77,100,1,0,A,MEDIUM
+Tomato Cherry Orange 1,Tomato Cherry Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Orange 1\r0_102_100.jpg,0.6097,11.73,228.5,189.53,988,77,100,1,0,A,MEDIUM
+Tomato Cherry Orange 1,Tomato Cherry Orange,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Orange 1\r0_104_100.jpg,0.6046,11.76,228.76,189.43,986,76,100,1,0,A,MEDIUM
+Tomato Cherry Red 1,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 1\0_100.jpg,0.763,17.94,205.85,188.39,971,100,97,1,0,A,MEDIUM
+Tomato Cherry Red 1,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 1\100_100.jpg,0.7825,14.43,205.46,191.5,1261,100,98,1,0,A,MEDIUM
+Tomato Cherry Red 1,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 1\101_100.jpg,0.7769,14.03,203.52,191.99,1213,100,100,1,0,A,MEDIUM
+Tomato Cherry Red 1,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 1\102_100.jpg,0.7888,13.68,204.46,191.82,1281,100,100,1,0,A,MEDIUM
+Tomato Cherry Red 1,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 1\103_100.jpg,0.7867,11.54,205.37,191.67,1283,100,97,1,0,A,MEDIUM
+Tomato Cherry Red 2,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 2\r0_0_100.jpg,0.6512,56.78,189.49,107.69,1036,83,100,1,0,A,MEDIUM
+Tomato Cherry Red 2,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 2\r0_100_100.jpg,0.6415,50.98,210.46,185.88,1228,82,100,1,0,A,MEDIUM
+Tomato Cherry Red 2,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 2\r0_101_100.jpg,0.6349,51.3,210.16,185.46,1217,82,100,1,0,A,MEDIUM
+Tomato Cherry Red 2,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 2\r0_102_100.jpg,0.636,52.09,209.99,185.49,1214,81,100,1,0,A,MEDIUM
+Tomato Cherry Red 2,Tomato Cherry Red,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Red 2\r0_104_100.jpg,0.6264,53.79,209.88,185.39,1197,81,100,1,0,A,MEDIUM
+Tomato Cherry Yellow 1,Tomato Cherry Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Yellow 1\r0_0_100.jpg,0.8182,17.56,209.5,146.19,934,100,100,1,0,A,MEDIUM
+Tomato Cherry Yellow 1,Tomato Cherry Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Yellow 1\r0_100_100.jpg,0.8049,18.6,194.56,171.45,1114,100,100,1,0,A,MEDIUM
+Tomato Cherry Yellow 1,Tomato Cherry Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Yellow 1\r0_101_100.jpg,0.8055,18.57,194.47,171.69,1137,100,100,1,0,A,MEDIUM
+Tomato Cherry Yellow 1,Tomato Cherry Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Yellow 1\r0_102_100.jpg,0.8067,18.57,194.29,172.11,1126,100,100,1,0,A,MEDIUM
+Tomato Cherry Yellow 1,Tomato Cherry Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Cherry Yellow 1\r0_104_100.jpg,0.8109,18.65,195.73,172.34,1055,100,100,1,0,A,MEDIUM
+Tomato Heart 1,Tomato Heart,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Heart 1\100_100.jpg,0.6421,19.76,215.62,102.7,1202,86,100,1,0,A,MEDIUM
+Tomato Heart 1,Tomato Heart,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Heart 1\101_100.jpg,0.6456,19.73,216.38,102.82,1234,86,100,1,0,A,MEDIUM
+Tomato Heart 1,Tomato Heart,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Heart 1\102_100.jpg,0.6555,18.78,216.78,102.66,1241,87,100,1,0,A,MEDIUM
+Tomato Heart 1,Tomato Heart,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Heart 1\103_100.jpg,0.6444,21.13,217.14,102.48,1205,85,100,1,0,A,MEDIUM
+Tomato Heart 1,Tomato Heart,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Heart 1\104_100.jpg,0.6401,20.35,217.59,102.21,1199,85,100,1,0,A,MEDIUM
+Tomato Maroon 1,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 1\0_100.jpg,0.7582,14.56,118.41,119.78,1517,100,97,1,0,A,MEDIUM
+Tomato Maroon 1,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 1\100_100.jpg,0.7571,12.86,122.79,123.55,1393,100,99,1,0,A,MEDIUM
+Tomato Maroon 1,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 1\102_100.jpg,0.7235,14.81,121.71,123.82,1317,100,96,1,0,A,MEDIUM
+Tomato Maroon 1,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 1\103_100.jpg,0.7582,15.2,121.19,124.82,1392,100,100,1,0,A,MEDIUM
+Tomato Maroon 1,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 1\105_100.jpg,0.7611,12.95,122.29,123.74,1341,100,100,1,0,A,MEDIUM
+Tomato Maroon 2,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 2\r0_0_100.jpg,0.761,25.16,111.22,60.42,1220,100,100,1,0,A,MEDIUM
+Tomato Maroon 2,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 2\r0_100_100.jpg,0.7046,25.01,110.13,56.89,1151,100,88,1,0,A,MEDIUM
+Tomato Maroon 2,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 2\r0_101_100.jpg,0.7067,26.4,109.03,56.48,1106,100,88,1,0,A,MEDIUM
+Tomato Maroon 2,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 2\r0_102_100.jpg,0.7063,25.2,109.72,56.33,1098,100,88,1,0,A,MEDIUM
+Tomato Maroon 2,Tomato Maroon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Maroon 2\r0_104_100.jpg,0.7064,25.71,109.24,56.31,1109,100,88,1,0,A,MEDIUM
+Tomato Yellow 1,Tomato Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Yellow 1\101_100.jpg,0.7515,17.14,224.86,211.41,1025,100,100,1,0,A,MEDIUM
+Tomato Yellow 1,Tomato Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Yellow 1\103_100.jpg,0.7511,16.74,223.8,211.4,986,100,100,1,0,A,MEDIUM
+Tomato Yellow 1,Tomato Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Yellow 1\105_100.jpg,0.7539,17.0,222.6,210.99,991,100,100,1,0,A,MEDIUM
+Tomato Yellow 1,Tomato Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Yellow 1\106_100.jpg,0.7542,16.69,222.33,210.91,993,100,100,1,0,A,MEDIUM
+Tomato Yellow 1,Tomato Yellow,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Tomato Yellow 1\107_100.jpg,0.75,16.72,221.63,210.44,1015,100,100,1,0,A,MEDIUM
+Walnut 1,Walnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Walnut 1\0_100.jpg,0.7692,13.45,76.24,134.92,1671,100,100,1,0,A,MEDIUM
+Walnut 1,Walnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Walnut 1\101_100.jpg,0.7863,14.15,80.47,134.04,1676,100,100,1,0,A,MEDIUM
+Walnut 1,Walnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Walnut 1\102_100.jpg,0.7862,13.81,80.26,133.93,1657,100,100,1,0,A,MEDIUM
+Walnut 1,Walnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Walnut 1\106_100.jpg,0.7872,14.7,80.93,133.4,1627,100,100,1,0,A,MEDIUM
+Walnut 1,Walnut,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Walnut 1\107_100.jpg,0.7877,14.88,81.05,133.39,1650,100,100,1,0,A,MEDIUM
+Watermelon 1,Watermelon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Watermelon 1\0_100.jpg,0.6318,45.66,92.63,104.97,2680,95,95,1,0,A,MEDIUM
+Watermelon 1,Watermelon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Watermelon 1\100_100.jpg,0.5921,53.31,87.2,113.96,3076,87,95,1,0,A,MEDIUM
+Watermelon 1,Watermelon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Watermelon 1\101_100.jpg,0.5942,53.37,88.0,113.87,3062,87,95,1,0,A,MEDIUM
+Watermelon 1,Watermelon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Watermelon 1\102_100.jpg,0.5964,53.28,87.61,113.67,3129,87,95,1,0,A,MEDIUM
+Watermelon 1,Watermelon,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Watermelon 1\103_100.jpg,0.5947,52.9,88.45,113.08,3067,87,94,1,0,A,MEDIUM
+Zucchini 1,Zucchini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini 1\r0_0_100.jpg,0.1983,35.83,87.07,150.34,607,27,97,1,0,A,MEDIUM
+Zucchini 1,Zucchini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini 1\r0_100_100.jpg,0.2112,36.05,75.88,154.94,798,28,98,1,0,A,MEDIUM
+Zucchini 1,Zucchini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini 1\r0_101_100.jpg,0.2124,36.19,75.66,155.35,793,29,98,1,0,A,MEDIUM
+Zucchini 1,Zucchini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini 1\r0_102_100.jpg,0.2127,36.36,74.51,155.64,784,29,98,1,0,A,MEDIUM
+Zucchini 1,Zucchini,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini 1\r0_104_100.jpg,0.2129,36.34,73.58,156.28,810,29,98,1,0,A,MEDIUM
+Zucchini Dark 1,Zucchini Dark,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Dark 1\r0_0_100.jpg,0.1968,59.54,40.87,55.21,845,26,100,1,0,A,MEDIUM
+Zucchini Dark 1,Zucchini Dark,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Dark 1\r0_100_100.jpg,0.164,53.87,46.09,50.99,606,26,99,1,0,A,MEDIUM
+Zucchini Dark 1,Zucchini Dark,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Dark 1\r0_101_100.jpg,0.1601,53.71,45.89,51.37,623,25,100,1,0,A,MEDIUM
+Zucchini Dark 1,Zucchini Dark,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Dark 1\r0_102_100.jpg,0.1598,53.8,45.81,51.19,628,25,100,1,0,A,MEDIUM
+Zucchini Dark 1,Zucchini Dark,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Dark 1\r0_104_100.jpg,0.1619,54.71,46.77,51.45,660,25,100,1,0,A,MEDIUM
+Zucchini Green 1,Zucchini Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Green 1\r1_0_100.jpg,0.4582,55.03,63.23,81.98,978,100,65,1,0,A,MEDIUM
+Zucchini Green 1,Zucchini Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Green 1\r1_100_100.jpg,0.6147,51.12,57.02,89.05,1729,88,100,1,0,A,MEDIUM
+Zucchini Green 1,Zucchini Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Green 1\r1_101_100.jpg,0.5944,51.54,58.33,84.68,1616,81,100,1,0,A,MEDIUM
+Zucchini Green 1,Zucchini Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Green 1\r1_102_100.jpg,0.5759,50.29,57.6,83.54,1636,75,100,1,0,A,MEDIUM
+Zucchini Green 1,Zucchini Green,F:\fruit_data\fruits-360_100x100\fruits-360\Training\Zucchini Green 1\r1_104_100.jpg,0.5903,51.34,56.02,81.45,1868,78,100,1,0,A,MEDIUM
