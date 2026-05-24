@@ -1,0 +1,16 @@
+=== grade ===
+
+              precision    recall  f1-score   support
+
+           A       1.00      1.00      1.00      4068
+           B       1.00      1.00      1.00       692
+           C       0.95      0.99      0.97       200
+
+    accuracy                           1.00      4960
+   macro avg       0.98      1.00      0.99      4960
+weighted avg       1.00      1.00      1.00      4960
+
+Confusion Matrix:
+[[4059    0    9]
+ [   1  690    1]
+ [   0    1  199]]

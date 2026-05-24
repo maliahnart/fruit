@@ -1,113 +1,74 @@
-"""
-utils.py
---------
-Hàm predict cho ảnh mới dùng 3 models đã train.
-
-Dùng trong UI:
-    from src.utils import predict_single
-    result = predict_single("path/to/fruit.jpg")
-"""
-
 import os
 import sys
 import joblib
 import numpy as np
 
 sys.path.append(os.path.dirname(__file__))
-from preprocessing import extract_features, FruitFeatures
+from preprocessing import extract_features
 
-# ── Config ────────────────────────────────────
 try:
-    sys.path.append(os.path.join(os.path.dirname(__file__), '..'))
+    sys.path.append(os.path.join(os.path.dirname(__file__), ".."))
     from config import MODELS_DIR
 except ImportError:
     MODELS_DIR = "models"
 
-FEATURE_COLS = ["area_ratio", "mean_hue", "mean_sat", "mean_val", "edge_count"]
+FEATURE_COLS = [
+    "area_ratio", "aspect_ratio", "solidity", "circularity",
+    "norm_w", "norm_h", "edge_density",
+    "h_bin0", "h_bin1", "h_bin2", "h_bin3", "h_bin4", "h_bin5",
+    "h_bin6", "h_bin7", "h_bin8", "h_bin9", "h_bin10", "h_bin11",
+    "s_bin0", "s_bin1", "s_bin2", "s_bin3",
+    "v_bin0", "v_bin1", "v_bin2", "v_bin3",
+]
 
 MATURITY_LABELS = {0: "Unripe", 1: "Ripen", 2: "Overripe"}
 DEFECTS_LABELS  = {0: "No Defects", 1: "With Defects"}
-GRADE_LABELS    = {"A": "Grade A", "B": "Grade B", "C": "Grade C"}
-GRADE_COLOR     = {"A": "#2ecc71", "B": "#f39c12", "C": "#e74c3c"}
+GRADE_LABELS    = {
+    "A": "Grade A",
+    "B": "Grade B",
+    "C": "Grade C",
+    "OOD": "Không đạt (Vật lạ/Quả lạ)",
+}
+GRADE_COLOR = {
+    "A": "#2ecc71",
+    "B": "#f39c12",
+    "C": "#e74c3c",
+    "OOD": "#95a5a6",
+}
 
+CONFIDENCE_THRESHOLD = 0.50
 
-# ── Load models 1 lần khi import ─────────────
-_models = {}
+_models: dict = {}
+
 
 def _load_models():
     global _models
     if _models:
-        return  # đã load rồi, không load lại
+        return
 
     required = {
-        "maturity": f"{MODELS_DIR}/model_maturity.pkl",
-        "defects":  f"{MODELS_DIR}/model_defects.pkl",
-        "grade":    f"{MODELS_DIR}/model_grade.pkl",
-        "fruittype": f"{MODELS_DIR}/model_fruittype.pkl",
+        "multi":            os.path.join(MODELS_DIR, "model_multi.pkl"),
+        "fruittype":        os.path.join(MODELS_DIR, "model_fruittype.pkl"),
+        "grade_encoder":    os.path.join(MODELS_DIR, "grade_encoder.pkl"),
+        "scaler":           os.path.join(MODELS_DIR, "scaler.pkl"),
+        "scaler_fruittype": os.path.join(MODELS_DIR, "scaler_fruittype.pkl"),
+        "fruittype_classes":os.path.join(MODELS_DIR, "fruittype_classes.pkl"),
     }
 
     for name, path in required.items():
         if not os.path.exists(path):
-            raise FileNotFoundError(
-                f"Model không tìm thấy: {path}\n"
-                f"Chạy 'python src/classifier.py' trước."
-            )
+            raise FileNotFoundError(f"Model không tìm thấy: {path}")
         _models[name] = joblib.load(path)
 
 
-def predict_single(img_path: str) -> dict:
-    """
-    Nhận đường dẫn ảnh → chạy pipeline → trả về kết quả phân loại.
+def _feat_to_vector(feat) -> list:
+    return [getattr(feat, col) for col in FEATURE_COLS]
 
-    Returns
-    -------
-    dict với các keys:
-        success      : bool
-        error        : str (nếu success=False)
-        features     : dict (area_ratio, mean_hue, mean_sat, mean_val, edge_count)
-        size         : str  (SMALL / MEDIUM / LARGE)
-        maturity     : str  (Unripe / Ripen / Overripe)
-        defects      : str  (No Defects / With Defects)
-        grade        : str  (A / B / C)
-        grade_label  : str  (Grade A / Grade B / Grade C)
-        grade_color  : str  (hex color cho UI)
-        confidence   : dict (xác suất từng class cho Grade)
-    """
-    _load_models()
 
-    # ── Extract features ──────────────────────
-    feat = extract_features(img_path, debug=False)
-    if feat is None:
-        return {
-            "success": False,
-            "error":   "Không thể extract features — kiểm tra lại ảnh đầu vào."
-        }
-
-    # ── Feature vector ────────────────────────
-    X = np.array([[
-        feat.area_ratio,
-        feat.mean_hue,
-        feat.mean_sat,
-        feat.mean_val,
-        feat.edge_count,
-    ]])
-
-    # ── Predict ───────────────────────────────
-    mat_id    = int(_models["maturity"].predict(X)[0])
-    def_id    = int(_models["defects"].predict(X)[0])
-    grade     = str(_models["grade"].predict(X)[0])
-    fruit_classes = joblib.load(f"{MODELS_DIR}/fruittype_classes.pkl")
-    fruit_type    = str(_models["fruittype"].predict(X)[0])
-
-    # Confidence (xác suất) cho Grade
-    grade_proba = _models["grade"].predict_proba(X)[0]
-    grade_classes = _models["grade"].classes_
-    confidence = {
-        str(cls): round(float(prob), 3)
-        for cls, prob in zip(grade_classes, grade_proba)
-    }
-
-    # ── Size từ area_ratio ────────────────────
+def _build_result_known(feat, fruit_type: str, fruit_prob: float,
+                        mat_id: int, def_id: int,
+                        grade: str, grade_proba: np.ndarray,
+                        grade_classes) -> dict:
     if feat.area_ratio >= 0.60:
         size = "LARGE"
     elif feat.area_ratio >= 0.35:
@@ -115,72 +76,141 @@ def predict_single(img_path: str) -> dict:
     else:
         size = "SMALL"
 
+    confidence = {
+        str(cls): round(float(prob), 3)
+        for cls, prob in zip(grade_classes, grade_proba)
+    }
+
     return {
-        "success":     True,
-        "error":       None,
-
-        # Raw features — dùng để hiển thị trong UI
-        "features": {
-            "area_ratio":  feat.area_ratio,
-            "mean_hue":    feat.mean_hue,
-            "mean_sat":    feat.mean_sat,
-            "mean_val":    feat.mean_val,
-            "edge_count":  feat.edge_count,
-            "contour_w":   feat.contour_w,
-            "contour_h":   feat.contour_h,
-        },
-
-        # Kết quả phân loại
-        "size":         size,
-        "maturity":     MATURITY_LABELS[mat_id],
-        "maturity_id":  mat_id,
-        "defects":      DEFECTS_LABELS[def_id],
-        "defects_id":   def_id,
-        "grade":        grade,
-        "grade_label":  GRADE_LABELS[grade],
-        "grade_color":  GRADE_COLOR[grade],
+        "success": True,
+        "error": None,
+        "is_known_fruit": True,
         "fruit_type": fruit_type,
-        "confidence":   confidence,
+        "fruit_prob": round(fruit_prob, 4),
+        "size": size,
+        "maturity": MATURITY_LABELS[mat_id],
+        "maturity_id": mat_id,
+        "defects": DEFECTS_LABELS[def_id],
+        "defects_id": def_id,
+        "grade": grade,
+        "grade_label": GRADE_LABELS[grade],
+        "grade_color": GRADE_COLOR[grade],
+        "confidence": confidence,
+        "features": {col: getattr(feat, col) for col in FEATURE_COLS},
     }
 
 
+def _build_result_unknown(feat) -> dict:
+    return {
+        "success": True,
+        "error": None,
+        "is_known_fruit": False,
+        "fruit_type": "Chưa xác định (Trái cây lạ)",
+        "fruit_prob": 0.0,
+        "size": "UNKNOWN",
+        "maturity": "Unknown",
+        "maturity_id": -1,
+        "defects": "Unknown",
+        "defects_id": -1,
+        "grade": "OOD",
+        "grade_label": GRADE_LABELS["OOD"],
+        "grade_color": GRADE_COLOR["OOD"],
+        "confidence": {"A": 0.0, "B": 0.0, "C": 0.0},
+        "features": {col: getattr(feat, col) for col in FEATURE_COLS},
+    }
+
+
+def predict_single(img_path: str) -> dict:
+    _load_models()
+
+    feat = extract_features(img_path, debug=False)
+    if feat is None:
+        return {"success": False, "error": "Vật thể không hợp lệ hoặc bối cảnh không chuẩn hóa."}
+
+    vec = np.array([_feat_to_vector(feat)])
+
+    X_fruit = _models["scaler_fruittype"].transform(vec)
+    fruit_proba = _models["fruittype"].predict_proba(X_fruit)[0]
+    max_fruit_prob = float(np.max(fruit_proba))
+    predicted_fruit = str(_models["fruittype"].predict(X_fruit)[0])
+
+    if max_fruit_prob < CONFIDENCE_THRESHOLD:
+        return _build_result_unknown(feat)
+
+    X_multi = _models["scaler"].transform(vec)
+    multi_preds = _models["multi"].predict(X_multi)[0]
+
+    mat_id = int(multi_preds[0])
+    def_id = int(multi_preds[1])
+
+    grade_enc   = _models["grade_encoder"]
+    grade_label = str(grade_enc.inverse_transform([int(multi_preds[2])])[0])
+
+    grade_proba   = _models["multi"].estimators_[2].predict_proba(X_multi)[0]
+    grade_classes = grade_enc.inverse_transform(
+        _models["multi"].estimators_[2].classes_
+    )
+
+    return _build_result_known(
+        feat, predicted_fruit, max_fruit_prob,
+        mat_id, def_id, grade_label,
+        grade_proba, grade_classes,
+    )
+
+
 def predict_batch(img_paths: list) -> list:
-    """Predict nhiều ảnh cùng lúc. Trả về list kết quả."""
-    return [predict_single(p) for p in img_paths]
+    _load_models()
 
+    feats, valid_indices = [], []
+    results = [None] * len(img_paths)
 
-# ─────────────────────────────────────────────
-# Quick test
-# ─────────────────────────────────────────────
-if __name__ == "__main__":
-    import cv2
-    import tempfile
+    for i, path in enumerate(img_paths):
+        feat = extract_features(path, debug=False)
+        if feat is None:
+            results[i] = {
+                "success": False,
+                "error": "Vật thể không hợp lệ hoặc bối cảnh không chuẩn hóa.",
+            }
+        else:
+            feats.append(feat)
+            valid_indices.append(i)
 
-    print("[TEST] Tạo ảnh giả và predict...")
+    if not feats:
+        return results
 
-    img = np.ones((100, 100, 3), dtype=np.uint8) * 255
-    cv2.circle(img, (50, 50), 38, (30, 50, 200), -1)
+    X_raw = np.array([_feat_to_vector(f) for f in feats])
 
-    tmp = tempfile.NamedTemporaryFile(suffix=".jpg", delete=False)
-    cv2.imwrite(tmp.name, img)
-    tmp.close()
+    X_fruit = _models["scaler_fruittype"].transform(X_raw)
+    fruit_proba_all = _models["fruittype"].predict_proba(X_fruit)
+    fruit_preds_all = _models["fruittype"].predict(X_fruit)
 
-    result = predict_single(tmp.name)
+    X_multi = _models["scaler"].transform(X_raw)
+    multi_preds_all = _models["multi"].predict(X_multi)
 
-    if result["success"]:
-        print("\n=== PREDICT RESULT ===")
-        print(f"  Size     : {result['size']}")
-        print(f"  Maturity : {result['maturity']}")
-        print(f"  Defects  : {result['defects']}")
-        print(f"  Grade    : {result['grade_label']}")
-        print(f"  Confidence: {result['confidence']}")
-        print(f"\n  Features:")
-        for k, v in result['features'].items():
-            print(f"    {k:12s}: {v}")
-    else:
-        print(f"[ERROR] {result['error']}")
+    grade_enc = _models["grade_encoder"]
+    grade_proba_all   = _models["multi"].estimators_[2].predict_proba(X_multi)
+    grade_classes_all = grade_enc.inverse_transform(
+        _models["multi"].estimators_[2].classes_
+    )
 
-    try:
-        os.unlink(tmp.name)
-    except PermissionError:
-        pass
+    for batch_idx, orig_idx in enumerate(valid_indices):
+        feat = feats[batch_idx]
+        max_fruit_prob = float(np.max(fruit_proba_all[batch_idx]))
+        predicted_fruit = str(fruit_preds_all[batch_idx])
+
+        if max_fruit_prob < CONFIDENCE_THRESHOLD:
+            results[orig_idx] = _build_result_unknown(feat)
+            continue
+
+        preds  = multi_preds_all[batch_idx]
+        mat_id = int(preds[0])
+        def_id = int(preds[1])
+        grade_label = str(grade_enc.inverse_transform([int(preds[2])])[0])
+
+        results[orig_idx] = _build_result_known(
+            feat, predicted_fruit, max_fruit_prob,
+            mat_id, def_id, grade_label,
+            grade_proba_all[batch_idx], grade_classes_all,
+        )
+
+    return results

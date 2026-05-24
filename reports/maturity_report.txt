@@ -1,0 +1,16 @@
+=== maturity ===
+
+              precision    recall  f1-score   support
+
+      Unripe       1.00      1.00      1.00       177
+       Ripen       1.00      1.00      1.00      4603
+    Overripe       0.93      0.99      0.96       180
+
+    accuracy                           1.00      4960
+   macro avg       0.98      1.00      0.99      4960
+weighted avg       1.00      1.00      1.00      4960
+
+Confusion Matrix:
+[[ 177    0    0]
+ [   0 4589   14]
+ [   0    2  178]]
