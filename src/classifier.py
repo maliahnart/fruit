@@ -3,7 +3,7 @@ import sys
 import joblib
 import numpy as np
 import pandas as pd
-from sklearn.ensemble import RandomForestClassifier
+from sklearn.ensemble import RandomForestClassifier, IsolationForest
 from sklearn.multioutput import MultiOutputClassifier
 from sklearn.model_selection import train_test_split, StratifiedKFold, cross_val_score
 from sklearn.metrics import classification_report, confusion_matrix, f1_score
@@ -21,6 +21,7 @@ REPORTS_DIR = "reports"
 FEATURE_COLS = [
     "area_ratio", "aspect_ratio", "solidity", "circularity",
     "norm_w", "norm_h", "edge_density",
+    "hu0", "hu1", "hu2", "hu3", "hu4", "hu5", "hu6",
     "h_bin0", "h_bin1", "h_bin2", "h_bin3", "h_bin4", "h_bin5",
     "h_bin6", "h_bin7", "h_bin8", "h_bin9", "h_bin10", "h_bin11",
     "s_bin0", "s_bin1", "s_bin2", "s_bin3",
@@ -28,7 +29,7 @@ FEATURE_COLS = [
 ]
 
 TARGET_FRUITS = [
-    "Banana", "Cucumber", "Apple Red",
+    "Banana", "Cucumber", "Apple Red", "Apple",
     "Orange", "Blackberry", "Onion White",
 ]
 
@@ -144,8 +145,17 @@ def run():
     joblib.dump(grade_enc,   os.path.join(MODELS_DIR, "grade_encoder.pkl"))
 
     df_fruit = df[df["FruitType"].isin(TARGET_FRUITS)].copy()
-    X_f = df_fruit[FEATURE_COLS].values
-    y_f = df_fruit["FruitType"].values
+    
+    balanced_dfs = []
+    for fruit in TARGET_FRUITS:
+        df_sub = df_fruit[df_fruit["FruitType"] == fruit]
+        if len(df_sub) > 500:
+            df_sub = df_sub.sample(n=500, random_state=42)
+        balanced_dfs.append(df_sub)
+        
+    df_fruit_balanced = pd.concat(balanced_dfs)
+    X_f = df_fruit_balanced[FEATURE_COLS].values
+    y_f = df_fruit_balanced["FruitType"].values
 
     X_tr_f, X_te_f, y_tr_f, y_te_f = train_test_split(
         X_f, y_f, test_size=0.2, random_state=42, stratify=y_f
@@ -176,8 +186,20 @@ def run():
 
     _save_report(y_te_f, y_pred_f, "fruittype", TARGET_FRUITS)
 
+    print("\n[STEP] Training IsolationForest for Out-Of-Distribution detection...")
+    model_anomaly = IsolationForest(
+        n_estimators=150,
+        contamination=0.02,
+        random_state=42,
+        n_jobs=-1,
+    )
+    model_anomaly.fit(X_tr_f)
+    y_pred_anomaly = model_anomaly.predict(X_te_f)
+    print(f"[anomaly] Inliers ratio on test set: {np.mean(y_pred_anomaly == 1):.1%}")
+
     joblib.dump(model_fruit,   os.path.join(MODELS_DIR, "model_fruittype.pkl"))
     joblib.dump(TARGET_FRUITS, os.path.join(MODELS_DIR, "fruittype_classes.pkl"))
+    joblib.dump(model_anomaly,  os.path.join(MODELS_DIR, "model_anomaly.pkl"))
 
 
 if __name__ == "__main__":

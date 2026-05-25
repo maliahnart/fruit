@@ -15,12 +15,12 @@ except ImportError:
 FEATURE_COLS = [
     "area_ratio", "aspect_ratio", "solidity", "circularity",
     "norm_w", "norm_h", "edge_density",
+    "hu0", "hu1", "hu2", "hu3", "hu4", "hu5", "hu6",
     "h_bin0", "h_bin1", "h_bin2", "h_bin3", "h_bin4", "h_bin5",
     "h_bin6", "h_bin7", "h_bin8", "h_bin9", "h_bin10", "h_bin11",
     "s_bin0", "s_bin1", "s_bin2", "s_bin3",
     "v_bin0", "v_bin1", "v_bin2", "v_bin3",
 ]
-
 MATURITY_LABELS = {0: "Unripe", 1: "Ripen", 2: "Overripe"}
 DEFECTS_LABELS  = {0: "No Defects", 1: "With Defects"}
 GRADE_LABELS    = {
@@ -36,7 +36,7 @@ GRADE_COLOR = {
     "OOD": "#95a5a6",
 }
 
-CONFIDENCE_THRESHOLD = 0.50
+CONFIDENCE_THRESHOLD = 0.5
 
 _models: dict = {}
 
@@ -59,6 +59,11 @@ def _load_models():
         if not os.path.exists(path):
             raise FileNotFoundError(f"Model không tìm thấy: {path}")
         _models[name] = joblib.load(path)
+    anomaly_path = os.path.join(MODELS_DIR, "model_anomaly.pkl")
+    if os.path.exists(anomaly_path):
+        _models["anomaly"] = joblib.load(anomaly_path)
+    else:
+        _models["anomaly"] = None
 
 
 def _feat_to_vector(feat) -> list:
@@ -130,6 +135,12 @@ def predict_single(img_path: str) -> dict:
     vec = np.array([_feat_to_vector(feat)])
 
     X_fruit = _models["scaler_fruittype"].transform(vec)
+
+    if _models["anomaly"] is not None:
+        is_inlier = _models["anomaly"].predict(X_fruit)[0]
+        if is_inlier == -1:
+            return _build_result_unknown(feat)
+
     fruit_proba = _models["fruittype"].predict_proba(X_fruit)[0]
     max_fruit_prob = float(np.max(fruit_proba))
     predicted_fruit = str(_models["fruittype"].predict(X_fruit)[0])
@@ -181,6 +192,11 @@ def predict_batch(img_paths: list) -> list:
     X_raw = np.array([_feat_to_vector(f) for f in feats])
 
     X_fruit = _models["scaler_fruittype"].transform(X_raw)
+
+    is_inlier_all = None
+    if _models["anomaly"] is not None:
+        is_inlier_all = _models["anomaly"].predict(X_fruit)
+
     fruit_proba_all = _models["fruittype"].predict_proba(X_fruit)
     fruit_preds_all = _models["fruittype"].predict(X_fruit)
 
@@ -195,6 +211,11 @@ def predict_batch(img_paths: list) -> list:
 
     for batch_idx, orig_idx in enumerate(valid_indices):
         feat = feats[batch_idx]
+    
+        if is_inlier_all is not None and is_inlier_all[batch_idx] == -1:
+            results[orig_idx] = _build_result_unknown(feat)
+            continue
+
         max_fruit_prob = float(np.max(fruit_proba_all[batch_idx]))
         predicted_fruit = str(fruit_preds_all[batch_idx])
 

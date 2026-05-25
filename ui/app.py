@@ -11,9 +11,9 @@ import pandas as pd
 
 sys.path.append(os.path.join(os.path.dirname(__file__), '..', 'src'))
 from utils import predict_single
-from preprocessing import extract_features
+from preprocessing import extract_features, get_segmentation_views
 
-TESTING_DIR = r"F:\fruit_data\fruits-360_100x100\fruits-360\Test"
+TESTING_DIR = r"E:\Data_XLA\fruits-360_100x100\fruits-360\Test"
 
 st.set_page_config(
     page_title="Hệ thống phân loại chất lượng trái cây",
@@ -94,51 +94,21 @@ with tab_single:
             st.image(Image.open(active_img_path), width=250)
 
             with st.expander("🔍 Xem ảnh phân đoạn (Segmentation views)"):
-                img_bgr = cv2.imread(active_img_path)
-                if img_bgr is not None:
-                    img_resized = cv2.resize(img_bgr, (100, 100), interpolation=cv2.INTER_AREA)
-                    gray = cv2.cvtColor(img_resized, cv2.COLOR_BGR2GRAY)
-                    
-                    corners = [gray[0:3, 0:3], gray[0:3, -3:], gray[-3:, 0:3], gray[-3:, -3:]]
-                    bg_mean = np.mean(corners)
-                    
-                    blur = cv2.bilateralFilter(gray, d=7, sigmaColor=50, sigmaSpace=50)
-                    
-                    if bg_mean > 245:
-                        _, mask = cv2.threshold(blur, 250, 255, cv2.THRESH_BINARY_INV)
-                    else:
-                        _, mask = cv2.threshold(blur, 0, 255, cv2.THRESH_BINARY_INV + cv2.THRESH_OTSU)
-                        
-                    kernel = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3))
-                    mask = cv2.morphologyEx(mask, cv2.MORPH_CLOSE, kernel)
-                    mask = cv2.morphologyEx(mask, cv2.MORPH_OPEN, kernel)
-
-                    contours, _ = cv2.findContours(mask, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
-                    mask_filled = np.zeros_like(mask)
-                    if contours:
-                        largest_contour = max(contours, key=cv2.contourArea)
-                        cv2.drawContours(mask_filled, [largest_contour], -1, 255, -1)
-
-                    sobel_x = cv2.Sobel(blur, cv2.CV_64F, 1, 0, ksize=3)
-                    sobel_y = cv2.Sobel(blur, cv2.CV_64F, 0, 1, ksize=3)
-                    sobel_mag = np.sqrt(sobel_x**2 + sobel_y**2)
-                    mag_max = sobel_mag.max()
-                    if mag_max > 0:
-                        sobel_norm = np.uint8(np.clip((sobel_mag / mag_max) * 255, 0, 255))
-                    else:
-                        sobel_norm = np.zeros_like(blur, dtype=np.uint8)
-
-                    kernel_erode = cv2.getStructuringElement(cv2.MORPH_ELLIPSE, (3, 3))
-                    inner_mask = cv2.erode(mask_filled, kernel_erode, iterations=1)
-                    sobel_roi = cv2.bitwise_and(sobel_norm, sobel_norm, mask=inner_mask)
-
-                    c1, c2, c3 = st.columns(3)
+                views = get_segmentation_views(active_img_path)
+                if views is not None:
+                    c1, c2, c3, c4 = st.columns(4)
                     with c1:
-                        st.image(img_resized[:, :, ::-1], caption="Ảnh gốc (100x100)", use_column_width=True)
+                        st.image(views["img_proc"][:, :, ::-1], caption="Ảnh xử lý (300x300)", use_column_width=True)
                     with c2:
-                        st.image(mask_filled, caption="Otsu Mask", use_column_width=True)
+                        st.image(views["mask"], caption="Mặt nạ phân đoạn", use_column_width=True)
                     with c3:
-                        st.image(sobel_roi, caption="Sobel ROI (Khuyết tật)", use_column_width=True)
+                        st.image(views["norm_img"][:, :, ::-1], caption="Ảnh chuẩn hóa (100x100)", use_column_width=True)
+                    with c4:
+                        st.image(views["sobel_roi"], caption="Sobel ROI (Khuyết tật)", use_column_width=True)
+                    
+                    st.caption(f"Kiểu nền phát hiện: **{views['bg_type'].upper()}**")
+                else:
+                    st.error("Không thể tải dữ liệu phân đoạn.")
         else:
             st.info("⬅️ Vui lòng upload một ảnh trái cây để hệ thống phân tích.")
 
@@ -228,11 +198,6 @@ with tab_single:
                         }),
                         hide_index=True,
                     )
-
-
-# ==============================================================================
-# TAB 2: MÔ PHỎNG BĂNG CHUYỀN TỰ ĐỘNG
-# ==============================================================================
 with tab_conveyor:
     st.markdown("### 🔄 Giả lập băng chuyền chạy tự động")
     st.write("Hệ thống sẽ liên tục lấy mẫu ngẫu nhiên từ thư mục Test gốc của Fruits-360 để mô phỏng camera chụp ảnh liên tục quả đang di chuyển trên băng chuyền.")

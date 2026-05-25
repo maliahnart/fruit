@@ -2,21 +2,23 @@
 
               precision    recall  f1-score   support
 
-      Banana       1.00      1.00      1.00        60
-    Cucumber       1.00      1.00      1.00        52
-   Apple Red       1.00      1.00      1.00        97
-      Orange       1.00      1.00      1.00       240
-  Blackberry       1.00      1.00      1.00        40
- Onion White       1.00      1.00      1.00        60
+      Banana       0.96      1.00      0.98       100
+    Cucumber       1.00      1.00      1.00       100
+   Apple Red       1.00      1.00      1.00       100
+       Apple       1.00      0.98      0.99       100
+      Orange       1.00      0.98      0.99       100
+  Blackberry       1.00      1.00      1.00       100
+ Onion White       1.00      1.00      1.00       100
 
-    accuracy                           1.00       549
-   macro avg       1.00      1.00      1.00       549
-weighted avg       1.00      1.00      1.00       549
+    accuracy                           0.99       700
+   macro avg       0.99      0.99      0.99       700
+weighted avg       0.99      0.99      0.99       700
 
 Confusion Matrix:
-[[ 60   0   0   0   0   0]
- [  0  52   0   0   0   0]
- [  0   0  97   0   0   0]
- [  0   0   0 240   0   0]
- [  0   0   0   0  40   0]
- [  0   0   0   0   0  60]]
+[[100   0   0   0   0   0   0]
+ [  0 100   0   0   0   0   0]
+ [  0   0 100   0   0   0   0]
+ [  2   0   0  98   0   0   0]
+ [  2   0   0   0  98   0   0]
+ [  0   0   0   0   0 100   0]
+ [  0   0   0   0   0   0 100]]

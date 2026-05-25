@@ -2,13 +2,13 @@
 
               precision    recall  f1-score   support
 
-  No Defects       1.00      1.00      1.00      4265
-With Defects       0.97      1.00      0.98       695
+  No Defects       1.00      0.96      0.98     21501
+With Defects       0.85      1.00      0.92      4657
 
-    accuracy                           1.00      4960
-   macro avg       0.99      1.00      0.99      4960
-weighted avg       1.00      1.00      1.00      4960
+    accuracy                           0.97     26158
+   macro avg       0.92      0.98      0.95     26158
+weighted avg       0.97      0.97      0.97     26158
 
 Confusion Matrix:
-[[4244   21]
- [   2  693]]
+[[20661   840]
+ [    2  4655]]

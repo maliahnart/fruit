@@ -13,11 +13,10 @@ import os
 import sys
 import argparse
 
-# ── Config ────────────────────────────────────
 try:
     from config import TRAINING_DIR, METADATA_CSV, FEATURES_CSV, MODELS_DIR, REPORTS_DIR
 except ImportError:
-    TRAINING_DIR = r"F:\fruit_data\fruits-360_100x100\fruits-360\Training"
+    TRAINING_DIR = r"E:\Data_XLA\fruits-360_100x100\fruits-360\Training"
     METADATA_CSV = r"data/fruits_quality_metadata_final_v4.csv"
     FEATURES_CSV = r"data/features_dataset.csv"
     MODELS_DIR   = "models"
@@ -25,17 +24,12 @@ except ImportError:
 
 sys.path.append("src")
 
-
-# ─────────────────────────────────────────────
-# MODE 1: TRAIN
-# Chạy toàn bộ pipeline từ ảnh → features → models
-# ─────────────────────────────────────────────
-def run_train(max_images: int = 5):
+def run_train(max_images: int = 500):
     print("=" * 55)
     print("  PIPELINE: TRAIN")
     print("=" * 55)
 
-    # Bước 1 — Extract features từ dataset
+
     print("\n[STEP 1/2] Extracting features từ dataset...")
     from features import build_features_dataset
     df = build_features_dataset(
@@ -46,7 +40,7 @@ def run_train(max_images: int = 5):
     )
     print(f"           → {len(df)} samples extracted")
 
-    # Bước 2 — Train models
+
     print("\n[STEP 2/2] Training models...")
     from classifier import run as run_classifier
     run_classifier()
@@ -57,11 +51,6 @@ def run_train(max_images: int = 5):
     print(f"  Reports → {REPORTS_DIR}/")
     print("=" * 55)
 
-
-# ─────────────────────────────────────────────
-# MODE 2: PREDICT
-# Predict 1 ảnh dùng models đã train
-# ─────────────────────────────────────────────
 def run_predict(img_path: str):
     print("=" * 55)
     print("  PIPELINE: PREDICT")
@@ -78,7 +67,7 @@ def run_predict(img_path: str):
         print(f"[ERROR] {result['error']}")
         sys.exit(1)
 
-    # Hiển thị kết quả
+
     print(f"\n  Ảnh     : {img_path}")
     print(f"\n  ┌─────────────────────────────┐")
     print(f"  │  Kích thước : {result['size']:<15}│")
@@ -94,16 +83,10 @@ def run_predict(img_path: str):
 
     print(f"\n  Features:")
     f = result['features']
-    print(f"    area_ratio : {f['area_ratio']:.4f}  → size proxy")
-    print(f"    mean_hue   : {f['mean_hue']:.1f}°   → màu sắc")
-    print(f"    mean_sat   : {f['mean_sat']:.1f}    → độ bão hòa")
-    print(f"    edge_count : {f['edge_count']}     → defect proxy")
+    print(f"    area_ratio   : {f['area_ratio']:.4f}  → size proxy")
+    print(f"    edge_density : {f['edge_density']:.4f}  → defect proxy")
+    print(f"    hu0 (Shape)  : {f['hu0']:.4f}  → hình dáng")
 
-
-# ─────────────────────────────────────────────
-# MODE 3: EVALUATE
-# In lại kết quả evaluate từ reports/
-# ─────────────────────────────────────────────
 def run_evaluate():
     print("=" * 55)
     print("  PIPELINE: EVALUATE")
@@ -121,15 +104,22 @@ def run_evaluate():
     for p in sorted(report_imgs):
         print(f"    {p}")
 
-    # Load và in lại metrics từ features_dataset
+
     try:
         import pandas as pd
         from sklearn.metrics import f1_score, classification_report
         import joblib
 
         df = pd.read_csv(FEATURES_CSV)
-        FEATURE_COLS = ["area_ratio", "mean_hue", "mean_sat",
-                        "mean_val", "edge_count"]
+        FEATURE_COLS = [
+            "area_ratio", "aspect_ratio", "solidity", "circularity",
+            "norm_w", "norm_h", "edge_density",
+            "hu0", "hu1", "hu2", "hu3", "hu4", "hu5", "hu6",
+            "h_bin0", "h_bin1", "h_bin2", "h_bin3", "h_bin4", "h_bin5",
+            "h_bin6", "h_bin7", "h_bin8", "h_bin9", "h_bin10", "h_bin11",
+            "s_bin0", "s_bin1", "s_bin2", "s_bin3",
+            "v_bin0", "v_bin1", "v_bin2", "v_bin3",
+        ]
         X = df[FEATURE_COLS].values
 
         print(f"\n  Dataset: {len(df)} samples")
@@ -150,10 +140,6 @@ def run_evaluate():
     except Exception as e:
         print(f"  [WARN] Không load được metrics: {e}")
 
-
-# ─────────────────────────────────────────────
-# Entry point
-# ─────────────────────────────────────────────
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(
         description="Fruit Quality Classifier Pipeline"
@@ -173,7 +159,7 @@ if __name__ == "__main__":
     parser.add_argument(
         "--max-images",
         type=int,
-        default=5,
+        default=500,
         help="Số ảnh tối đa/folder khi train (default: 5)"
     )
     args = parser.parse_args()

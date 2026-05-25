@@ -2,15 +2,15 @@
 
               precision    recall  f1-score   support
 
-      Unripe       1.00      1.00      1.00       177
-       Ripen       1.00      1.00      1.00      4603
-    Overripe       0.93      0.99      0.96       180
+      Unripe       1.00      1.00      1.00      1008
+       Ripen       1.00      0.99      1.00     24029
+    Overripe       0.83      1.00      0.91      1121
 
-    accuracy                           1.00      4960
-   macro avg       0.98      1.00      0.99      4960
-weighted avg       1.00      1.00      1.00      4960
+    accuracy                           0.99     26158
+   macro avg       0.94      0.99      0.97     26158
+weighted avg       0.99      0.99      0.99     26158
 
 Confusion Matrix:
-[[ 177    0    0]
- [   0 4589   14]
- [   0    2  178]]
+[[ 1005     3     0]
+ [    2 23799   228]
+ [    0     3  1118]]

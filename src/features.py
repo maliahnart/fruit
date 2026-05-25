@@ -21,6 +21,7 @@ except ImportError:
 FEATURE_COLS = [
     "area_ratio", "aspect_ratio", "solidity", "circularity",
     "norm_w", "norm_h", "edge_density",
+    "hu0", "hu1", "hu2", "hu3", "hu4", "hu5", "hu6",
     "h_bin0", "h_bin1", "h_bin2", "h_bin3", "h_bin4", "h_bin5",
     "h_bin6", "h_bin7", "h_bin8", "h_bin9", "h_bin10", "h_bin11",
     "s_bin0", "s_bin1", "s_bin2", "s_bin3",
@@ -49,7 +50,7 @@ def build_features_dataset(
     metadata_csv: str = METADATA_CSV,
     training_dir: str = TRAINING_DIR,
     output_csv: str = FEATURES_CSV,
-    max_per_folder: int = 100,
+    max_per_folder: int = 500,
 ) -> pd.DataFrame:
 
     df_meta = pd.read_csv(metadata_csv)
